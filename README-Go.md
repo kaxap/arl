@@ -1,1003 +1,1003 @@
 ## This is a most popular repository list for Go sorted by number of stars
 |STARS|FORKS|ISSUES|LAST COMMIT|NAME/PLACE|DESCRIPTION|
 | --- | --- | --- | --- | --- | --- |
-| 103080 | 15266 | 7847 | 18 hours ago | [go](https://github.com/golang/go)/1 | The Go programming language |
-| 91425 | 33506 | 2391 | an hour ago | [kubernetes](https://github.com/kubernetes/kubernetes)/2 | Production-Grade Container Scheduling and Management |
-| 86395 | 10160 | 33 | 9 hours ago | [awesome-go](https://github.com/avelino/awesome-go)/3 | A curated list of awesome Go frameworks, libraries and software |
-| 63857 | 18248 | 4340 | an hour ago | [moby](https://github.com/moby/moby)/4 | Moby Project - a collaborative project for the container ecosystem to assemble container-based systems |
-| 62225 | 6845 | 572 | 7 days ago | [gin](https://github.com/gin-gonic/gin)/5 | Gin is a HTTP web framework written in Go (Golang). It features a Martini-like API with much better performance -- up to 40 times faster. If you need smashing performance, get yourself some Gin. |
-| 61370 | 6743 | 638 | a day ago | [hugo](https://github.com/gohugoio/hugo)/6 | The world’s fastest framework for building websites. |
-| 59296 | 10579 | 110 | a day ago | [frp](https://github.com/fatedier/frp)/7 | A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. |
-| 46506 | 1991 | 302 | a day ago | [fzf](https://github.com/junegunn/fzf)/8 | :cherry_blossom: A command-line fuzzy finder |
-| 46209 | 3514 | 341 | a day ago | [syncthing](https://github.com/syncthing/syncthing)/9 | Open Source Continuous File Synchronization |
-| 43982 | 7397 | 711 | 2 days ago | [prometheus](https://github.com/prometheus/prometheus)/10 | The Prometheus monitoring system and time series database. |
-| 42328 | 3342 | 118 | 11 hours ago | [caddy](https://github.com/caddyserver/caddy)/11 | Fast, multi-platform web server with automatic HTTPS |
-| 40941 | 8799 | 199 | 13 hours ago | [etcd](https://github.com/etcd-io/etcd)/12 | Distributed reliable key-value store for the most critical data of a distributed system |
-| 40791 | 10609 | 114 | 8 months ago | [build-web-application-with-golang](https://github.com/astaxie/build-web-application-with-golang)/13 | A golang ebook intro how to build a web with golang |
-| 40743 | 4626 | 816 | 9 days ago | [gogs](https://github.com/gogs/gogs)/14 | Gogs is a painless self-hosted Git service |
-| 40221 | 8479 | 36 | 1 year, 9 months ago | [v2ray-core](https://github.com/v2ray/v2ray-core)/15 | A platform for building proxies to bypass network restrictions. |
-| 39358 | 4296 | 630 | 6 days ago | [traefik](https://github.com/traefik/traefik)/16 | The Cloud Native Application Proxy |
-| 38936 | 14696 | 378 | 6 hours ago | [go-ethereum](https://github.com/ethereum/go-ethereum)/17 | Official Go implementation of the Ethereum protocol |
-| 36457 | 1806 | 90 | 3 months ago | [mkcert](https://github.com/FiloSottile/mkcert)/18 | A simple zero-config tool to make locally trusted development certificates with any names you'd like. |
-| 34771 | 4134 | 23 | 2 hours ago | [minio](https://github.com/minio/minio)/19 | Multi-Cloud :cloud: Object Storage  |
-| 34302 | 3142 | 803 | 2 days ago | [rclone](https://github.com/rclone/rclone)/20 | "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Yandex Files |
-| 33882 | 7869 | 1659 | 23 hours ago | [terraform](https://github.com/hashicorp/terraform)/21 | Terraform enables you to safely and predictably create, change, and improve infrastructure. It is an open source tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned. |
-| 33372 | 1332 | 136 | 1 year, 1 month ago | [dive](https://github.com/wagoodman/dive)/22 | A tool for exploring each layer in a docker image |
-| 32921 | 889 | 306 | 2 days ago | [esbuild](https://github.com/evanw/esbuild)/23 | An extremely fast JavaScript and CSS bundler and minifier |
-| 32121 | 5217 | 3643 | 54 minutes ago | [tidb](https://github.com/pingcap/tidb)/24 | TiDB is an open-source, cloud-native, distributed, MySQL-Compatible database for elastic scale and real-time analytics. Try free: https://tidbcloud.com/free-trial |
-| 31889 | 3996 | 1962 | 2 hours ago | [gitea](https://github.com/go-gitea/gitea)/25 | Git with a cup of tea, painless self-hosted git service |
-| 31149 | 6596 | 645 | 9 seconds ago | [istio](https://github.com/istio/istio)/26 | Connect, secure, control, and observe services. |
-| 30849 | 8172 | 27 | a month ago | [the-way-to-go_ZH_CN](https://github.com/unknwon/the-way-to-go_ZH_CN)/27 | 《The Way to Go》中文译本，中文正式名《Go 入门指南》 |
-| 30320 | 4198 | 70 | a month ago | [clash](https://github.com/Dreamacro/clash)/28 | A rule-based tunnel in Go. |
-| 29562 | 4047 | 397 | 9 hours ago | [cli](https://github.com/cli/cli)/29 | GitHub’s official command line tool |
-| 29374 | 3282 | 161 | 9 days ago | [gorm](https://github.com/go-gorm/gorm)/30 | The fantastic ORM library for Golang, aims to be developer friendly |
-| 29237 | 1185 | 372 | 5 days ago | [lazygit](https://github.com/jesseduffield/lazygit)/31 | simple terminal UI for git commands |
-| 28741 | 5531 | 37 | 25 days ago | [beego](https://github.com/beego/beego)/32 | beego is an open-source, high-performance web framework for the Go programming language. |
-| 28268 | 2446 | 171 | 10 days ago | [cobra](https://github.com/spf13/cobra)/33 | A Commander for modern Go CLI interactions |
-| 27008 | 706 | 82 | 2 days ago | [act](https://github.com/nektos/act)/34 | Run your GitHub Actions locally 🚀 |
-| 26970 | 4511 | 390 | an hour ago | [compose](https://github.com/docker/compose)/35 | Define and run multi-container applications with Docker |
-| 26362 | 4854 | 9 | 5 days ago | [LeetCode-Go](https://github.com/halfrost/LeetCode-Go)/36 | ✅ Solutions to LeetCode by Go, 100% test coverage, runtime beats 100% / LeetCode 题解 |
-| 25553 | 2501 | 65 | 15 days ago | [drone](https://github.com/harness/drone)/37 | Drone is a Container-Native, Continuous Delivery Platform |
-| 25424 | 3226 | 5696 | 7 hours ago | [cockroach](https://github.com/cockroachdb/cockroach)/38 | CockroachDB - the open source, cloud-native distributed SQL database. |
-| 25337 | 3482 | 1181 | an hour ago | [vault](https://github.com/hashicorp/vault)/39 | A tool for secrets management, encryption as a service, and privileged access management |
-| 25259 | 4127 | 1148 | 4 days ago | [consul](https://github.com/hashicorp/consul)/40 | Consul is a distributed, highly available, and data center aware solution to connect and configure applications across dynamic, distributed infrastructure. |
-| 24647 | 4246 | 800 | a day ago | [minikube](https://github.com/kubernetes/minikube)/41 | Run Kubernetes locally |
-| 23993 | 3231 | 1574 | an hour ago | [influxdb](https://github.com/influxdata/influxdb)/42 | Scalable datastore for metrics, events, and real-time analytics |
-| 23703 | 5631 | 609 | 8 hours ago | [mattermost-server](https://github.com/mattermost/mattermost-server)/43 | Mattermost is an open source platform for secure collaboration across the entire software development lifecycle. |
-| 23686 | 2351 | 45 | 5 days ago | [kit](https://github.com/go-kit/kit)/44 | A standard library for microservices. |
-| 23558 | 869 | 92 | 2 months ago | [lazydocker](https://github.com/jesseduffield/lazydocker)/45 | The lazier way to manage everything docker |
-| 23553 | 2025 | 74 | 4 days ago | [echo](https://github.com/labstack/echo)/46 | High performance, minimalist Go web framework |
-| 22807 | 2381 | 80 | 21 days ago | [nvm-windows](https://github.com/coreybutler/nvm-windows)/47 | A node.js version management utility for Windows. Ironically written in Go. |
-| 22805 | 2417 | 70 | 9 days ago | [iris](https://github.com/kataras/iris)/48 | The fastest HTTP/2 Go Web Framework. Easy to learn. Fast development with Code you control. Unbeatable cost-performance ratio :leaves: :rocket: | 谢谢 | |
-| 22696 | 2017 | 932 | 4 hours ago | [portainer](https://github.com/portainer/portainer)/49 | Making Docker and Kubernetes management easy. |
-| 22650 | 2783 | 63 | 10 days ago | [nsq](https://github.com/nsqio/nsq)/50 | A realtime distributed messaging platform |
-| 22602 | 4150 | 353 | 10 months ago | [nps](https://github.com/ehang-io/nps)/51 | 一款轻量级、高性能、功能强大的内网穿透代理服务器。支持tcp、udp、socks5、http等几乎所有流量转发，可用来访问内网网站、本地支付接口调试、ssh访问、远程桌面，内网dns解析、内网socks5代理等等……，并带有功能强大的web管理端。a lightweight, high-performance, powerful intranet penetration proxy server, with a powerful web management terminal. |
-| 22476 | 6338 | 517 | 2 days ago | [helm](https://github.com/helm/helm)/52 | The Kubernetes Package Manager |
-| 22023 | 4068 | 269 | 6 years ago | [ngrok](https://github.com/inconshreveable/ngrok)/53 | Introspected tunnels to localhost |
-| 21994 | 1779 | 26 | 5 hours ago | [faas](https://github.com/openfaas/faas)/54 | OpenFaaS - Serverless Functions Made Simple |
-| 21984 | 2332 | 276 | 4 months ago | [hub](https://github.com/github/hub)/55 | A command-line tool that makes git easier to use with GitHub. |
-| 21937 | 1113 | 37 | 3 hours ago | [fiber](https://github.com/gofiber/fiber)/56 | ⚡️ Express inspired web framework written in Go |
-| 21859 | 1227 | 343 | 7 minutes ago | [photoprism](https://github.com/photoprism/photoprism)/57 | AI-Powered Photos App for the Decentralized Web 🌈💎✨ |
-| 21152 | 2167 | 70 | a month ago | [logrus](https://github.com/sirupsen/logrus)/58 | Structured, pluggable logging for Go. |
-| 21003 | 5363 | 4 | 3 months ago | [docker_practice](https://github.com/yeasy/docker_practice)/59 | Learn and understand Docker&Container technologies, with real DevOps practice! |
-| 20783 | 1830 | 344 | 18 hours ago | [k3s](https://github.com/k3s-io/k3s)/60 | Lightweight Kubernetes |
-| 20537 | 891 | 88 | 11 days ago | [croc](https://github.com/schollz/croc)/61 | Easily and securely send things from one computer to another :crocodile: :package: |
-| 20358 | 1734 | 444 | 2 months ago | [viper](https://github.com/spf13/viper)/62 | Go configuration with fangs |
-| 20118 | 2915 | 103 | 3 hours ago | [go-zero](https://github.com/zeromicro/go-zero)/63 | A cloud-native Go microservices framework with cli tool for productivity. |
-| 20057 | 1242 | 102 | 1 year, 10 months ago | [vegeta](https://github.com/tsenart/vegeta)/64 | HTTP load testing tool and library. It's over 9000! |
-| 20025 | 1035 | 674 | 2 days ago | [micro](https://github.com/zyedidia/micro)/65 | A modern and intuitive terminal-based text editor |
-| 19883 | 1861 | 61 | 5 years ago | [go-patterns](https://github.com/tmrts/go-patterns)/66 | Curated list of Go design patterns, recipes and idioms |
-| 19751 | 2630 | 2122 | 12 hours ago | [rancher](https://github.com/rancher/rancher)/67 | Complete container management platform |
-| 19061 | 1942 | 113 | an hour ago | [delve](https://github.com/go-delve/delve)/68 | Delve is a debugger for the Go programming language. |
-| 18922 | 2144 | 81 | 7 days ago | [go-micro](https://github.com/asim/go-micro)/69 | A Go microservices framework |
-| 18887 | 1479 | 345 | 12 hours ago | [dapr](https://github.com/dapr/dapr)/70 | Dapr is a portable, event-driven, runtime for building distributed applications across cloud and edge. |
-| 18886 | 1606 | 166 | 3 hours ago | [cli](https://github.com/urfave/cli)/71 | A simple, fast, and fun package for building command line apps in Go |
-| 18827 | 2276 | 383 | 15 days ago | [lux](https://github.com/iawia002/lux)/72 | 👾 Fast and simple video download library and CLI tool written in Go |
-| 18663 | 3578 | 111 | 5 hours ago | [kratos](https://github.com/go-kratos/kratos)/73 | Your ultimate Go microservices framework for the cloud-native era. |
-| 18356 | 1393 | 147 | 9 months ago | [dgraph](https://github.com/dgraph-io/dgraph)/74 | Native GraphQL Database with graph backend |
-| 18275 | 1531 | 47 | a day ago | [fasthttp](https://github.com/valyala/fasthttp)/75 | Fast HTTP package for Go. Tuned for high performance. Zero memory allocations in hot paths. Up to 10x faster than net/http |
-| 18268 | 2391 | 29 | 3 days ago | [learn-go-with-tests](https://github.com/quii/learn-go-with-tests)/76 | Learn Go with test-driven development |
-| 18126 | 4143 | 570 | 8 hours ago | [harbor](https://github.com/goharbor/harbor)/77 | An open source trusted cloud native registry project that stores, signs, and scans content. |
-| 18021 | 989 | 453 | a month ago | [fyne](https://github.com/fyne-io/fyne)/78 | Cross platform GUI in Go inspired by Material Design |
-| 17874 | 2969 | 42 | a month ago | [websocket](https://github.com/gorilla/websocket)/79 | A fast, well-tested and widely used WebSocket implementation for Go. |
-| 17751 | 3000 | 57 | 4 days ago | [v2ray-core](https://github.com/v2fly/v2ray-core)/80 | A platform for building proxies to bypass network restrictions. |
-| 17665 | 1182 | 418 | 20 hours ago | [restic](https://github.com/restic/restic)/81 | Fast, secure, efficient backup program |
-| 17613 | 1114 | 338 | 20 days ago | [k9s](https://github.com/derailed/k9s)/82 | 🐶 Kubernetes CLI To Manage Your Clusters In Style! |
-| 17569 | 915 | 348 | 6 days ago | [k6](https://github.com/grafana/k6)/83 | A modern load testing tool, using Go and JavaScript - https://k6.io |
-| 17417 | 1305 | 360 | a month ago | [testify](https://github.com/stretchr/testify)/84 | A toolkit with common assertions and mocks that plays nicely with the standard library |
-| 17258 | 1442 | 149 | a month ago | [colly](https://github.com/gocolly/colly)/85 | Elegant Scraper and Crawler Framework for Golang |
-| 17208 | 1563 | 24 | 6 days ago | [mux](https://github.com/gorilla/mux)/86 | A powerful HTTP router and URL matcher for building Go web servers with 🦍 |
-| 17096 | 1312 | 143 | 4 years ago | [gotty](https://github.com/yudai/gotty)/87 | Share your terminal as a web application |
-| 16831 | 2121 | 222 | 6 days ago | [filebrowser](https://github.com/filebrowser/filebrowser)/88 | 📂 Web File Browser |
-| 16797 | 2104 | 497 | an hour ago | [loki](https://github.com/grafana/loki)/89 | Like Prometheus, but for logs. |
-| 16739 | 1197 | 105 | 26 minutes ago | [zap](https://github.com/uber-go/zap)/90 | Blazing fast, structured, leveled logging in Go. |
-| 16639 | 3706 | 143 | a day ago | [grpc-go](https://github.com/grpc/grpc-go)/91 | The Go language implementation of gRPC. HTTP/2 based RPC |
-| 16332 | 978 | 37 | 1 year, 4 months ago | [websocketd](https://github.com/joewalnes/websocketd)/92 | Turn any program that uses STDIN/STDOUT into a WebSocket server. Like inetd, but for WebSockets.  |
-| 16288 | 1957 | 332 | 7 days ago | [jaeger](https://github.com/jaegertracing/jaeger)/93 | CNCF Jaeger, a Distributed Tracing Platform |
-| 16271 | 636 | 118 | 2 months ago | [xbar](https://github.com/matryer/xbar)/94 | Put the output from any script or program into your macOS Menu Bar (the BitBar reboot) |
-| 15866 | 1625 | 269 | a month ago | [goreplay](https://github.com/buger/goreplay)/95 | GoReplay is an open-source tool for capturing and replaying live HTTP traffic into a test environment in order to continuously test your system with real data. It can be used to increase confidence in code deployments, configuration changes and infrastructure changes. |
-| 15573 | 2731 | 254 | 2 days ago | [Cloudreve](https://github.com/cloudreve/Cloudreve)/96 | 🌩支持多家云存储的云盘系统 (Self-hosted file management and sharing system, supports multiple storage providers) |
-| 15444 | 17229 | 0 | 8 months ago | [charts](https://github.com/helm/charts)/97 | ⚠️(OBSOLETE) Curated applications for Kubernetes |
-| 15218 | 1861 | 162 | 10 days ago | [redis](https://github.com/go-redis/redis)/98 | Type-safe Redis client for Golang |
-| 15131 | 1835 | 87 | 6 hours ago | [seaweedfs](https://github.com/seaweedfs/seaweedfs)/99 | SeaweedFS is a fast distributed storage system for blobs, objects, files, and data lake, for billions of files! Blob store has O(1) disk seek, cloud tiering. Filer supports Cloud Drive, cross-DC active-active replication, Kubernetes, POSIX FUSE mount, S3 API, S3 Gateway, Hadoop, WebDAV, encryption, Erasure Coding. |
-| 15073 | 425 | 12 | a month ago | [fx](https://github.com/antonmedv/fx)/100 | Terminal JSON viewer |
-| 15033 | 1591 | 291 | an hour ago | [podman](https://github.com/containers/podman)/101 | Podman: A tool for managing OCI containers and pods. |
-| 14856 | 1198 | 0 | 11 months ago | [ultimate-go](https://github.com/hoanhan101/ultimate-go)/102 | The Ultimate Go Study Guide |
-| 14797 | 537 | 125 | 2 days ago | [docker-slim](https://github.com/docker-slim/docker-slim)/103 | DockerSlim (docker-slim): Don't change anything in your Docker container image and minify it by up to 30x (and for compiled languages even more) making it secure too! (free and open source) |
-| 14582 | 1814 | 743 | 10 hours ago | [vitess](https://github.com/vitessio/vitess)/104 | Vitess is a database clustering system for horizontal scaling of MySQL. |
-| 14484 | 379 | 56 | 4 days ago | [bubbletea](https://github.com/charmbracelet/bubbletea)/105 | A powerful little TUI framework 🏗 |
-| 14385 | 1367 | 71 | 2 months ago | [httprouter](https://github.com/julienschmidt/httprouter)/106 | A high performance HTTP request router that scales well |
-| 14293 | 1277 | 88 | 5 months ago | [cayley](https://github.com/cayleygraph/cayley)/107 | An open-source graph database |
-| 14280 | 4391 | 180 | 2 hours ago | [kops](https://github.com/kubernetes/kops)/108 | Kubernetes Operations (kOps) - Production Grade k8s Installation, Upgrades and Management |
-| 14150 | 4203 | 23 | 12 hours ago | [gin-vue-admin](https://github.com/flipped-aurora/gin-vue-admin)/109 | 基于vite+vue3+gin搭建的开发基础平台（支持TS,JS混用），集成jwt鉴权，权限管理，动态路由，显隐可控组件，分页封装，多点登录拦截，资源权限，上传下载，代码生成器，表单生成器等开发必备功能。 |
-| 14116 | 984 | 156 | 1 year, 5 months ago | [hey](https://github.com/rakyll/hey)/110 | HTTP load generator, ApacheBench (ab) replacement |
-| 14077 | 1916 | 4 | a month ago | [learngo](https://github.com/inancgumus/learngo)/111 | 1000+ Hand-Crafted Go Examples, Exercises, and Quizzes |
-| 14052 | 2768 | 1179 | a day ago | [kubo](https://github.com/ipfs/kubo)/112 | IPFS implementation in Go |
-| 14001 | 771 | 114 | 9 hours ago | [authelia](https://github.com/authelia/authelia)/113 | The Single Sign-On Multi-Factor portal for web apps |
-| 13942 | 1841 | 93 | 12 hours ago | [grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway)/114 | gRPC to JSON proxy generator following the gRPC HTTP spec |
-| 13899 | 8170 | 123 | 54 minutes ago | [fabric](https://github.com/hyperledger/fabric)/115 | Hyperledger Fabric is an enterprise-grade permissioned distributed ledger framework for developing solutions and applications. Its modular and versatile design satisfies a broad range of industry use cases. It offers a unique approach to consensus that enables performance at scale while preserving privacy. |
-| 13896 | 3249 | 325 | a day ago | [packer](https://github.com/hashicorp/packer)/116 | Packer is a tool for creating identical machine images for multiple platforms from a single source configuration. |
-| 13871 | 756 | 22 | an hour ago | [wtf](https://github.com/wtfutil/wtf)/117 | The personal information dashboard for your terminal |
-| 13794 | 2079 | 581 | 14 days ago | [cadvisor](https://github.com/google/cadvisor)/118 | Analyzes resource usage and performance characteristics of running containers. |
-| 13643 | 2453 | 24 | 1 year, 3 months ago | [algorithm-pattern](https://github.com/greyireland/algorithm-pattern)/119 | 算法模板，最科学的刷题方式，最快速的刷题路径，你值得拥有~ |
-| 13635 | 1286 | 254 | 7 hours ago | [trivy](https://github.com/aquasecurity/trivy)/120 | Scanner for vulnerabilities in container images, file systems, and Git repositories, as well as for configuration issues and hard-coded secrets |
-| 13623 | 980 | 49 | 20 days ago | [kubectx](https://github.com/ahmetb/kubectx)/121 | Faster way to switch between clusters and namespaces in kubectl |
-| 13416 | 749 | 1424 | 4 hours ago | [pulumi](https://github.com/pulumi/pulumi)/122 | Pulumi - Universal Infrastructure as Code. Your Cloud, Your Language, Your Way 🚀 |
-| 13286 | 6860 | 301 | an hour ago | [ingress-nginx](https://github.com/kubernetes/ingress-nginx)/123 | Ingress-NGINX Controller for Kubernetes |
-| 13184 | 506 | 73 | 23 days ago | [ctop](https://github.com/bcicen/ctop)/124 | Top-like interface for container metrics |
-| 13173 | 1443 | 610 | 21 minutes ago | [skaffold](https://github.com/GoogleContainerTools/skaffold)/125 | Easy and Repeatable Kubernetes Development |
-| 13142 | 1380 | 39 | 7 hours ago | [transfer.sh](https://github.com/dutchcoders/transfer.sh)/126 | Easy and fast file sharing from the command-line. |
-| 13114 | 2395 | 13 | 7 days ago | [brook](https://github.com/txthinking/brook)/127 | A cross-platform network tool designed for developers. 一个为开发者设计的跨平台网络工具. |
-| 13090 | 1867 | 84 | 4 years ago | [bolt](https://github.com/boltdb/bolt)/128 | An embedded key/value database for Go. |
-| 13022 | 1098 | 0 | 1 year, 11 months ago | [dep](https://github.com/golang/dep)/129 | Go dependency management tool experiment (deprecated) |
-| 13021 | 1253 | 72 | 11 days ago | [hydra](https://github.com/ory/hydra)/130 | OpenID Certified™ OpenID Connect and OAuth Provider written in Go - cloud native, security-first, open source API security for your infrastructure. SDKs for any language. Works with Hardware Security Modules. Compatible with MITREid. |
-| 12994 | 1093 | 692 | 9 hours ago | [gvisor](https://github.com/google/gvisor)/131 | Application Kernel for Containers |
-| 12985 | 2498 | 89 | a month ago | [kcptun](https://github.com/xtaci/kcptun)/132 | A Stable & Secure Tunnel based on KCP with N:M multiplexing and FEC. Available for ARM, MIPS, 386 and AMD64。KCPプロトコルに基づく安全なトンネル。KCP 프로토콜을 기반으로 하는 보안 터널입니다。 |
-| 12837 | 359 | 288 | 18 hours ago | [dolt](https://github.com/dolthub/dolt)/133 | Dolt – It's Git for Data |
-| 12779 | 1741 | 989 | 8 hours ago | [cilium](https://github.com/cilium/cilium)/134 | eBPF-based Networking, Security, and Observability |
-| 12687 | 1414 | 89 | 4 months ago | [revel](https://github.com/revel/revel)/135 | A high productivity, full-stack web framework for the Go language. |
-| 12623 | 1294 | 103 | a day ago | [excelize](https://github.com/qax-os/excelize)/136 | Go language library for reading and writing Microsoft Excel™ (XLAM / XLSM / XLSX / XLTM / XLTX) spreadsheets |
-| 12608 | 2690 | 295 | 3 years ago | [codis](https://github.com/CodisLabs/codis)/137 | Proxy based Redis cluster solution supporting pipeline and scaling dynamically |
-| 12604 | 950 | 13 | 1 year, 9 months ago | [chaosmonkey](https://github.com/Netflix/chaosmonkey)/138 | Chaos Monkey is a resiliency tool that helps applications tolerate random instance failures. |
-| 12586 | 1376 | 60 | 4 days ago | [casbin](https://github.com/casbin/casbin)/139 | An authorization library that supports access control models like ACL, RBAC, ABAC in Golang |
-| 12579 | 2521 | 86 | 7 days ago | [goproxy](https://github.com/snail007/goproxy)/140 | 🔥  Proxy is a high performance HTTP(S) proxies, SOCKS5 proxies,WEBSOCKET, TCP, UDP proxy server implemented by golang. Now, it supports chain-style proxies,nat forwarding in different lan,TCP/UDP port forwarding, SSH forwarding.Proxy是golang实现的高性能http,https,websocket,tcp,socks5代理服务器,支持内网穿透,链式代理,通讯加密,智能HTTP,SOCKS5代理,黑白名单,限速,限流量,限连接数,跨平台,KCP支持,认证API。 |
-| 12524 | 2137 | 100 | 5 days ago | [mysql](https://github.com/go-sql-driver/mysql)/141 | Go MySQL Driver is a MySQL driver for Go's (golang) database/sql package |
-| 12521 | 1201 | 647 | an hour ago | [AdGuardHome](https://github.com/AdguardTeam/AdGuardHome)/142 | Network-wide ads & trackers blocking DNS server |
-| 12460 | 958 | 298 | 4 months ago | [sqlx](https://github.com/jmoiron/sqlx)/143 | general purpose extensions to golang's database/sql |
-| 12436 | 1243 | 2238 | 49 minutes ago | [teleport](https://github.com/gravitational/teleport)/144 | The easiest, most secure way to access infrastructure. |
-| 12422 | 1464 | 21 | 4 months ago | [gods](https://github.com/emirpasic/gods)/145 | GoDS (Go Data Structures) - Sets, Lists, Stacks, Maps, Trees, Queues, and much more |
-| 12132 | 1629 | 1273 | 24 minutes ago | [nomad](https://github.com/hashicorp/nomad)/146 | Nomad is an easy-to-use, flexible, and performant workload orchestrator that can deploy a mix of microservice, batch, containerized, and non-containerized applications. Nomad is easy to operate and scale and has native Consul and Vault integrations. |
-| 12092 | 791 | 29 | 12 days ago | [chi](https://github.com/go-chi/chi)/147 | lightweight, idiomatic and composable router for building Go HTTP services |
-| 12029 | 757 | 94 | 1 year, 6 months ago | [termui](https://github.com/gizak/termui)/148 | Golang terminal dashboard |
-| 11969 | 591 | 54 | 2 years ago | [primitive](https://github.com/fogleman/primitive)/149 | Reproducing images with geometric primitives. |
-| 11884 | 2375 | 435 | 15 hours ago | [containerd](https://github.com/containerd/containerd)/150 | An open and reliable container runtime |
-| 11848 | 4980 | 709 | 13 minutes ago | [telegraf](https://github.com/influxdata/telegraf)/151 | The plugin-driven server agent for collecting & reporting metrics. |
-| 11777 | 858 | 4 | 2 months ago | [goquery](https://github.com/PuerkitoBio/goquery)/152 | A little like that j-thing, only in Go. |
-| 11757 | 2478 | 83 | 2 years ago | [pan-light](https://github.com/peterq/pan-light)/153 | 百度网盘不限速客户端, golang + qt5, 跨平台图形界面 |
-| 11664 | 1192 | 107 | 2 months ago | [bettercap](https://github.com/bettercap/bettercap)/154 | The Swiss Army knife for 802.11, BLE, IPv4 and IPv6 networks reconnaissance and MITM attacks. |
-| 11663 | 1648 | 300 | 9 hours ago | [milvus](https://github.com/milvus-io/milvus)/155 | Vector database for scalable similarity search and AI applications. |
-| 11639 | 1301 | 40 | 1 year, 4 months ago | [groupcache](https://github.com/golang/groupcache)/156 | groupcache is a caching and cache-filling library, intended as a replacement for memcached in many cases. |
-| 11612 | 11519 | 2530 | 14 days ago | [lantern](https://github.com/getlantern/lantern)/157 | Lantern官方版本下载 蓝灯 翻墙 代理 科学上网 外网 加速器 梯子 路由 lantern proxy vpn censorship-circumvention censorship gfw accelerator |
-| 11596 | 2406 | 578 | a day ago | [argo-workflows](https://github.com/argoproj/argo-workflows)/158 | Workflow engine for Kubernetes |
-| 11564 | 3668 | 104 | 5 hours ago | [dashboard](https://github.com/kubernetes/dashboard)/159 | General-purpose web UI for Kubernetes clusters |
-| 11550 | 643 | 43 | 8 hours ago | [watchtower](https://github.com/containrrr/watchtower)/160 | A process for automating Docker container base image updates.  |
-| 11500 | 1134 | 14 | 5 years ago | [martini](https://github.com/go-martini/martini)/161 | Classy web framework for Go |
-| 11449 | 651 | 261 | an hour ago | [ent](https://github.com/ent/ent)/162 | An entity framework for Go |
-| 11402 | 623 | 441 | 26 days ago | [tinygo](https://github.com/tinygo-org/tinygo)/163 | Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM. |
-| 11400 | 1785 | 5 | a month ago | [Halfrost-Field](https://github.com/halfrost/Halfrost-Field)/164 | ✍🏻 这里是写博客的地方 —— Halfrost-Field 冰霜之地 |
-| 11376 | 1115 | 247 | 15 hours ago | [nats-server](https://github.com/nats-io/nats-server)/165 | High-Performance server for NATS.io, the cloud and edge native messaging system. |
-| 11321 | 274 | 51 | 4 months ago | [gron](https://github.com/tomnomnom/gron)/166 | Make JSON greppable! |
-| 11282 | 529 | 184 | 6 days ago | [gopherjs](https://github.com/gopherjs/gopherjs)/167 | A compiler from Go to JavaScript for running Go code in a browser |
-| 11268 | 996 | 21 | 2 days ago | [micro](https://github.com/micro/micro)/168 | API first services platform |
-| 11258 | 1842 | 30 | 1 year, 2 months ago | [7days-golang](https://github.com/geektutu/7days-golang)/169 | 7 days golang programs from scratch (web framework Gee, distributed cache GeeCache, object relational mapping ORM framework GeeORM, rpc framework GeeRPC etc)  7天用Go动手写/从零实现系列 |
-| 11226 | 904 | 204 | 19 days ago | [go](https://github.com/json-iterator/go)/170 | A high-performance 100% compatible drop-in replacement of "encoding/json" |
-| 11224 | 4543 | 1068 | 34 minutes ago | [beats](https://github.com/elastic/beats)/171 | :tropical_fish: Beats - Lightweight shippers for Elasticsearch & Logstash  |
-| 11213 | 993 | 9 | 21 days ago | [badger](https://github.com/dgraph-io/badger)/172 | Fast key-value DB in Go. |
-| 11212 | 1008 | 221 | 3 months ago | [validator](https://github.com/go-playground/validator)/173 | :100:Go Struct and Field validation, including Cross Field, Cross Struct, Map, Slice and Array diving |
-| 11131 | 353 | 17 | 27 days ago | [age](https://github.com/FiloSottile/age)/174 | A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. |
-| 11086 | 481 | 39 | 10 hours ago | [zinc](https://github.com/zinclabs/zinc)/175 | ZincSearch. A lightweight alternative to elasticsearch that requires minimal resources, written in Go. |
-| 10989 | 1073 | 116 | an hour ago | [golangci-lint](https://github.com/golangci/golangci-lint)/176 | Fast linters Runner for Go |
-| 10919 | 548 | 42 | a day ago | [rqlite](https://github.com/rqlite/rqlite)/177 | The lightweight, distributed relational database built on SQLite |
-| 10862 | 717 | 51 | 8 days ago | [gjson](https://github.com/tidwall/gjson)/178 | Get JSON values quickly - JSON parser for Go |
-| 10861 | 1119 | 536 | 2 days ago | [kaniko](https://github.com/GoogleContainerTools/kaniko)/179 | Build Container Images In Kubernetes |
-| 10855 | 1661 | 238 | a day ago | [thanos](https://github.com/thanos-io/thanos)/180 | Highly available Prometheus setup with long term storage capabilities. A CNCF Incubating project. |
-| 10816 | 1640 | 332 | 9 hours ago | [kubesphere](https://github.com/kubesphere/kubesphere)/181 | The container platform tailored for Kubernetes multi-cloud, datacenter, and edge management ⎈ 🖥 ☁️ |
-| 10757 | 1094 | 14 | 5 days ago | [night](https://github.com/talkgo/night)/182 | Weekly Go Online Meetup via Bilibili｜Go 夜读｜通过 bilibili 在线直播的方式分享 Go 相关的技术话题，每天大家在微信/telegram/Slack 上及时沟通交流编程技术话题。 |
-| 10693 | 2027 | 1 | 4 days ago | [gotraining](https://github.com/ardanlabs/gotraining)/183 | Go Training Class Material :  |
-| 10686 | 1878 | 5 | 3 days ago | [Go](https://github.com/TheAlgorithms/Go)/184 | Algorithms implemented in Go for beginners, following best practices. |
-| 10659 | 850 | 217 | 22 days ago | [MailHog](https://github.com/mailhog/MailHog)/185 | Web and API based SMTP testing |
-| 10575 | 2005 | 320 | 7 days ago | [git-lfs](https://github.com/git-lfs/git-lfs)/186 | Git extension for versioning large files |
-| 10561 | 502 | 66 | 19 hours ago | [wails](https://github.com/wailsapp/wails)/187 | Create beautiful applications using Go |
-| 10516 | 631 | 312 | 3 months ago | [sops](https://github.com/mozilla/sops)/188 | Simple and flexible tool for managing secrets |
-| 10508 | 729 | 19 | 3 hours ago | [goreleaser](https://github.com/goreleaser/goreleaser)/189 | Deliver Go binaries as fast and easily as possible |
-| 10504 | 981 | 73 | 5 days ago | [gitleaks](https://github.com/zricethezav/gitleaks)/190 | Protect and discover secrets using Gitleaks 🔑 |
-| 10498 | 674 | 84 | 4 years ago | [grumpy](https://github.com/google/grumpy)/191 | Grumpy is a Python to Go source code transcompiler and runtime. |
-| 10420 | 495 | 45 | 3 months ago | [sampler](https://github.com/sqshq/sampler)/192 | Tool for shell commands execution, visualization and alerting. Configured with a simple YAML file. |
-| 10417 | 1009 | 139 | 1 year, 21 days ago | [jwt-go](https://github.com/dgrijalva/jwt-go)/193 | ARCHIVE - Golang implementation of JSON Web Tokens (JWT). This project is now maintained at: |
-| 10363 | 2776 | 1747 | 16 hours ago | [argo-cd](https://github.com/argoproj/argo-cd)/194 | Declarative continuous deployment for Kubernetes. |
-| 10353 | 710 | 194 | 15 days ago | [nebula](https://github.com/slackhq/nebula)/195 | A scalable overlay networking tool with a focus on performance, simplicity and security |
-| 10322 | 1199 | 141 | 2 days ago | [kind](https://github.com/kubernetes-sigs/kind)/196 | Kubernetes IN Docker - local clusters for testing Kubernetes |
-| 10282 | 1169 | 252 | 11 days ago | [gh-ost](https://github.com/github/gh-ost)/197 | GitHub's Online Schema-migration Tool for MySQL |
-| 10270 | 756 | 75 | 10 months ago | [OpenDiablo2](https://github.com/OpenDiablo2/OpenDiablo2)/198 | An open source re-implementation of Diablo 2 |
-| 10269 | 2392 | 182 | 7 hours ago | [rook](https://github.com/rook/rook)/199 | Storage Orchestration for Kubernetes |
-| 10126 | 1417 | 104 | 1 year, 7 months ago | [cron](https://github.com/robfig/cron)/200 | a cron library for go |
-| 10049 | 422 | 42 | 1 year, 6 months ago | [wuzz](https://github.com/asciimoo/wuzz)/201 | Interactive cli tool for HTTP inspection |
-| 10029 | 364 | 1 | 13 days ago | [caire](https://github.com/esimov/caire)/202 | Content aware image resize library |
-| 9938 | 202 | 90 | a month ago | [glow](https://github.com/charmbracelet/glow)/203 | Render markdown on the CLI, with pizzazz! 💅🏻 |
-| 9812 | 745 | 28 | 15 days ago | [cheat](https://github.com/cheat/cheat)/204 | cheat allows you to create and view interactive cheatsheets on the command-line. It was designed to help remind *nix system administrators of options for commands that they use frequently, but not frequently enough to remember. |
-| 9763 | 1258 | 82 | 4 months ago | [webrtc](https://github.com/pion/webrtc)/205 | Pure Go implementation of the WebRTC API |
-| 9669 | 312 | 33 | a month ago | [duf](https://github.com/muesli/duf)/206 | Disk Usage/Free Utility - a better 'df' alternative |
-| 9630 | 1734 | 39 | a day ago | [coredns](https://github.com/coredns/coredns)/207 | CoreDNS is a DNS server that chains plugins |
-| 9617 | 379 | 23 | 4 months ago | [comcast](https://github.com/tylertreat/comcast)/208 | Simulating shitty network connections so you can build better systems. |
-| 9605 | 153 | 23 | 5 days ago | [gum](https://github.com/charmbracelet/gum)/209 | A tool for glamorous shell scripts 🎀 |
-| 9553 | 1014 | 215 | 11 hours ago | [migrate](https://github.com/golang-migrate/migrate)/210 | Database migrations. CLI and Golang library. |
-| 9547 | 1349 | 156 | 7 days ago | [nuclei](https://github.com/projectdiscovery/nuclei)/211 | Fast and customizable vulnerability scanner based on simple YAML based DSL. |
-| 9505 | 1794 | 325 | 5 days ago | [runc](https://github.com/opencontainers/runc)/212 | CLI tool for spawning and running containers according to the OCI specification |
-| 9464 | 1601 | 127 | 14 hours ago | [Xray-core](https://github.com/XTLS/Xray-core)/213 | Xray, Penetrates Everything. Also the best v2ray-core, with XTLS support. Fully compatible configuration. |
-| 9457 | 1823 | 255 | 5 days ago | [gost](https://github.com/ginuerzh/gost)/214 | GO Simple Tunnel - a simple tunnel written in golang |
-| 9438 | 1044 | 76 | 7 hours ago | [vuls](https://github.com/future-architect/vuls)/215 | Agent-less vulnerability scanner for Linux, FreeBSD, Container, WordPress, Programming language libraries, Network devices |
-| 9438 | 1579 | 57 | 39 minutes ago | [sealos](https://github.com/labring/sealos)/216 | sealos is a kubernetes distribution. Let's sealos run kubernetes:v1.24.0 in 3 minutes! |
-| 9425 | 505 | 218 | 9 days ago | [direnv](https://github.com/direnv/direnv)/217 | unclutter your .profile |
-| 9381 | 714 | 354 | 1 year, 11 months ago | [qt](https://github.com/therecipe/qt)/218 | Qt binding for Go (Golang) with support for Windows / macOS / Linux / FreeBSD / Android / iOS / Sailfish OS / Raspberry Pi / AsteroidOS / Ubuntu Touch / JavaScript / WebAssembly |
-| 9257 | 1700 | 242 | a day ago | [cert-manager](https://github.com/cert-manager/cert-manager)/219 | Automatically provision and manage TLS certificates in Kubernetes |
-| 9242 | 1256 | 16 | a month ago | [redigo](https://github.com/gomodule/redigo)/220 | Go client for Redis |
-| 9186 | 871 | 4 | 31 minutes ago | [dnscrypt-proxy](https://github.com/DNSCrypt/dnscrypt-proxy)/221 | dnscrypt-proxy 2 - A flexible DNS proxy, with support for encrypted DNS protocols. |
-| 9121 | 1420 | 35 | a month ago | [chat](https://github.com/tinode/chat)/222 | Instant messaging platform. Backend in Go. Clients: Swift iOS, Java Android, JS webapp, scriptable command line; chatbots |
-| 9098 | 1541 | 266 | 12 days ago | [sarama](https://github.com/Shopify/sarama)/223 | Sarama is a Go library for Apache Kafka. |
-| 9067 | 1107 | 91 | 9 hours ago | [trufflehog](https://github.com/trufflesecurity/trufflehog)/224 | Find credentials all over the place |
-| 9055 | 1506 | 164 | 3 days ago | [crawlab](https://github.com/crawlab-team/crawlab)/225 | Distributed web crawler admin platform for spiders management regardless of languages and frameworks. 分布式爬虫管理平台，支持任何语言和框架 |
-| 8983 | 1470 | 52 | 5 hours ago | [Open-IM-Server](https://github.com/OpenIMSDK/Open-IM-Server)/226 | 即时通讯IM |
-| 8980 | 1095 | 14 | 5 days ago | [clair](https://github.com/quay/clair)/227 | Vulnerability Static Analysis for Containers |
-| 8952 | 1085 | 36 | 2 hours ago | [ants](https://github.com/panjf2000/ants)/228 | 🐜🐜🐜 ants is a high-performance and low-cost goroutine pool in Go, inspired by fasthttp./ ants 是一个高性能且低损耗的 goroutine 池。 |
-| 8948 | 530 | 215 | 2 hours ago | [turborepo](https://github.com/vercel/turborepo)/229 | The High-performance Build System for JavaScript & TypeScript Codebases |
-| 8923 | 485 | 86 | 2 months ago | [wire](https://github.com/google/wire)/230 | Compile-time Dependency Injection for Go |
-| 8915 | 333 | 154 | 4 days ago | [lima](https://github.com/lima-vm/lima)/231 | Linux virtual machines, typically on macOS, for running containerd |
-| 8854 | 908 | 502 | 2 years ago | [rkt](https://github.com/rkt/rkt)/232 | [Project ended] rkt is a pod-native container engine for Linux. It is composable, secure, and built on standards. |
-| 8837 | 309 | 37 | 1 year, 1 month ago | [textql](https://github.com/dinedal/textql)/233 | Execute SQL against structured text like CSV or TSV |
-| 8832 | 1961 | 33 | 5 months ago | [The-Golang-Standard-Library-by-Example](https://github.com/polaris1119/The-Golang-Standard-Library-by-Example)/234 | Golang标准库。对于程序员而言，标准库与语言本身同样重要，它好比一个百宝箱，能为各种常见的任务提供完美的解决方案。以示例驱动的方式讲解Golang的标准库。 |
-| 8772 | 1039 | 264 | 16 hours ago | [linkerd2](https://github.com/linkerd/linkerd2)/235 | Ultralight, security-first service mesh for Kubernetes. Main repo for Linkerd 2.x. |
-| 8759 | 1869 | 191 | 4 days ago | [kustomize](https://github.com/kubernetes-sigs/kustomize)/236 | Customization of kubernetes YAML configurations |
-| 8755 | 1797 | 48 | a day ago | [go-github](https://github.com/google/go-github)/237 | Go library for accessing the GitHub v3 API |
-| 8731 | 778 | 193 | 2 months ago | [graphql](https://github.com/graphql-go/graphql)/238 | An implementation of GraphQL for Go / Golang |
-| 8729 | 498 | 14 | 5 months ago | [qrcp](https://github.com/claudiodangelis/qrcp)/239 | :zap: Transfer files over wifi from your computer to your mobile device by scanning a QR code without leaving the terminal. |
-| 8683 | 542 | 965 | 7 hours ago | [tailscale](https://github.com/tailscale/tailscale)/240 | The easiest, most secure way to use WireGuard and 2FA. |
-| 8649 | 1558 | 83 | 11 months ago | [protobuf](https://github.com/golang/protobuf)/241 | Go support for Google's protocol buffers |
-| 8591 | 371 | 285 | 10 months ago | [up](https://github.com/apex/up)/242 | Deploy infinitely scalable serverless apps, apis, and sites in seconds to AWS. |
-| 8563 | 635 | 275 | 4 days ago | [bleve](https://github.com/blevesearch/bleve)/243 | A modern text indexing library for go |
-| 8528 | 722 | 19 | 12 days ago | [go-cloud](https://github.com/google/go-cloud)/244 | The Go Cloud Development Kit (Go CDK): A library and tools for open cloud development in Go. |
-| 8504 | 1180 | 77 | 10 months ago | [golearn](https://github.com/sjwhitworth/golearn)/245 | Machine Learning for Go |
-| 8487 | 656 | 50 | 4 hours ago | [listmonk](https://github.com/knadh/listmonk)/246 | High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app. |
-| 8434 | 2045 | 0 | 5 months ago | [go-fundamental-programming](https://github.com/unknwon/go-fundamental-programming)/247 | 《Go 编程基础》是一套针对 Google 出品的 Go 语言的视频语音教程，主要面向新手级别的学习者。 |
-| 8423 | 556 | 73 | 1 year, 9 days ago | [gocui](https://github.com/jroimartin/gocui)/248 | Minimalist Go package aimed at creating Console User Interfaces. |
-| 8422 | 1125 | 409 | 1 year, 2 months ago | [gdrive](https://github.com/prasmussen/gdrive)/249 | Google Drive CLI Client |
-| 8414 | 1156 | 74 | 7 days ago | [terraformer](https://github.com/GoogleCloudPlatform/terraformer)/250 | CLI tool to generate terraform files from existing infrastructure (reverse Terraform). Infrastructure to Code |
-| 8404 | 391 | 66 | a month ago | [toxiproxy](https://github.com/Shopify/toxiproxy)/251 | :alarm_clock: :fire: A TCP proxy to simulate network and system conditions for chaos and resiliency testing |
-| 8397 | 280 | 28 | 3 days ago | [pocketbase](https://github.com/pocketbase/pocketbase)/252 | Open Source realtime backend in 1 file |
-| 8363 | 3222 | 41 | 3 years ago | [GolangTraining](https://github.com/GoesToEleven/GolangTraining)/253 | Training for Golang (go language) |
-| 8313 | 1641 | 236 | 6 years ago | [cow](https://github.com/cyfdecyf/cow)/254 | HTTP proxy written in Go. COW can automatically identify blocked sites and use parent proxies to access. |
-| 8251 | 543 | 38 | 9 days ago | [gop](https://github.com/goplus/gop)/255 | The Go+ programming language is designed for engineering, STEM education, and data science. |
-| 8231 | 515 | 124 | a month ago | [tile38](https://github.com/tidwall/tile38)/256 | Real-time Geospatial and Geofencing |
-| 8221 | 298 | 94 | 23 hours ago | [yay](https://github.com/Jguer/yay)/257 | Yet another Yogurt - An AUR Helper written in Go |
-| 8197 | 1222 | 4000 | 2 days ago | [client](https://github.com/keybase/client)/258 | Keybase Go Library, Client, Service, OS X, iOS, Android, Electron |
-| 8184 | 1755 | 122 | 4 months ago | [livego](https://github.com/gwuhaolin/livego)/259 | live video streaming server in golang |
-| 8177 | 4739 | 212 | 8 hours ago | [origin](https://github.com/openshift/origin)/260 | Conformance test suite for OpenShift |
-| 8159 | 548 | 417 | 3 years ago | [glide](https://github.com/Masterminds/glide)/261 | Package Management for Golang |
-| 8157 | 728 | 125 | 2 years ago | [ui](https://github.com/andlabs/ui)/262 | Platform-native GUI library for Go. |
-| 8119 | 681 | 71 | 6 months ago | [webhook](https://github.com/adnanh/webhook)/263 | webhook is a lightweight incoming webhook server to run shell commands |
-| 8118 | 1372 | 91 | a day ago | [alist](https://github.com/alist-org/alist)/264 | 🗂️A file list program that supports multiple storage, powered by Gin and Solidjs. / 一个支持多存储的文件列表程序，使用 Gin 和 Solidjs。 |
-| 8102 | 1333 | 143 | 25 days ago | [gopsutil](https://github.com/shirou/gopsutil)/265 | psutil for golang |
-| 8030 | 1238 | 59 | 4 months ago | [soar](https://github.com/XiaoMi/soar)/266 | SQL Optimizer And Rewriter |
-| 8029 | 657 | 42 | 10 days ago | [chromedp](https://github.com/chromedp/chromedp)/267 | A faster, simpler way to drive browsers supporting the Chrome DevTools Protocol. |
-| 8021 | 1150 | 300 | 2 hours ago | [gf](https://github.com/gogf/gf)/268 | GoFrame is a modular, powerful, high-performance and enterprise-class application development framework of Golang.  |
-| 7999 | 907 | 116 | 20 hours ago | [gqlgen](https://github.com/99designs/gqlgen)/269 | go generate based graphql server library |
-| 7925 | 1481 | 281 | 7 minutes ago | [gophish](https://github.com/gophish/gophish)/270 | Open-Source Phishing Toolkit |
-| 7905 | 1150 | 563 | 2 months ago | [go-swagger](https://github.com/go-swagger/go-swagger)/271 | Swagger 2.0 implementation for go |
-| 7895 | 657 | 26 | a day ago | [kompose](https://github.com/kubernetes/kompose)/272 | Go from Docker Compose to Kubernetes |
-| 7881 | 967 | 170 | 3 months ago | [gobot](https://github.com/hybridgroup/gobot)/273 | Golang framework for robotics, drones, and the Internet of Things (IoT) |
-| 7876 | 610 | 0 | 11 months ago | [flynn](https://github.com/flynn/flynn)/274 | [UNMAINTAINED] A next generation open source platform as a service (PaaS) |
-| 7867 | 638 | 42 | 1 year, 8 months ago | [errors](https://github.com/pkg/errors)/275 | Simple error handling primitives |
-| 7864 | 1366 | 156 | 4 years ago | [confd](https://github.com/kelseyhightower/confd)/276 | Manage local application configuration files using templates and data from etcd or consul |
-| 7849 | 536 | 84 | 23 days ago | [air](https://github.com/cosmtrek/air)/277 | ☁️ Live reload for Go apps |
-| 7837 | 553 | 61 | 11 days ago | [mock](https://github.com/golang/mock)/278 | GoMock is a mocking framework for the Go programming language. |
-| 7833 | 1922 | 69 | 21 hours ago | [aws-sdk-go](https://github.com/aws/aws-sdk-go)/279 | AWS SDK for the Go programming language. |
-| 7818 | 1884 | 175 | 12 days ago | [node_exporter](https://github.com/prometheus/node_exporter)/280 | Exporter for machine metrics |
-| 7788 | 278 | 122 | 13 days ago | [immudb](https://github.com/codenotary/immudb)/281 | immudb - immutable database based on zero trust, SQL and Key-Value, tamperproof, data change history |
-| 7787 | 593 | 114 | 4 months ago | [cortex](https://github.com/cortexlabs/cortex)/282 | Production infrastructure for machine learning at scale |
-| 7785 | 364 | 124 | 3 hours ago | [infracost](https://github.com/infracost/infracost)/283 | Cloud cost estimates for Terraform in pull requests💰📉 Love your cloud bill! |
-| 7770 | 731 | 115 | 23 days ago | [robotgo](https://github.com/go-vgo/robotgo)/284 | RobotGo, Go Native cross-platform GUI automation  @vcaesar |
-| 7763 | 264 | 351 | 52 minutes ago | [earthly](https://github.com/earthly/earthly)/285 | The effortless CI/CD framework that runs anywhere |
-| 7741 | 130 | 23 | 1 year, 4 months ago | [up](https://github.com/akavel/up)/286 | Ultimate Plumber is a tool for writing Linux pipes with instant live preview |
-| 7705 | 945 | 163 | 9 days ago | [chisel](https://github.com/jpillora/chisel)/287 | A fast TCP/UDP tunnel over HTTP |
-| 7692 | 422 | 48 | a month ago | [server](https://github.com/gotify/server)/288 | A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui) |
-| 7643 | 926 | 395 | 3 hours ago | [tyk](https://github.com/TykTechnologies/tyk)/289 | Tyk Open Source API Gateway written in Go, supporting REST, GraphQL, TCP and gRPC protocols |
-| 7634 | 7029 | 3639 | 3 hours ago | [terraform-provider-aws](https://github.com/hashicorp/terraform-provider-aws)/290 | Terraform AWS provider |
-| 7594 | 1427 | 102 | 2 months ago | [Amass](https://github.com/OWASP/Amass)/291 | In-depth Attack Surface Mapping and Asset Discovery |
-| 7574 | 861 | 141 | 4 months ago | [ffuf](https://github.com/ffuf/ffuf)/292 | Fast web fuzzer written in Go |
-| 7535 | 860 | 283 | 3 months ago | [pq](https://github.com/lib/pq)/293 | Pure Go Postgres driver for database/sql |
-| 7521 | 293 | 68 | a day ago | [usql](https://github.com/xo/usql)/294 | Universal command-line interface for SQL databases |
-| 7493 | 962 | 321 | a day ago | [linuxkit](https://github.com/linuxkit/linuxkit)/295 | A toolkit for building secure, portable and lean operating systems for containers |
-| 7484 | 1342 | 12 | a day ago | [oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh)/296 | A prompt theme engine for any shell. |
-| 7479 | 281 | 294 | 11 months ago | [noms](https://github.com/attic-labs/noms)/297 | The versioned, forkable, syncable database |
-| 7456 | 6275 | 84 | a day ago | [go-ibax](https://github.com/IBAX-io/go-ibax)/298 | An innovative Blockchain Protocol Platform, which everyone can deploy their own applications quickly and easily, such as Dapp, DeFi, DAO, Cross-Blockchain transactions, etc.  |
-| 7427 | 365 | 55 | 13 days ago | [grpcurl](https://github.com/fullstorydev/grpcurl)/299 | Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers |
-| 7421 | 463 | 69 | 1 year, 7 days ago | [lorca](https://github.com/zserge/lorca)/300 | Build cross-platform modern desktop apps in Go + HTML5 |
-| 7421 | 2691 | 339 | 6 days ago | [flannel](https://github.com/flannel-io/flannel)/301 | flannel is a network fabric for containers, designed for Kubernetes |
-| 7414 | 628 | 206 | 7 hours ago | [kratos](https://github.com/ory/kratos)/302 | Next-gen identity server (think Auth0, Okta, Firebase) with Ory-hardened authentication, MFA, FIDO2, TOTP, WebAuthn, profile management, identity schemas, social sign in, registration, account recovery, passwordless. Golang, headless, API-only - without templating or theming headaches. Available as a cloud service. |
-| 7409 | 615 | 46 | 5 days ago | [pgweb](https://github.com/sosedoff/pgweb)/303 | Cross-platform client for PostgreSQL databases |
-| 7398 | 526 | 150 | 3 months ago | [goconvey](https://github.com/smartystreets/goconvey)/304 | Go testing in the browser. Integrates with `go test`. Write behavioral tests in Go. |
-| 7396 | 2268 | 49 | 9 days ago | [phoneinfoga](https://github.com/sundowndev/phoneinfoga)/305 | Information gathering & OSINT framework for phone numbers |
-| 7389 | 341 | 17 | a month ago | [termshark](https://github.com/gcla/termshark)/306 | A terminal UI for tshark, inspired by Wireshark |
-| 7386 | 158 | 34 | 13 days ago | [NoiseTorch](https://github.com/noisetorch/NoiseTorch)/307 | Real-time microphone noise suppression on Linux. |
-| 7381 | 285 | 83 | 26 days ago | [lo](https://github.com/samber/lo)/308 | 💥  A Lodash-style Go library based on Go 1.18+ Generics (map, filter, contains, find...) |
-| 7339 | 800 | 26 | 2 days ago | [dtm](https://github.com/dtm-labs/dtm)/309 | A service orchestrator for distributed transactions, supports workflow, saga, tcc, xa, 2-phase message, outbox patterns, supports many languages. |
-| 7321 | 435 | 92 | 12 days ago | [tview](https://github.com/rivo/tview)/310 | Terminal UI library with rich, interactive widgets — written in Golang |
-| 7307 | 3221 | 284 | an hour ago | [prometheus-operator](https://github.com/prometheus-operator/prometheus-operator)/311 | Prometheus Operator creates/configures/manages Prometheus clusters atop Kubernetes |
-| 7296 | 1392 | 375 | 21 hours ago | [dex](https://github.com/dexidp/dex)/312 | OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors |
-| 7283 | 1547 | 270 | 22 hours ago | [pipeline](https://github.com/tektoncd/pipeline)/313 | A cloud-native Pipeline resource. |
-| 7250 | 397 | 73 | 1 year, 11 months ago | [gotop](https://github.com/cjbassi/gotop)/314 | A terminal based graphical activity monitor inspired by gtop and vtop |
-| 7247 | 790 | 50 | 13 days ago | [fsnotify](https://github.com/fsnotify/fsnotify)/315 | Cross-platform file system notifications for Go. |
-| 7247 | 370 | 16 | 3 hours ago | [chezmoi](https://github.com/twpayne/chezmoi)/316 | Manage your dotfiles across multiple diverse machines, securely. |
-| 7240 | 584 | 11 | a day ago | [negroni](https://github.com/urfave/negroni)/317 | Idiomatic HTTP Middleware for Golang |
-| 7220 | 993 | 272 | 4 days ago | [cfssl](https://github.com/cloudflare/cfssl)/318 | CFSSL: Cloudflare's PKI and TLS toolkit |
-| 7207 | 147 | 58 | 15 days ago | [litestream](https://github.com/benbjohnson/litestream)/319 | Streaming replication for SQLite. |
-| 7183 | 445 | 25 | 6 months ago | [wego](https://github.com/schachmat/wego)/320 | weather app for the terminal |
-| 7180 | 1095 | 15 | 4 days ago | [rpcx](https://github.com/smallnest/rpcx)/321 | Best microservices framework in Go, like alibaba Dubbo, but with more features, Scale easily. Try it. Test it. If you feel it's better, use it! 𝐉𝐚𝐯𝐚有𝐝𝐮𝐛𝐛𝐨, 𝐆𝐨𝐥𝐚𝐧𝐠有𝐫𝐩𝐜𝐱! build for cloud! |
-| 7163 | 971 | 121 | 5 hours ago | [quic-go](https://github.com/lucas-clemente/quic-go)/322 | A QUIC implementation in pure go |
-| 7153 | 1683 | 6 | 2 years ago | [pholcus](https://github.com/andeya/pholcus)/323 | Pholcus is a distributed high-concurrency crawler software written in pure golang |
-| 7151 | 386 | 49 | 20 hours ago | [headscale](https://github.com/juanfont/headscale)/324 | An open source, self-hosted implementation of the Tailscale control server |
-| 7145 | 711 | 187 | 2 days ago | [fission](https://github.com/fission/fission)/325 | Fast and Simple Serverless Functions for Kubernetes |
-| 7122 | 346 | 4 | 3 months ago | [fathom](https://github.com/usefathom/fathom)/326 | Fathom Lite. Simple, privacy-focused website analytics. Built with Golang & Preact. |
-| 7106 | 331 | 11 | 4 years ago | [go-internals](https://github.com/teh-cmc/go-internals)/327 | A book about the internals of the Go programming language. |
-| 7073 | 232 | 44 | a month ago | [peco](https://github.com/peco/peco)/328 | Simplistic interactive filtering tool |
-| 7035 | 1553 | 40 | 7 hours ago | [go-admin](https://github.com/go-admin-team/go-admin)/329 | 基于Gin + Vue + Element UI的前后端分离权限管理系统脚手架（包含了：多租户的支持，基础用户管理功能，jwt鉴权，代码生成器，RBAC资源控制，表单构建，定时任务等）3分钟构建自己的中后台项目；文档：https://doc.go-admin.dev   Demo： https://www.go-admin.dev Antd 订阅版：https://preview.go-admin.dev |
-| 7012 | 628 | 227 | a month ago | [fabio](https://github.com/fabiolb/fabio)/330 | Consul Load-Balancing made simple |
-| 7009 | 957 | 288 | 3 hours ago | [opa](https://github.com/open-policy-agent/opa)/331 | An open source, general-purpose policy engine. |
-| 6977 | 671 | 514 | an hour ago | [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)/332 | VictoriaMetrics: fast, cost-effective monitoring solution and time series database |
-| 6976 | 1129 | 91 | 5 months ago | [elastic](https://github.com/olivere/elastic)/333 | Deprecated: Use the official Elasticsearch client for Go at https://github.com/elastic/go-elasticsearch |
-| 6948 | 1530 | 165 | 4 months ago | [falcon-plus](https://github.com/open-falcon/falcon-plus)/334 |  An open-source and enterprise-level monitoring system. |
-| 6943 | 531 | 31 | a month ago | [buffalo](https://github.com/gobuffalo/buffalo)/335 | Rapid Web Development w/ Go |
-| 6931 | 460 | 262 | 14 hours ago | [ebiten](https://github.com/hajimehoshi/ebiten)/336 | Ebitengine - A dead simple 2D game library for Go |
-| 6913 | 1800 | 50 | a day ago | [Yearning](https://github.com/cookieY/Yearning)/337 | 🐳 A most popular sql audit platform for mysql  |
-| 6911 | 1131 | 5 | 28 days ago | [flux](https://github.com/fluxcd/flux)/338 | Successor: https://github.com/fluxcd/flux2 — The GitOps Kubernetes operator |
-| 6886 | 2139 | 713 | 2 days ago | [distribution](https://github.com/distribution/distribution)/339 | The toolkit to pack, ship, store, and deliver container content |
-| 6874 | 796 | 7 | 6 days ago | [mongo-go-driver](https://github.com/mongodb/mongo-go-driver)/340 | The Go driver for MongoDB |
-| 6857 | 746 | 200 | 8 months ago | [kubeless](https://github.com/vmware-archive/kubeless)/341 | Kubernetes Native Serverless Framework |
-| 6847 | 801 | 42 | 15 days ago | [gnet](https://github.com/panjf2000/gnet)/342 | 🚀 gnet is a high-performance, lightweight, non-blocking, event-driven networking framework written in pure Go./ gnet 是一个高性能、轻量级、非阻塞的事件驱动 Go 网络框架。 |
-| 6814 | 559 | 134 | 9 months ago | [otto](https://github.com/robertkrimen/otto)/343 | A JavaScript interpreter in Go (golang) |
-| 6753 | 403 | 107 | 26 days ago | [zerolog](https://github.com/rs/zerolog)/344 | Zero Allocation JSON Logger |
-| 6706 | 506 | 19 | a day ago | [filestash](https://github.com/mickael-kerjean/filestash)/345 | 🦄 A modern web client for SFTP, S3, FTP, WebDAV, Git, Minio, LDAP, CalDAV, CardDAV, Mysql, Backblaze, ... |
-| 6687 | 651 | 93 | 3 months ago | [aws-vault](https://github.com/99designs/aws-vault)/346 | A vault for securely storing and accessing AWS credentials in development environments |
-| 6680 | 369 | 47 | a day ago | [roadrunner](https://github.com/roadrunner-server/roadrunner)/347 | 🤯 High-performance PHP application server, process manager written in Go and powered with plugins |
-| 6678 | 1736 | 0 | 2 months ago | [golang-design-pattern](https://github.com/senghoo/golang-design-pattern)/348 | 设计模式 Golang实现－《研磨设计模式》读书笔记 |
-| 6678 | 879 | 158 | 4 days ago | [swag](https://github.com/swaggo/swag)/349 | Automatically generate RESTful API documentation with Swagger 2.0 for Go. |
-| 6662 | 3456 | 47 | 2 years ago | [shadowsocks-go](https://github.com/shadowsocks/shadowsocks-go)/350 | go port of shadowsocks (Deprecated) |
-| 6598 | 785 | 25 | 1 year, 4 months ago | [go-datastructures](https://github.com/Workiva/go-datastructures)/351 | A collection of useful, performant, and threadsafe Go datastructures. |
-| 6576 | 810 | 4444 | 40 minutes ago | [sourcegraph](https://github.com/sourcegraph/sourcegraph)/352 | Universal code search (self-hosted) |
-| 6564 | 2511 | 69 | 14 hours ago | [client-go](https://github.com/kubernetes/client-go)/353 | Go client for Kubernetes. |
-| 6554 | 524 | 80 | a month ago | [resty](https://github.com/go-resty/resty)/354 | Simple HTTP and REST client library for Go |
-| 6541 | 1105 | 400 | a day ago | [velero](https://github.com/vmware-tanzu/velero)/355 | Backup and migrate Kubernetes applications and their persistent volumes |
-| 6515 | 733 | 43 | a month ago | [gorush](https://github.com/appleboy/gorush)/356 | A push notification server written in Go (Golang). |
-| 6513 | 1982 | 1072 | 2 years ago | [machine](https://github.com/docker/machine)/357 | Machine management for a container-centric world |
-| 6496 | 813 | 855 | 23 hours ago | [concourse](https://github.com/concourse/concourse)/358 | Concourse is a container-based continuous thing-doer written in Go. |
-| 6544 | 783 | 308 | 2 years ago | [xorm](https://github.com/go-xorm/xorm)/359 | Simple and Powerful ORM for Go, support mysql,postgres,tidb,sqlite3,mssql,oracle, Moved to https://gitea.com/xorm/xorm |
-| 6487 | 1674 | 52 | 2 months ago | [goim](https://github.com/Terry-Mao/goim)/360 | goim |
-| 6469 | 1011 | 9 | 2 months ago | [dns](https://github.com/miekg/dns)/361 | DNS library in Go |
-| 6451 | 438 | 49 | an hour ago | [kubescape](https://github.com/kubescape/kubescape)/362 | Kubescape is a K8s open-source tool providing a multi-cloud K8s single pane of glass, including risk analysis, security compliance, RBAC visualizer and image vulnerabilities scanning.  |
-| 6439 | 818 | 220 | 8 months ago | [machinery](https://github.com/RichardKnop/machinery)/363 | Machinery is an asynchronous task queue/job queue based on distributed message passing. |
-| 6431 | 766 | 65 | 2 years ago | [go-cache](https://github.com/patrickmn/go-cache)/364 | An in-memory key:value store/cache (similar to Memcached) library for Go, suitable for single-machine applications. |
-| 6420 | 934 | 68 | a month ago | [gobuster](https://github.com/OJ/gobuster)/365 | Directory/File, DNS and VHost busting tool written in Go |
-| 6417 | 484 | 59 | 2 days ago | [imgproxy](https://github.com/imgproxy/imgproxy)/366 | Fast and secure standalone server for resizing and converting remote images |
-| 6392 | 945 | 17 | 14 hours ago | [go-clean-arch](https://github.com/bxcodec/go-clean-arch)/367 | Go (Golang) Clean Architecture based on Reading Uncle Bob's Clean Architecture |
-| 6392 | 307 | 74 | 2 days ago | [go-app](https://github.com/maxence-charriere/go-app)/368 | A package to build progressive web apps with Go programming language and WebAssembly. |
-| 6371 | 678 | 461 | 10 months ago | [os](https://github.com/rancher/os)/369 | Tiny Linux distro that runs the entire OS as Docker containers |
-| 6360 | 151 | 15 | 4 months ago | [jid](https://github.com/simeji/jid)/370 | json incremental digger |
-| 6350 | 2473 | 11 | 10 months ago | [gopl.io](https://github.com/adonovan/gopl.io)/371 | Example programs from "The Go Programming Language" |
-| 6347 | 2066 | 60 | 16 days ago | [tools](https://github.com/golang/tools)/372 | [mirror] Go Tools |
-| 6345 | 645 | 495 | 2 months ago | [weave](https://github.com/weaveworks/weave)/373 | Simple, resilient multi-host containers networking and more. |
-| 6319 | 501 | 8 | 4 hours ago | [centrifugo](https://github.com/centrifugal/centrifugo)/374 | Scalable real-time messaging server in a language-agnostic way. Set up once and forever. |
-| 6316 | 362 | 56 | 18 days ago | [blackbox](https://github.com/StackExchange/blackbox)/375 | Safely store secrets in Git/Mercurial/Subversion |
-| 6302 | 823 | 28 | 22 days ago | [raft](https://github.com/hashicorp/raft)/376 | Golang implementation of the Raft consensus protocol |
-| 6295 | 353 | 222 | 16 minutes ago | [pyroscope](https://github.com/pyroscope-io/pyroscope)/377 | Continuous Profiling Platform. Debug performance issues down to a single line of code |
-| 6280 | 1111 | 186 | 9 days ago | [terratest](https://github.com/gruntwork-io/terratest)/378 |  Terratest is a Go library that makes it easier to write automated tests for your infrastructure code. |
-| 6273 | 468 | 117 | a day ago | [owncast](https://github.com/owncast/owncast)/379 | Take control over your live stream video by running it yourself.  Streaming + chat out of the box. |
-| 6257 | 490 | 23 | 2 days ago | [gosec](https://github.com/securego/gosec)/380 | Golang security checker |
-| 6245 | 372 | 61 | 10 days ago | [yq](https://github.com/mikefarah/yq)/381 | yq is a portable command-line YAML, JSON, XML, CSV and properties processor |
-| 6232 | 1760 | 493 | 9 hours ago | [lnd](https://github.com/lightningnetwork/lnd)/382 | Lightning Network Daemon ⚡️ |
-| 6230 | 632 | 357 | 6 hours ago | [cadence](https://github.com/uber/cadence)/383 | Cadence is a distributed, scalable, durable, and highly available orchestration engine to execute asynchronous long-running business logic in a scalable and resilient way. |
-| 6221 | 559 | 98 | 13 days ago | [ginkgo](https://github.com/onsi/ginkgo)/384 | A Modern Testing Framework for Go |
-| 6218 | 535 | 80 | 3 hours ago | [juicefs](https://github.com/juicedata/juicefs)/385 | JuiceFS is a distributed POSIX file system built on top of Redis and S3. |
-| 6213 | 1894 | 2 | a month ago | [blockchain_guide](https://github.com/yeasy/blockchain_guide)/386 | Introduce blockchain related technologies, from theory to practice with bitcoin, ethereum and hyperledger. |
-| 6210 | 773 | 82 | 4 days ago | [nakama](https://github.com/heroiclabs/nakama)/387 | Distributed server for social and realtime games and apps. |
-| 6205 | 426 | 264 | 11 hours ago | [sqlc](https://github.com/kyleconroy/sqlc)/388 | Generate type-safe code from SQL |
-| 6202 | 1077 | 144 | 10 hours ago | [go-admin](https://github.com/GoAdminGroup/go-admin)/389 | A golang framework helps gopher to build a data visualization and admin panel in ten minutes |
-| 6164 | 434 | 66 | 3 years ago | [stern](https://github.com/wercker/stern)/390 | ⎈ Multi pod and container log tailing for Kubernetes |
-| 6156 | 835 | 334 | 1 year, 7 months ago | [walk](https://github.com/lxn/walk)/391 | A Windows GUI toolkit for the Go Programming Language |
-| 6139 | 369 | 17 | 10 months ago | [httpstat](https://github.com/davecheney/httpstat)/392 | It's like curl -v, with colours.  |
-| 6134 | 530 | 30 | 2 days ago | [gorse](https://github.com/gorse-io/gorse)/393 | An open source recommender system service written in Go |
-| 6101 | 778 | 478 | 3 hours ago | [terragrunt](https://github.com/gruntwork-io/terragrunt)/394 | Terragrunt is a thin wrapper for Terraform that provides extra tools for working with multiple Terraform modules. |
-| 6098 | 217 | 57 | 2 years ago | [slack-term](https://github.com/jpbruinsslot/slack-term)/395 | Slack client for your terminal |
-| 6079 | 1186 | 161 | 1 year, 11 months ago | [kingshard](https://github.com/flike/kingshard)/396 | A high-performance MySQL proxy |
-| 6075 | 482 | 50 | 1 year, 10 months ago | [riot](https://github.com/go-ego/riot)/397 | Go Open Source, Distributed, Simple and efficient Search Engine; Warning: This is V1 and beta version, because of big memory consume, and the V2 will be rewrite all code. |
-| 6048 | 592 | 43 | 4 months ago | [mapstructure](https://github.com/mitchellh/mapstructure)/398 | Go library for decoding generic map values into native Go structures and vice versa. |
-| 6037 | 874 | 48 | 21 days ago | [subfinder](https://github.com/projectdiscovery/subfinder)/399 | Subfinder is a subdomain discovery tool that discovers valid subdomains for websites. Designed as a passive framework to be useful for bug bounties and safe for penetration testing. |
-| 6017 | 306 | 5 | a day ago | [twirp](https://github.com/twitchtv/twirp)/400 | A simple RPC framework with protobuf service definitions |
-| 6008 | 471 | 241 | 20 days ago | [gonum](https://github.com/gonum/gonum)/401 | Gonum is a set of numeric libraries for the Go programming language. It contains libraries for matrices, statistics, optimization, and more |
-| 5992 | 439 | 394 | a month ago | [perkeep](https://github.com/perkeep/perkeep)/402 | Perkeep (née Camlistore) is your personal storage system for life: a way of storing, syncing, sharing, modelling and backing up content. |
-| 5990 | 425 | 281 | 5 months ago | [octant](https://github.com/vmware-tanzu/octant)/403 | Highly extensible platform for developers to better understand the complexity of Kubernetes clusters. |
-| 5990 | 298 | 126 | 2 months ago | [upspin](https://github.com/upspin/upspin)/404 | Upspin: A framework for naming everyone's everything. |
-| 5981 | 2966 | 190 | 8 hours ago | [autoscaler](https://github.com/kubernetes/autoscaler)/405 | Autoscaling components for Kubernetes |
-| 5979 | 173 | 7 | 28 days ago | [gitql](https://github.com/filhodanuvem/gitql)/406 | 💊 A git query language |
-| 5978 | 268 | 113 | 6 hours ago | [berty](https://github.com/berty/berty)/407 | Berty is a secure peer-to-peer messaging app that works with or without internet access, cellular data or trust in the network |
-| 5964 | 510 | 73 | a day ago | [bigcache](https://github.com/allegro/bigcache)/408 | Efficient cache for gigabytes of data written in Go. |
-| 5957 | 222 | 404 | 11 days ago | [tilt](https://github.com/tilt-dev/tilt)/409 | Define your dev environment as code. For microservice apps on Kubernetes. |
-| 5953 | 1555 | 169 | an hour ago | [operator-sdk](https://github.com/operator-framework/operator-sdk)/410 | SDK for building Kubernetes applications. Provides high level APIs, useful abstractions, and project scaffolding. |
-| 5933 | 167 | 16 | a month ago | [slides](https://github.com/maaslalani/slides)/411 | Terminal based presentation tool |
-| 5896 | 1653 | 220 | 30 days ago | [mindoc](https://github.com/mindoc-org/mindoc)/412 | Golang实现的基于beego框架的接口在线文档管理系统 |
-| 5872 | 554 | 238 | 11 days ago | [pgx](https://github.com/jackc/pgx)/413 | PostgreSQL driver and toolkit for Go |
-| 5866 | 930 | 305 | 2 months ago | [yaml](https://github.com/go-yaml/yaml)/414 | YAML support for the Go language. |
-| 5842 | 97 | 28 | 10 months ago | [bit](https://github.com/chriswalz/bit)/415 | Bit is a modern Git CLI |
-| 5837 | 769 | 191 | 6 months ago | [Dragonfly](https://github.com/dragonflyoss/Dragonfly)/416 | Dragonfly is an intelligent P2P based image and file distribution system. |
-| 5826 | 268 | 31 | 22 hours ago | [datree](https://github.com/datreeio/datree)/417 | Prevent Kubernetes misconfigurations from reaching production (again 😤 )! From code to cloud, Datree provides an E2E policy enforcement solution to run automatic checks for rule violations. See our docs: https://hub.datree.io |
-| 5819 | 1092 | 9 | 2 days ago | [gobyexample](https://github.com/mmcgrana/gobyexample)/418 | Go by Example |
-| 5797 | 232 | 44 | 2 years ago | [sshcode](https://github.com/coder/sshcode)/419 | Run VS Code on any server over SSH. |
-| 5796 | 1109 | 0 | 2 years ago | [classicswarm](https://github.com/docker-archive/classicswarm)/420 | Swarm Classic: a container clustering system. Not to be confused with Docker Swarm which is at https://github.com/docker/swarmkit |
-| 5762 | 1183 | 240 | 1 year, 6 months ago | [evilginx2](https://github.com/kgretzky/evilginx2)/421 | Standalone man-in-the-middle attack framework used for phishing login credentials along with session cookies, allowing for the bypass of 2-factor authentication |
-| 5756 | 202 | 120 | 22 hours ago | [git-bug](https://github.com/MichaelMure/git-bug)/422 | Distributed, offline-first bug tracker embedded in git, with bridges |
-| 5739 | 312 | 25 | a month ago | [gops](https://github.com/google/gops)/423 | A tool to list and diagnose Go processes currently running on your system |
-| 5729 | 511 | 52 | 6 days ago | [pprof](https://github.com/google/pprof)/424 | pprof is a tool for visualization and analysis of profiling data |
-| 5725 | 298 | 116 | 8 months ago | [beehive](https://github.com/muesli/beehive)/425 | A flexible event/agent & automation system with lots of bees 🐝 |
-| 5702 | 1675 | 25 | 17 days ago | [CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest)/426 | 🌩「自选优选 IP」测试 Cloudflare CDN 延迟和速度，获取最快 IP (IPv4 / IPv6)！另外也支持其他 CDN / 网站 IP ~ |
-| 5677 | 140 | 88 | 5 days ago | [colima](https://github.com/abiosoft/colima)/427 | Container runtimes on macOS (and Linux) with minimal setup |
-| 5676 | 1035 | 175 | 11 days ago | [go-cqhttp](https://github.com/Mrs4s/go-cqhttp)/428 | cqhttp的golang实现，轻量、原生跨平台. |
-| 5675 | 573 | 142 | a day ago | [crossplane](https://github.com/crossplane/crossplane)/429 | Cloud Native Control Planes |
-| 5674 | 353 | 138 | 18 hours ago | [task](https://github.com/go-task/task)/430 | A task runner / simpler Make alternative written in Go |
-| 5674 | 149 | 74 | 21 hours ago | [miller](https://github.com/johnkerl/miller)/431 | Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON |
-| 5648 | 1036 | 110 | 14 days ago | [oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy)/432 | A reverse proxy that provides authentication with Google, Azure, OpenID Connect and many more identity providers. |
-| 5638 | 745 | 463 | 2 minutes ago | [buildkit](https://github.com/moby/buildkit)/433 | concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit |
-| 5621 | 536 | 866 | 23 hours ago | [pachyderm](https://github.com/pachyderm/pachyderm)/434 | Data-Centric Pipelines and Data Versioning |
-| 5615 | 909 | 57 | 2 days ago | [bfe](https://github.com/bfenetworks/bfe)/435 | A modern layer 7 load balancer from baidu |
-| 5603 | 1372 | 36 | 1 year, 7 months ago | [go-gin-example](https://github.com/eddycjy/go-gin-example)/436 | An example of gin |
-| 5597 | 2106 | 116 | 2 years ago | [EasyDarwin](https://github.com/EasyDarwin/EasyDarwin)/437 | open source、high performance、industrial rtsp streaming server,a lot of optimization on streaming relay,KeyFrame cache,RESTful,and web management,also EasyDarwin support distributed load balancing,a simple streaming media cloud platform architecture.高性能开源RTSP流媒体服务器，基于go语言研发，维护和优化：RTSP推模式转发、RTSP拉模式转发、录像、检索、回放、关键帧缓存、秒开画面、RESTful接口、WEB后台管理、分布式负载均衡，基于EasyDarwin构建出了一套基础的流媒体云视频平台架构！ |
-| 5593 | 482 | 79 | 4 years ago | [godep](https://github.com/tools/godep)/438 | dependency tool for go |
-| 5589 | 626 | 37 | a day ago | [buildah](https://github.com/containers/buildah)/439 | A tool that facilitates building OCI images. |
-| 5583 | 985 | 16 | 8 days ago | [HackBrowserData](https://github.com/moonD4rk/HackBrowserData)/440 | Decrypt passwords/cookies/history/bookmarks from the browser. 一款可全平台运行的浏览器数据导出解密工具。 |
-| 5565 | 1947 | 241 | 2 days ago | [external-dns](https://github.com/kubernetes-sigs/external-dns)/441 | Configure external DNS servers (AWS Route53, Google CloudDNS and others) for Kubernetes Ingresses and Services |
-| 5556 | 560 | 11 | 2 days ago | [color](https://github.com/fatih/color)/442 | Color package for Go (golang) |
-| 5551 | 1118 | 83 | a day ago | [kubebuilder](https://github.com/kubernetes-sigs/kubebuilder)/443 | Kubebuilder - SDK for building Kubernetes APIs using CRDs |
-| 5541 | 1498 | 2 | 8 months ago | [docker-ce](https://github.com/docker/docker-ce)/444 | :warning: This repository is deprecated and will be archived (Docker CE itself is NOT deprecated) see the https://github.com/docker/docker-ce/blob/master/README.md :warning: |
-| 5510 | 699 | 450 | a month ago | [scope](https://github.com/weaveworks/scope)/445 | Monitoring, visualisation & management for Docker & Kubernetes |
-| 5486 | 293 | 113 | 6 days ago | [crowdsec](https://github.com/crowdsecurity/crowdsec)/446 | CrowdSec - the open-source and participative IPS able to analyze visitor behavior & provide an adapted response to all kinds of attacks. It also leverages the crowd power to generate a global CTI database to protect the user network. |
-| 5484 | 364 | 40 | 5 months ago | [ethr](https://github.com/microsoft/ethr)/447 | Ethr is a Comprehensive Network Measurement Tool for TCP, UDP & ICMP. |
-| 5484 | 734 | 158 | a day ago | [lego](https://github.com/go-acme/lego)/448 | Let's Encrypt/ACME client and library written in Go |
-| 5481 | 571 | 97 | 7 days ago | [serf](https://github.com/hashicorp/serf)/449 | Service orchestration and management tool. |
-| 5481 | 413 | 30 | 2 years ago | [ponzu](https://github.com/ponzu-cms/ponzu)/450 | Headless CMS with automatic JSON API. Featuring auto-HTTPS from Let's Encrypt, HTTP/2 Server Push, and flexible server framework written in Go. |
-| 5455 | 515 | 11 | 2 months ago | [seesaw](https://github.com/google/seesaw)/451 | Seesaw v2 is a Linux Virtual Server (LVS) based load balancing platform. |
-| 5452 | 462 | 23 | 3 months ago | [evio](https://github.com/tidwall/evio)/452 | Fast event-loop networking for Go |
-| 5445 | 537 | 161 | 1 year, 5 months ago | [govalidator](https://github.com/asaskevich/govalidator)/453 | [Go] Package of validators and sanitizers for strings, numerics, slices and structs |
-| 5426 | 814 | 74 | 4 years ago | [gitrob](https://github.com/michenriksen/gitrob)/454 | Reconnaissance tool for GitHub organizations |
-| 5409 | 724 | 227 | a month ago | [protobuf](https://github.com/gogo/protobuf)/455 | [Deprecated] Protocol Buffers for Go with Gadgets |
-| 5398 | 280 | 54 | 16 days ago | [go-flutter](https://github.com/go-flutter-desktop/go-flutter)/456 | Flutter on Windows, MacOS and Linux - based on Flutter Embedding, Go and GLFW. |
-| 5392 | 292 | 94 | a day ago | [reviewdog](https://github.com/reviewdog/reviewdog)/457 | 🐶 Automated code review tool integrated with any code analysis tools regardless of programming language |
-| 5385 | 353 | 12 | 2 months ago | [goproxy](https://github.com/goproxyio/goproxy)/458 | A global proxy for Go modules. |
-| 5365 | 797 | 54 | 2 months ago | [xlsx](https://github.com/tealeg/xlsx)/459 | Go (golang) library for reading and writing XLSX files.  |
-| 5361 | 615 | 192 | 2 hours ago | [keda](https://github.com/kedacore/keda)/460 |  KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event driven scale for any container running in Kubernetes  |
-| 5349 | 369 | 14 | 2 months ago | [traitor](https://github.com/liamg/traitor)/461 | :arrow_up: :skull_and_crossbones: :fire: Automatic Linux privesc via exploitation of low-hanging fruit e.g. gtfobins, pwnkit, dirty pipe, +w docker.sock |
-| 5338 | 498 | 76 | 7 hours ago | [sealed-secrets](https://github.com/bitnami-labs/sealed-secrets)/462 | A Kubernetes controller and tool for one-way encrypted Secrets |
-| 5323 | 819 | 98 | a month ago | [goleveldb](https://github.com/syndtr/goleveldb)/463 | LevelDB key/value database in Go. |
-| 5314 | 1856 | 141 | 4 years ago | [cloud-torrent](https://github.com/jpillora/cloud-torrent)/464 | ☁️ Cloud Torrent: a self-hosted remote torrent client |
-| 5252 | 416 | 428 | 17 hours ago | [telepresence](https://github.com/telepresenceio/telepresence)/465 | Local development against a remote Kubernetes or OpenShift cluster |
-| 5249 | 301 | 69 | 2 months ago | [godotenv](https://github.com/joho/godotenv)/466 | A Go port of Ruby's dotenv library (Loads environment variables from `.env`.) |
-| 5227 | 345 | 60 | 3 years ago | [go-spew](https://github.com/davecgh/go-spew)/467 | Implements a deep pretty printer for Go data structures to aid in debugging |
-| 5220 | 1372 | 308 | 11 hours ago | [kubeedge](https://github.com/kubeedge/kubeedge)/468 | Kubernetes Native Edge Computing Framework (project under CNCF) |
-| 5217 | 382 | 146 | 2 years ago | [fn](https://github.com/fnproject/fn)/469 | The container native, cloud agnostic serverless platform. |
-| 5207 | 1245 | 2 | 7 months ago | [Introduction-to-Golang](https://github.com/0voice/Introduction-to-Golang)/470 | 【未来服务器端编程语言】最全空降golang资料补给包（满血战斗），包含文章，书籍，作者论文，理论分析，开源框架，云原生，大佬视频，大厂实战分享ppt |
-| 5199 | 583 | 116 | 15 days ago | [kafka-go](https://github.com/segmentio/kafka-go)/471 | Kafka library in Go |
-| 5199 | 504 | 72 | 2 months ago | [lura](https://github.com/luraproject/lura)/472 | Ultra performant API Gateway with middlewares. A project hosted at The Linux Foundation |
-| 5179 | 384 | 113 | 9 days ago | [pg](https://github.com/go-pg/pg)/473 | Golang ORM with focus on PostgreSQL features and performance |
-| 5178 | 568 | 106 | 4 months ago | [hound](https://github.com/hound-search/hound)/474 | Lightning fast code searching made easy |
-| 5171 | 540 | 4 | 10 months ago | [1m-go-websockets](https://github.com/eranyanay/1m-go-websockets)/475 | handling 1M websockets connections in Go |
-| 5168 | 144 | 49 | a day ago | [buf](https://github.com/bufbuild/buf)/476 | A new way of working with Protocol Buffers. |
-| 5150 | 679 | 169 | a month ago | [semaphore](https://github.com/ansible-semaphore/semaphore)/477 | Modern UI for Ansible |
-| 5135 | 733 | 496 | a day ago | [atlantis](https://github.com/runatlantis/atlantis)/478 | Terraform Pull Request Automation |
-| 5133 | 1832 | 384 | 19 days ago | [alertmanager](https://github.com/prometheus/alertmanager)/479 | Prometheus Alertmanager |
-| 5129 | 455 | 74 | 5 days ago | [sqlboiler](https://github.com/volatiletech/sqlboiler)/480 | Generate a Go ORM tailored to your database schema. |
-| 5128 | 353 | 70 | 29 days ago | [kraken](https://github.com/uber/kraken)/481 | P2P Docker registry capable of distributing TBs of data in seconds |
-| 5116 | 648 | 298 | 6 hours ago | [chaos-mesh](https://github.com/chaos-mesh/chaos-mesh)/482 | A Chaos Engineering Platform for Kubernetes. |
-| 5110 | 1767 | 542 | an hour ago | [tendermint](https://github.com/tendermint/tendermint)/483 | ⟁ Tendermint Core (BFT Consensus) in Go |
-| 5109 | 512 | 181 | 10 days ago | [matterbridge](https://github.com/42wim/matterbridge)/484 | bridge between mattermost, IRC, gitter, xmpp, slack, discord, telegram, rocketchat, twitch, ssh-chat, zulip, whatsapp, keybase, matrix, microsoft teams, nextcloud, mumble, vk and more with REST API (mattermost not required!) |
-| 5101 | 276 | 51 | 3 months ago | [alda](https://github.com/alda-lang/alda)/485 | A music programming language for musicians. :notes: |
-| 5100 | 390 | 55 | 3 months ago | [squirrel](https://github.com/Masterminds/squirrel)/486 | Fluent SQL generation for golang |
-| 5090 | 672 | 24 | a month ago | [mobile](https://github.com/golang/mobile)/487 | [mirror] Go on Mobile |
-| 5090 | 960 | 38 | 3 days ago | [kube-bench](https://github.com/aquasecurity/kube-bench)/488 | Checks whether Kubernetes is deployed according to security best practices as defined in the CIS Kubernetes Benchmark |
-| 5088 | 419 | 329 | 16 hours ago | [temporal](https://github.com/temporalio/temporal)/489 | Temporal service |
-| 5086 | 483 | 9 | 6 months ago | [nes](https://github.com/fogleman/nes)/490 | NES emulator written in Go. |
-| 5080 | 899 | 21 | 2 days ago | [nightingale](https://github.com/ccfos/nightingale)/491 | An enterprise-level cloud-native monitoring system, which can be used as drop-in replacement of Prometheus for alerting and Grafana for visualization. |
-| 5076 | 937 | 147 | 5 years ago | [battery-historian](https://github.com/google/battery-historian)/492 | Battery Historian is a tool to analyze battery consumers using Android "bugreport" files. |
-| 5075 | 1217 | 243 | 3 years ago | [oauth2_proxy](https://github.com/bitly/oauth2_proxy)/493 | A reverse proxy that provides authentication with Google, Github or other provider |
-| 5072 | 669 | 179 | 22 days ago | [metallb](https://github.com/metallb/metallb)/494 | A network load-balancer implementation for Kubernetes using standard routing protocols |
-| 5068 | 283 | 44 | 24 days ago | [ferret](https://github.com/MontFerret/ferret)/495 | Declarative web scraping |
-| 5057 | 887 | 76 | 9 days ago | [zinx](https://github.com/aceld/zinx)/496 | 基于Golang轻量级TCP并发服务器框架 |
-| 5052 | 686 | 60 | 11 months ago | [qor](https://github.com/qor/qor)/497 | QOR is a set of libraries written in Go that abstracts common features needed for business applications, CMSs, and E-commerce systems. |
-| 5052 | 270 | 78 | 9 months ago | [promptui](https://github.com/manifoldco/promptui)/498 | Interactive prompt for command-line applications |
-| 5039 | 957 | 283 | 18 days ago | [gopacket](https://github.com/google/gopacket)/499 | Provides packet processing capabilities for Go |
-| 5033 | 578 | 48 | 11 minutes ago | [skopeo](https://github.com/containers/skopeo)/500 | Work with remote images registries - retrieving information, images, signing content |
-| 5010 | 350 | 45 | 2 years ago | [prototool](https://github.com/uber/prototool)/501 | Your Swiss Army Knife for Protocol Buffers |
-| 5005 | 267 | 76 | 21 days ago | [sh](https://github.com/mvdan/sh)/502 | A shell parser, formatter, and interpreter with bash support; includes shfmt |
-| 4987 | 293 | 24 | 2 days ago | [krew](https://github.com/kubernetes-sigs/krew)/503 | 📦 Find and install kubectl plugins |
-| 4985 | 592 | 205 | 1 year, 9 months ago | [blackfriday](https://github.com/russross/blackfriday)/504 | Blackfriday: a markdown processor for Go |
-| 4979 | 413 | 122 | 2 years ago | [govendor](https://github.com/kardianos/govendor)/505 | Use Go Modules. |
-| 4978 | 686 | 66 | 3 years ago | [gocode](https://github.com/nsf/gocode)/506 | An autocompletion daemon for the Go programming language |
-| 4971 | 1187 | 96 | 11 months ago | [trojan-go](https://github.com/p4gefau1t/trojan-go)/507 | Go实现的Trojan代理，支持多路复用/路由功能/CDN中转/Shadowsocks混淆插件，多平台，无依赖。A Trojan proxy written in Go. An unidentifiable mechanism that helps you bypass GFW. https://p4gefau1t.github.io/trojan-go/ |
-| 4966 | 548 | 53 | 3 months ago | [gopher-lua](https://github.com/yuin/gopher-lua)/508 | GopherLua: VM and compiler for Lua in Go |
-| 4961 | 726 | 233 | 2 months ago | [gocv](https://github.com/hybridgroup/gocv)/509 | Go package for computer vision using OpenCV 4 and beyond. |
-| 4950 | 926 | 198 | 2 months ago | [goproxy](https://github.com/elazarl/goproxy)/510 | An HTTP proxy library for Go |
-| 4944 | 563 | 228 | 2 years ago | [go-git](https://github.com/src-d/go-git)/511 | Project has been moved to: https://github.com/go-git/go-git |
-| 4940 | 433 | 23 | 2 days ago | [tfsec](https://github.com/aquasecurity/tfsec)/512 | Security scanner for your Terraform code |
-| 4933 | 268 | 67 | an hour ago | [ko](https://github.com/google/ko)/513 | Build and deploy Go applications on Kubernetes |
-| 4933 | 917 | 501 | 3 years ago | [firefly-proxy](https://github.com/yinghuocho/firefly-proxy)/514 | A proxy software to help circumventing the Great Firewall. |
-| 4922 | 378 | 85 | 2 years ago | [find](https://github.com/schollz/find)/515 | High-precision indoor positioning framework for most wifi-enabled devices. |
-| 4921 | 1724 | 216 | 13 days ago | [btcd](https://github.com/btcsuite/btcd)/516 | An alternative full node bitcoin implementation written in Go (golang) |
-| 4909 | 517 | 27 | a day ago | [kitex](https://github.com/cloudwego/kitex)/517 | A high-performance and strong-extensibility Go RPC framework that helps developers build microservices. |
-| 4902 | 321 | 503 | 12 minutes ago | [go-tools](https://github.com/dominikh/go-tools)/518 | Staticcheck - The advanced Go linter |
-| 4901 | 399 | 54 | 24 days ago | [ssh-chat](https://github.com/shazow/ssh-chat)/519 | Chat over SSH. |
-| 4889 | 826 | 180 | 2 months ago | [chaosblade](https://github.com/chaosblade-io/chaosblade)/520 | An easy to use and powerful chaos engineering experiment toolkit.（阿里巴巴开源的一款简单易用、功能强大的混沌实验注入工具） |
-| 4880 | 437 | 56 | a month ago | [goss](https://github.com/aelsabbahy/goss)/521 | Quick and Easy server testing/validation |
-| 4864 | 267 | 125 | 3 years ago | [awless](https://github.com/wallix/awless)/522 | A Mighty CLI for AWS |
-| 4860 | 805 | 3 | 4 years ago | [freegeoip](https://github.com/fiorix/freegeoip)/523 | IP geolocation web server |
-| 4859 | 460 | 56 | 16 days ago | [go-echarts](https://github.com/go-echarts/go-echarts)/524 | 🎨 The adorable charts library for Golang |
-| 4847 | 424 | 9 | 4 years ago | [grace](https://github.com/facebookarchive/grace)/525 | Graceful restart & zero downtime deploy for Go servers. |
-| 4832 | 700 | 177 | 13 hours ago | [cortex](https://github.com/cortexproject/cortex)/526 | A horizontally scalable, highly available, multi-tenant, long term Prometheus. |
-| 4823 | 485 | 10 | 2 days ago | [goa](https://github.com/goadesign/goa)/527 | Design-based APIs and microservices in Go |
-| 4814 | 273 | 277 | 11 days ago | [elvish](https://github.com/elves/elvish)/528 | Elvish = Expressive Programming Language + Versatile Interactive Shell |
-| 4813 | 208 | 26 | a month ago | [faktory](https://github.com/contribsys/faktory)/529 | Language-agnostic persistent background job server |
-| 4801 | 569 | 98 | 27 days ago | [go-grpc-middleware](https://github.com/grpc-ecosystem/go-grpc-middleware)/530 | Golang gRPC Middlewares: interceptor chaining, auth, logging, retries and more. |
-| 4795 | 110 | 26 | 23 minutes ago | [lipgloss](https://github.com/charmbracelet/lipgloss)/531 | Style definitions for nice terminal layouts 👄 |
-| 4780 | 257 | 96 | 6 days ago | [yaegi](https://github.com/traefik/yaegi)/532 | Yaegi is Another Elegant Go Interpreter |
-| 4780 | 224 | 39 | 5 months ago | [gaia](https://github.com/gaia-pipeline/gaia)/533 | Build powerful pipelines in any programming language. |
-| 4768 | 315 | 79 | 27 days ago | [netmaker](https://github.com/gravitl/netmaker)/534 | Netmaker makes networks with WireGuard. Netmaker automates fast, secure, and distributed virtual networks. |
-| 4767 | 195 | 9 | a day ago | [ddosify](https://github.com/ddosify/ddosify)/535 | High-performance load testing tool, written in Golang. For distributed and Geo-targeted load testing: Ddosify Cloud - https://ddosify.com 🚀 |
-| 4761 | 747 | 103 | 3 months ago | [go-socket.io](https://github.com/googollee/go-socket.io)/536 | socket.io library for golang, a realtime application framework. |
-| 4760 | 342 | 32 | 5 years ago | [boom](https://github.com/rakyll/boom)/537 | HTTP(S) load generator, ApacheBench (ab) replacement, written in Go |
-| 4755 | 432 | 91 | 20 days ago | [gopass](https://github.com/gopasspw/gopass)/538 | The slightly more awesome standard unix password manager for teams |
-| 4754 | 255 | 78 | 21 hours ago | [k0s](https://github.com/k0sproject/k0s)/539 | k0s - The Zero Friction Kubernetes by Team Lens |
-| 4752 | 213 | 146 | 18 days ago | [lf](https://github.com/gokcehan/lf)/540 | Terminal file manager |
-| 4751 | 819 | 103 | 3 years ago | [aquatone](https://github.com/michenriksen/aquatone)/541 | A Tool for Domain Flyovers |
-| 4745 | 645 | 146 | 12 minutes ago | [agones](https://github.com/googleforgames/agones)/542 | Dedicated Game Server Hosting and Scaling for Multiplayer Games on Kubernetes |
-| 4727 | 164 | 157 | 2 minutes ago | [FerretDB](https://github.com/FerretDB/FerretDB)/543 | A truly Open Source MongoDB alternative |
-| 4722 | 440 | 112 | a month ago | [afero](https://github.com/spf13/afero)/544 | A FileSystem Abstraction System for Go |
-| 4717 | 1036 | 145 | 1 year, 8 months ago | [gocron](https://github.com/ouqiang/gocron)/545 | 定时任务管理系统 |
-| 4712 | 460 | 280 | 22 minutes ago | [benthos](https://github.com/benthosdev/benthos)/546 | Fancy stream processing made operationally mundane |
-| 4702 | 260 | 18 | 4 months ago | [hetty](https://github.com/dstotijn/hetty)/547 | An HTTP toolkit for security research. |
-| 4690 | 783 | 278 | 2 days ago | [go-libp2p](https://github.com/libp2p/go-libp2p)/548 | libp2p implementation in Go |
-| 4688 | 408 | 53 | 4 months ago | [jsonparser](https://github.com/buger/jsonparser)/549 | One of the fastest alternative JSON parser for Go that does not require schema |
-| 4670 | 309 | 10 | 1 year, 1 month ago | [ws](https://github.com/gobwas/ws)/550 | Tiny WebSocket library for Go. |
-| 4669 | 950 | 170 | a day ago | [serving](https://github.com/knative/serving)/551 | Kubernetes-based, scale-to-zero, request-driven compute |
-| 4657 | 276 | 70 | 2 months ago | [watermill](https://github.com/ThreeDotsLabs/watermill)/552 | Building event-driven applications the easy way in Go. |
-| 4654 | 325 | 60 | 2 days ago | [CasaOS](https://github.com/IceWhaleTech/CasaOS)/553 | CasaOS - A simple, easy-to-use, elegant open-source Home Cloud system. |
-| 4653 | 411 | 13 | a day ago | [sftpgo](https://github.com/drakkan/sftpgo)/554 | Fully featured and highly configurable SFTP server with optional HTTP/S, FTP/S and WebDAV support - S3, Google Cloud Storage, Azure Blob |
-| 4649 | 404 | 57 | a day ago | [easegress](https://github.com/megaease/easegress)/555 | A Cloud Native traffic orchestration system |
-| 4640 | 354 | 62 | 5 days ago | [go-sqlmock](https://github.com/DATA-DOG/go-sqlmock)/556 | Sql mock driver for golang to test database interactions |
-| 4635 | 298 | 36 | a day ago | [k3sup](https://github.com/alexellis/k3sup)/557 | bootstrap Kubernetes with k3s over SSH < 1 min 🚀 |
-| 4626 | 590 | 42 | 3 years ago | [go.uuid](https://github.com/satori/go.uuid)/558 | UUID package for Go |
-| 4625 | 824 | 387 | 9 months ago | [orchestrator](https://github.com/openark/orchestrator)/559 | MySQL replication topology management and HA |
-| 4619 | 350 | 60 | 1 year, 7 months ago | [jocko](https://github.com/travisjeffery/jocko)/560 | Kafka implemented in Golang with built-in coordination (No ZK dep, single binary install, Cloud Native) |
-| 4615 | 592 | 7 | 3 hours ago | [go-ast-book](https://github.com/chai2010/go-ast-book)/561 | :books: 《Go语言定制指南》(原名：Go语法树入门/开源免费图书/Go语言进阶/掌握抽象语法树/Go语言AST) |
-| 4608 | 393 | 95 | 30 days ago | [gorgonia](https://github.com/gorgonia/gorgonia)/562 | Gorgonia is a library that helps facilitate machine learning in Go. |
-| 4606 | 149 | 7 | 3 months ago | [gore](https://github.com/x-motemen/gore)/563 |   Yet another Go REPL that works nicely. Featured with line editing, code completion, and more. |
-| 4600 | 317 | 130 | a day ago | [certificates](https://github.com/smallstep/certificates)/564 | 🛡️ A private certificate authority (X.509 & SSH) & ACME server for secure automated certificate management, so you can use TLS everywhere & SSO for SSH. |
-| 4590 | 924 | 262 | 2 years ago | [registrator](https://github.com/gliderlabs/registrator)/565 | Service registry bridge for Docker with pluggable adapters |
-| 4586 | 304 | 100 | 1 year, 5 months ago | [go-prompt](https://github.com/c-bata/go-prompt)/566 | Building powerful interactive prompts in Go, inspired by python-prompt-toolkit. |
-| 4571 | 664 | 4 | 5 days ago | [go-restful](https://github.com/emicklei/go-restful)/567 | package for building REST-style Web Services using Go |
-| 4564 | 677 | 246 | 3 months ago | [sqlflow](https://github.com/sql-machine-learning/sqlflow)/568 | Brings SQL and AI together. |
-| 4552 | 287 | 279 | 9 minutes ago | [waypoint](https://github.com/hashicorp/waypoint)/569 | A tool to build, deploy, and release any application on any platform. |
-| 4533 | 752 | 121 | 7 days ago | [consul-template](https://github.com/hashicorp/consul-template)/570 | Template rendering, notifier, and supervisor for @HashiCorp Consul and Vault data. |
-| 4531 | 1441 | 61 | 20 days ago | [bk-cmdb](https://github.com/Tencent/bk-cmdb)/571 | 蓝鲸智云配置平台(BlueKing CMDB) |
-| 4528 | 462 | 138 | 9 hours ago | [nuclio](https://github.com/nuclio/nuclio)/572 | High-Performance Serverless event and data processing platform |
-| 4516 | 959 | 1 | 15 days ago | [pouch](https://github.com/alibaba/pouch)/573 | An Efficient Enterprise-class Container Engine |
-| 4501 | 1185 | 19 | 2 years ago | [leaf](https://github.com/name5566/leaf)/574 | A game server framework in Go (golang) |
-| 4482 | 407 | 113 | 4 months ago | [imaginary](https://github.com/h2non/imaginary)/575 | Fast, simple, scalable, Docker-ready HTTP microservice for high-level image processing |
-| 4478 | 629 | 94 | 3 months ago | [amqp](https://github.com/streadway/amqp)/576 | Go client for AMQP 0.9.1 |
-| 4471 | 913 | 42 | 7 months ago | [TopList](https://github.com/tophubs/TopList)/577 | 今日热榜，一个获取各大热门网站热门头条的聚合网站，使用Go语言编写，多协程异步快速抓取信息，预览:https://mo.fish |
-| 4467 | 549 | 81 | 16 days ago | [torrent](https://github.com/anacrolix/torrent)/578 | Full-featured BitTorrent client package and utilities |
-| 4464 | 319 | 58 | a month ago | [go-astilectron](https://github.com/asticode/go-astilectron)/579 | Build cross platform GUI apps with GO and HTML/JS/CSS (powered by Electron) |
-| 4460 | 312 | 46 | 6 years ago | [gxui](https://github.com/google/gxui)/580 | An experimental Go cross platform UI library. |
-| 4458 | 687 | 99 | 8 months ago | [logspout](https://github.com/gliderlabs/logspout)/581 | Log routing for Docker container logs |
-| 4455 | 668 | 2 | 3 months ago | [Go42](https://github.com/ffhelicopter/Go42)/582 | 《Go语言四十二章经》详细讲述Go语言规范与语法细节及开发中常见的误区，通过研读标准库等经典代码设计模式，启发读者深刻理解Go语言的核心思维，进入Go语言开发的更高阶段。 |
-| 4455 | 170 | 96 | 3 months ago | [vugu](https://github.com/vugu/vugu)/583 | Vugu: A modern UI library for Go+WebAssembly (experimental) |
-| 4448 | 276 | 59 | 29 days ago | [go-fuzz](https://github.com/dvyukov/go-fuzz)/584 | Randomized testing for Go |
-| 4446 | 361 | 56 | 8 months ago | [dockerize](https://github.com/jwilder/dockerize)/585 | Utility to simplify running applications in docker containers |
-| 4423 | 141 | 30 | 10 hours ago | [bud](https://github.com/livebud/bud)/586 | The Full-Stack Web Framework for Go |
-| 4411 | 803 | 13 | 9 hours ago | [KubeOperator](https://github.com/KubeOperator/KubeOperator)/587 | KubeOperator 是一个开源的轻量级 Kubernetes 发行版，专注于帮助企业规划、部署和运营生产级别的 K8s 集群。 |
-| 4411 | 825 | 78 | 8 days ago | [fscan](https://github.com/shadow1ng/fscan)/588 | 一款内网综合扫描工具，方便一键自动化、全方位漏扫扫描。 |
-| 4410 | 410 | 359 | 2 days ago | [navidrome](https://github.com/navidrome/navidrome)/589 | 🎧☁️ Modern Music Server and Streamer compatible with Subsonic/Airsonic |
-| 4387 | 945 | 92 | 16 days ago | [cni](https://github.com/containernetworking/cni)/590 | Container Network Interface - networking for Linux containers |
-| 4381 | 376 | 43 | 6 months ago | [termbox-go](https://github.com/nsf/termbox-go)/591 | Pure Go termbox implementation |
-| 4376 | 402 | 49 | 2 days ago | [yao](https://github.com/YaoApp/yao)/592 | :rocket: A performance app engine to create web services and applications in minutes.Suitable for AI, IoT, Industrial Internet, Connected Vehicles, DevOps, Energy, Finance and many other use-cases. |
-| 4367 | 213 | 10 | 1 year, 5 months ago | [gameboy.live](https://github.com/HFO4/gameboy.live)/593 | 🕹️ A basic gameboy emulator with terminal "Cloud Gaming" support |
-| 4365 | 2113 | 627 | an hour ago | [cosmos-sdk](https://github.com/cosmos/cosmos-sdk)/594 | :chains: A Framework for Building High Value Public Blockchains :sparkles: |
-| 4364 | 543 | 184 | 20 hours ago | [boulder](https://github.com/letsencrypt/boulder)/595 | An ACME-based certificate authority, written in Go.  |
-| 4357 | 296 | 164 | 48 minutes ago | [grype](https://github.com/anchore/grype)/596 | A vulnerability scanner for container images and filesystems |
-| 4357 | 59 | 20 | 4 months ago | [GeoIP2-CN](https://github.com/Hackl0us/GeoIP2-CN)/597 | 小巧精悍、准确、实用 GeoIP2 数据库 |
-| 4355 | 341 | 78 | 2 years ago | [find3](https://github.com/schollz/find3)/598 | High-precision indoor positioning framework, version 3. |
-| 4352 | 358 | 18 | 1 year, 8 months ago | [imaging](https://github.com/disintegration/imaging)/599 | Imaging is a simple image processing package for Go |
-| 4347 | 238 | 25 | 15 hours ago | [ticker](https://github.com/achannarasappa/ticker)/600 | Terminal stock ticker with live updates and position tracking |
-| 4338 | 152 | 31 | 4 months ago | [git-appraise](https://github.com/google/git-appraise)/601 | Distributed code review system for Git repos |
-| 4337 | 290 | 129 | 3 hours ago | [nerdctl](https://github.com/containerd/nerdctl)/602 | contaiNERD CTL - Docker-compatible CLI for containerd, with support for Compose, Rootless, eStargz, OCIcrypt, IPFS, ... |
-| 4329 | 473 | 22 | a day ago | [dragonboat](https://github.com/lni/dragonboat)/603 | A feature complete and high performance multi-group Raft library in Go.   |
-| 4319 | 345 | 66 | a month ago | [gox](https://github.com/mitchellh/gox)/604 | A dead simple, no frills Go cross compile tool |
-| 4312 | 106 | 20 | 21 hours ago | [fq](https://github.com/wader/fq)/605 | jq for binary formats |
-| 4305 | 1040 | 257 | 6 days ago | [syzkaller](https://github.com/google/syzkaller)/606 | syzkaller is an unsupervised coverage-guided kernel fuzzer |
-| 4300 | 489 | 56 | 7 days ago | [go-elasticsearch](https://github.com/elastic/go-elasticsearch)/607 | The official Go client for Elasticsearch |
-| 4298 | 328 | 46 | 16 days ago | [go-callvis](https://github.com/ofabry/go-callvis)/608 | Visualize call graph of a Go program using Graphviz |
-| 4298 | 689 | 82 | 2 years ago | [goflyway](https://github.com/coyove/goflyway)/609 | An encrypted HTTP server |
-| 4296 | 874 | 177 | a day ago | [oauth2](https://github.com/golang/oauth2)/610 | Go OAuth2 |
-| 4284 | 312 | 41 | 30 days ago | [RxGo](https://github.com/ReactiveX/RxGo)/611 | Reactive Extensions for the Go language. |
-| 4282 | 484 | 91 | 4 months ago | [decimal](https://github.com/shopspring/decimal)/612 | Arbitrary-precision fixed-point decimal numbers in go |
-| 4277 | 226 | 68 | 2 years ago | [realize](https://github.com/oxequa/realize)/613 | Realize is the #1 Golang Task Runner which enhance your workflow by automating the most common tasks and using the best performing Golang live reloading. |
-| 4271 | 352 | 32 | 15 days ago | [freecache](https://github.com/coocood/freecache)/614 | A cache library for Go with zero GC overhead. |
-| 4270 | 448 | 247 | 4 months ago | [goofys](https://github.com/kahing/goofys)/615 | a high-performance, POSIX-ish Amazon S3 file system written in Go |
-| 4260 | 505 | 7 | 10 days ago | [Psyduck](https://github.com/SmartKeyerror/Psyduck)/616 | Record CS knowlegement with XMind, version 2.0. 使用 XMind 记录 Linux 操作系统，网络，C++，Golang 以及数据库的一些设计 |
-| 4256 | 324 | 13 | 5 months ago | [Go-SCP](https://github.com/OWASP/Go-SCP)/617 | Go programming language secure coding practices guide |
-| 4244 | 544 | 9 | 10 days ago | [go-questions](https://github.com/golang-design/go-questions)/618 | 📖 Go 程序员面试笔试宝典 | 从问题切入，串连  Go 语言相关的所有知识，融会贯通。 https://golang.design/go-questions |
-| 4232 | 877 | 37 | a year ago | [wukong](https://github.com/huichen/wukong)/619 | 高度可定制的全文搜索引擎 |
-| 4227 | 118 | 24 | 2 years ago | [node-prune](https://github.com/tj/node-prune)/620 | Remove unnecessary files from node_modules (.md, .ts, ...) |
-| 4226 | 349 | 51 | 2 years ago | [envconfig](https://github.com/kelseyhightower/envconfig)/621 | Golang library for managing configuration data from environment variables |
-| 4226 | 772 | 138 | a day ago | [jx](https://github.com/jenkins-x/jx)/622 | Jenkins X provides automated CI+CD for Kubernetes with Preview Environments on Pull Requests using Cloud Native pipelines from Tekton |
-| 4223 | 303 | 299 | 11 days ago | [duplicacy](https://github.com/gilbertchen/duplicacy)/623 | A new generation cloud backup tool  |
-| 4222 | 1174 | 24 | an hour ago | [quorum](https://github.com/ConsenSys/quorum)/624 | A permissioned implementation of Ethereum supporting data privacy |
-| 4219 | 473 | 86 | 15 days ago | [graphql-go](https://github.com/graph-gophers/graphql-go)/625 | GraphQL server with a focus on ease of use |
-| 4217 | 455 | 57 | 2 months ago | [protoactor-go](https://github.com/asynkron/protoactor-go)/626 | Proto Actor - Ultra fast distributed actors for Go, C# and Java/Kotlin |
-| 4215 | 406 | 187 | 13 days ago | [m3](https://github.com/m3db/m3)/627 | M3 monorepo - Distributed TSDB, Aggregator and Query Engine, Prometheus Sidecar, Graphite Compatible, Metrics Platform |
-| 4200 | 481 | 164 | 2 months ago | [hcl](https://github.com/hashicorp/hcl)/628 | HCL is the HashiCorp configuration language. |
-| 4188 | 830 | 184 | an hour ago | [cri-o](https://github.com/cri-o/cri-o)/629 | Open Container Initiative-based implementation of Kubernetes Container Runtime Interface |
-| 4172 | 222 | 13 | 5 days ago | [certmagic](https://github.com/caddyserver/certmagic)/630 | Automatic HTTPS for any Go program: fully-managed TLS certificate issuance and renewal |
-| 4172 | 758 | 50 | 5 days ago | [dubbo-go](https://github.com/apache/dubbo-go)/631 | Go Implementation For Apache Dubbo |
-| 4152 | 302 | 52 | 1 year, 3 months ago | [gotests](https://github.com/cweill/gotests)/632 | Automatically generate Go test boilerplate from your source code. |
-| 4144 | 280 | 4 | 2 months ago | [gosu](https://github.com/tianon/gosu)/633 | Simple Go-based setuid+setgid+setgroups+exec |
-| 4094 | 586 | 305 | 4 hours ago | [kubevela](https://github.com/kubevela/kubevela)/634 | The Modern Application Platform. |
-| 4092 | 551 | 73 | 21 hours ago | [nats.go](https://github.com/nats-io/nats.go)/635 | Golang client for NATS, the cloud native messaging system. |
-| 4082 | 988 | 61 | a day ago | [client_golang](https://github.com/prometheus/client_golang)/636 | Prometheus instrumentation library for Go applications |
-| 4076 | 508 | 176 | 14 days ago | [tsuru](https://github.com/tsuru/tsuru)/637 | Open source and extensible Platform as a Service (PaaS). |
-| 4076 | 583 | 95 | 4 months ago | [docker-gen](https://github.com/nginx-proxy/docker-gen)/638 | Generate files from docker container meta-data |
-| 4075 | 1355 | 48 | a day ago | [metrics-server](https://github.com/kubernetes-sigs/metrics-server)/639 | Scalable and efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines. |
-| 4075 | 277 | 13 | 5 days ago | [ristretto](https://github.com/dgraph-io/ristretto)/640 | A high performance memory-bound Go cache |
-| 4068 | 1136 | 103 | 2 hours ago | [eksctl](https://github.com/weaveworks/eksctl)/641 | The official CLI for Amazon EKS |
-| 4047 | 440 | 1 | 6 days ago | [godropbox](https://github.com/dropbox/godropbox)/642 | Common libraries for writing Go services/applications. |
-| 4036 | 230 | 41 | a month ago | [pixel](https://github.com/faiface/pixel)/643 | A hand-crafted 2D game library in Go |
-| 4034 | 694 | 56 | 11 months ago | [gofpdf](https://github.com/jung-kurt/gofpdf)/644 | A PDF document generator with high level support for text, drawing and images |
-| 4024 | 995 | 91 | 15 hours ago | [slack](https://github.com/slack-go/slack)/645 | Slack API in Go - community-maintained fork created by the original author, @nlopes |
-| 4014 | 800 | 101 | 6 months ago | [Modlishka](https://github.com/drk1wi/Modlishka)/646 | Modlishka. Reverse Proxy.   |
-| 3989 | 451 | 94 | 6 hours ago | [casdoor](https://github.com/casdoor/casdoor)/647 | An Identity and Access Management (IAM) / Single-Sign-On (SSO) platform with web UI supporting OAuth 2.0, OIDC, SAML and CAS, QQ group: 645200447 |
-| 3973 | 765 | 4 | 2 months ago | [osmedeus](https://github.com/j3ssie/osmedeus)/648 | A Workflow Engine for Offensive Security |
-| 3962 | 678 | 20 | a month ago | [merlin](https://github.com/Ne0nd0g/merlin)/649 | Merlin is a cross-platform post-exploitation HTTP/2 Command & Control  server and agent written in golang. |
-| 3958 | 502 | 14 | 2 days ago | [toml](https://github.com/BurntSushi/toml)/650 | TOML parser for Golang with reflection. |
-| 3957 | 527 | 0 | 1 year, 3 months ago | [lint](https://github.com/golang/lint)/651 | [mirror] This is a linter for Go source code. (deprecated) |
-| 3956 | 414 | 167 | 2 years ago | [draft-classic](https://github.com/Azure/draft-classic)/652 | A tool for developers to create cloud-native applications on Kubernetes. |
-| 3948 | 376 | 167 | 30 minutes ago | [cds](https://github.com/ovh/cds)/653 | Enterprise-Grade Continuous Delivery & DevOps Automation Open Source Platform |
-| 3941 | 1483 | 43 | an hour ago | [kube-state-metrics](https://github.com/kubernetes/kube-state-metrics)/654 | Add-on agent to generate and expose cluster-level metrics. |
-| 3933 | 241 | 11 | 3 years ago | [go-torch](https://github.com/uber-archive/go-torch)/655 | Stochastic flame graph profiler for Go programs |
-| 3924 | 582 | 515 | 2 months ago | [helmfile](https://github.com/roboll/helmfile)/656 | Deploy Kubernetes Helm Charts |
-| 3923 | 169 | 21 | 6 days ago | [octosql](https://github.com/cube2222/octosql)/657 | OctoSQL is a query tool that allows you to join, analyse and transform data from multiple databases and file formats using SQL. |
-| 3922 | 447 | 162 | 14 days ago | [athens](https://github.com/gomods/athens)/658 | A Go module datastore and proxy |
-| 3920 | 321 | 84 | 9 months ago | [gin](https://github.com/codegangsta/gin)/659 | Live reload utility for Go web servers |
-| 3916 | 616 | 54 | 4 months ago | [telegram-bot-api](https://github.com/go-telegram-bot-api/telegram-bot-api)/660 | Golang bindings for the Telegram Bot API |
-| 3914 | 93 | 24 | 3 years ago | [grv](https://github.com/rgburke/grv)/661 | GRV is a terminal interface for viewing git repositories |
-| 3914 | 118 | 28 | 28 days ago | [noti](https://github.com/variadico/noti)/662 | Monitor a process and trigger a notification. |
-| 3909 | 306 | 32 | 5 days ago | [gotenberg](https://github.com/gotenberg/gotenberg)/663 | A Docker-powered stateless API for PDF files. |
-| 3901 | 118 | 8 | 1 year, 5 months ago | [fsql](https://github.com/kashav/fsql)/664 | Search for files using a structured query language |
-| 3896 | 322 | 100 | 17 hours ago | [remark42](https://github.com/umputun/remark42)/665 | comment engine |
-| 3888 | 438 | 2 | 2 years ago | [ledisdb](https://github.com/ledisdb/ledisdb)/666 | A high performance NoSQL Database Server powered by Go |
-| 3887 | 422 | 256 | 2 days ago | [v2](https://github.com/miniflux/v2)/667 | Minimalist and opinionated feed reader |
-| 3885 | 287 | 41 | a month ago | [asynq](https://github.com/hibiken/asynq)/668 | Simple, reliable, and efficient distributed task queue in Go |
-| 3879 | 172 | 66 | 1 year, 7 months ago | [monitoror](https://github.com/monitoror/monitoror)/669 | Unified monitoring wallboard — Light, ergonomic and reliable monitoring for anything. |
-| 3876 | 126 | 173 | 2 hours ago | [portmaster](https://github.com/safing/portmaster)/670 | 🏔 Love Freedom - ❌ Block Mass Surveillance |
-| 3871 | 1704 | 65 | 31 minutes ago | [kubernetes-ingress](https://github.com/nginxinc/kubernetes-ingress)/671 | NGINX and  NGINX Plus Ingress Controllers for Kubernetes |
-| 3865 | 469 | 8 | 3 months ago | [under-the-hood](https://github.com/golang-design/under-the-hood)/672 | 📚 Go: Under The Hood | Go 语言原本 | https://golang.design/under-the-hood |
-| 3864 | 725 | 223 | a day ago | [mosn](https://github.com/mosn/mosn)/673 | The Cloud-Native Network Proxy Platform |
-| 3858 | 376 | 62 | 4 months ago | [easyjson](https://github.com/mailru/easyjson)/674 | Fast JSON serializer for golang. |
-| 3848 | 926 | 5 | 3 years ago | [torsniff](https://github.com/fanpei91/torsniff)/675 | torsniff - a sniffer that sniffs torrents from BitTorrent network |
-| 3845 | 844 | 28 | 5 months ago | [lightsocks](https://github.com/gwuhaolin/lightsocks)/676 | ⚡️一个轻巧的网络混淆代理🌏 |
-| 3843 | 407 | 0 | 5 months ago | [go-interview](https://github.com/shomali11/go-interview)/677 | Collection of Technical Interview Questions solved with Go |
-| 3841 | 642 | 4 | 7 hours ago | [jupiter](https://github.com/douyu/jupiter)/678 | Jupiter是斗鱼开源的面向服务治理的Golang微服务框架 |
-| 3841 | 265 | 13 | 5 days ago | [buntdb](https://github.com/tidwall/buntdb)/679 | BuntDB is an embeddable, in-memory key/value database for Go with custom indexing and geospatial support |
-| 3839 | 881 | 7 | 10 months ago | [cellnet](https://github.com/davyxu/cellnet)/680 | High performance, simple, extensible golang open source network library |
-| 3836 | 125 | 12 | 3 years ago | [httplab](https://github.com/qustavo/httplab)/681 | The interactive web server |
-| 3819 | 764 | 204 | 2 years ago | [go-mysql-elasticsearch](https://github.com/go-mysql-org/go-mysql-elasticsearch)/682 | Sync MySQL data into elasticsearch  |
-| 3818 | 318 | 25 | 1 year, 1 month ago | [uuid](https://github.com/google/uuid)/683 | Go package for UUIDs based on RFC 4122 and DCE 1.1: Authentication and Security Services. |
-| 3817 | 289 | 35 | a month ago | [Reloader](https://github.com/stakater/Reloader)/684 | A Kubernetes controller to watch changes in ConfigMap and Secrets and do rolling upgrades on Pods with their associated Deployment, StatefulSet, DaemonSet and DeploymentConfig – [✩Star] if you're using it! |
-| 3816 | 107 | 23 | 2 months ago | [macdriver](https://github.com/progrium/macdriver)/685 | Native Mac APIs for Go |
-| 3815 | 300 | 76 | a month ago | [mockery](https://github.com/vektra/mockery)/686 | A mock code autogenerator for Golang |
-| 3813 | 277 | 4 | a month ago | [pigo](https://github.com/esimov/pigo)/687 | Fast face detection, pupil/eyes localization and facial landmark points detection library in pure Go. |
-| 3806 | 126 | 17 | 1 year, 10 months ago | [go-diagrams](https://github.com/blushft/go-diagrams)/688 | Create beautiful system diagrams with Go |
-| 3804 | 902 | 313 | 56 minutes ago | [calico](https://github.com/projectcalico/calico)/689 | Cloud native networking and network security |
-| 3799 | 570 | 178 | 7 hours ago | [flagger](https://github.com/fluxcd/flagger)/690 | Progressive delivery Kubernetes operator (Canary, A/B Testing and Blue/Green deployments) |
-| 3798 | 267 | 21 | 49 minutes ago | [livekit](https://github.com/livekit/livekit)/691 | Scalable, high-performance WebRTC SFU. SDKs in JavaScript, React, React Native, Flutter, Swift, Kotlin, Unity/C#, Go, Ruby and Node. |
-| 3794 | 221 | 8 | 5 months ago | [now](https://github.com/jinzhu/now)/692 | Now is a time toolkit for golang |
-| 3794 | 488 | 228 | 3 hours ago | [dendrite](https://github.com/matrix-org/dendrite)/693 | Dendrite is a second-generation Matrix homeserver written in Go! |
-| 3792 | 461 | 78 | 13 days ago | [goth](https://github.com/markbates/goth)/694 | Package goth provides a simple, clean, and idiomatic way to write authentication packages for Go web applications. |
-| 3783 | 756 | 16 | 24 days ago | [go-gin-api](https://github.com/xinliangnote/go-gin-api)/695 | 基于 Gin 进行模块化设计的 API 框架，封装了常用功能，使用简单，致力于进行快速的业务研发。比如，支持 cors 跨域、jwt 签名验证、zap 日志收集、panic 异常捕获、trace 链路追踪、prometheus 监控指标、swagger 文档生成、viper 配置文件解析、gorm 数据库组件、gormgen 代码生成工具、graphql 查询语言、errno 统一定义错误码、gRPC 的使用、cron 定时任务 等等。 |
-| 3782 | 307 | 51 | 6 days ago | [go-plugin](https://github.com/hashicorp/go-plugin)/696 | Golang plugin system over RPC. |
-| 3780 | 357 | 113 | an hour ago | [k3d](https://github.com/k3d-io/k3d)/697 | Little helper to run CNCF's k3s in Docker |
-| 3778 | 458 | 359 | 2 months ago | [go-git](https://github.com/go-git/go-git)/698 | A highly extensible Git implementation in pure Go. |
-| 3772 | 482 | 81 | 5 days ago | [v2rayA](https://github.com/v2rayA/v2rayA)/699 | A web GUI client of Project V which supports V2Ray, Xray, SS, SSR, Trojan and Pingtunnel 🚀 |
-| 3766 | 227 | 12 | 5 months ago | [go-funk](https://github.com/thoas/go-funk)/700 | A modern Go utility library which provides helpers (map, find, contains, filter, ...) |
-| 3765 | 844 | 168 | a day ago | [go-mysql](https://github.com/go-mysql-org/go-mysql)/701 | a powerful mysql toolset with Go |
-| 3764 | 218 | 49 | a month ago | [popeye](https://github.com/derailed/popeye)/702 | 👀 A Kubernetes cluster resource sanitizer |
-| 3764 | 772 | 0 | 8 months ago | [over-golang](https://github.com/overnote/over-golang)/703 | Golang相关：[审稿进度80%]Go语法、Go并发思想、Go与web开发、Go微服务设施等 |
-| 3748 | 409 | 136 | 10 months ago | [stolon](https://github.com/sorintlab/stolon)/704 | PostgreSQL cloud native High Availability and more. |
-| 3744 | 2188 | 37 | 4 years ago | [code](https://github.com/goinaction/code)/705 | Source Code for Go In Action examples |
-| 3742 | 111 | 6 | 11 months ago | [triangula](https://github.com/rh12503/triangula)/706 | Generate high-quality triangulated and polygonal art from images. |
-| 3742 | 214 | 20 | 4 days ago | [revive](https://github.com/mgechev/revive)/707 | 🔥 ~6x faster, stricter, configurable, extensible, and beautiful drop-in replacement for golint |
-| 3735 | 436 | 55 | 4 years ago | [hystrix-go](https://github.com/afex/hystrix-go)/708 | Netflix's Hystrix latency and fault tolerance library, for Go  |
-| 3718 | 866 | 13 | 6 months ago | [libretaxi](https://github.com/ro31337/libretaxi)/709 | Open source Uber #deleteuber |
-| 3718 | 162 | 42 | 26 days ago | [scc](https://github.com/boyter/scc)/710 | Sloc, Cloc and Code: scc is a very fast accurate code counter with complexity calculations and COCOMO estimates written in pure Go |
-| 3718 | 387 | 140 | 4 hours ago | [flux2](https://github.com/fluxcd/flux2)/711 | Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit. |
-| 3707 | 136 | 16 | 5 years ago | [gallium](https://github.com/alexflint/gallium)/712 | Build desktop applications in Go and HTML. |
-| 3693 | 209 | 43 | 2 years ago | [gitkube](https://github.com/hasura/gitkube)/713 | Build and deploy docker images to Kubernetes using git push |
-| 3692 | 245 | 17 | 5 months ago | [bombardier](https://github.com/codesenberg/bombardier)/714 | Fast cross-platform HTTP benchmarking tool written in Go |
-| 3680 | 600 | 54 | a day ago | [rtsp-simple-server](https://github.com/aler9/rtsp-simple-server)/715 | ready-to-use RTSP / RTMP / LL-HLS server and proxy that allows to read, publish and proxy video and audio streams |
-| 3680 | 503 | 87 | 6 years ago | [gomail](https://github.com/go-gomail/gomail)/716 | The best way to send emails in Go. |
-| 3672 | 475 | 146 | 2 days ago | [aws-nuke](https://github.com/rebuy-de/aws-nuke)/717 | Nuke a whole AWS account and delete all its resources. |
-| 3664 | 224 | 108 | 10 months ago | [img](https://github.com/genuinetools/img)/718 | Standalone, daemon-less, unprivileged Dockerfile and OCI compatible container image builder. |
-| 3658 | 337 | 7 | 2 months ago | [archiver](https://github.com/mholt/archiver)/719 | Easily create & extract archives, and compress & decompress files of various formats |
-| 3654 | 1073 | 184 | 39 minutes ago | [chainlink](https://github.com/smartcontractkit/chainlink)/720 | node of the decentralized oracle network, bridging on and off-chain computation |
-| 3645 | 147 | 11 | 7 days ago | [ksuid](https://github.com/segmentio/ksuid)/721 | K-Sortable Globally Unique IDs |
-| 3643 | 179 | 1 | 1 year, 5 months ago | [commento](https://github.com/adtac/commento)/722 | A fast, bloat-free comments platform (Github mirror) |
-| 3630 | 236 | 26 | 1 year, 3 months ago | [gizmo](https://github.com/nytimes/gizmo)/723 | A Microservice Toolkit from The New York Times |
-| 3628 | 241 | 0 | 3 years ago | [goji](https://github.com/zenazn/goji)/724 | Goji is a minimalistic web framework for Golang that's high in antioxidants. |
-| 3620 | 486 | 33 | 2 years ago | [go-simplejson](https://github.com/bitly/go-simplejson)/725 | a Go package to interact with arbitrary JSON |
-| 3608 | 793 | 78 | a day ago | [wechat](https://github.com/silenceper/wechat)/726 | WeChat SDK for Go （微信SDK：简单、易用） |
-| 3605 | 192 | 166 | 11 months ago | [space-cloud](https://github.com/spacecloud-io/space-cloud)/727 | Open source Firebase + Heroku to develop, scale and secure serverless apps on Kubernetes |
-| 3603 | 478 | 21 | 23 days ago | [httpx](https://github.com/projectdiscovery/httpx)/728 | httpx is a fast and multi-purpose HTTP toolkit that allows running multiple probes using the retryablehttp library. It is designed to maintain result reliability with an increased number of threads. |
-| 3597 | 848 | 46 | 6 years ago | [web](https://github.com/hoisie/web)/729 | The easiest way to create web applications with Go |
-| 3597 | 1164 | 90 | 2 months ago | [trojan](https://github.com/Jrohy/trojan)/730 | trojan多用户管理部署程序, 支持web页面管理 |
-| 3593 | 197 | 14 | 2 months ago | [bild](https://github.com/anthonynsimon/bild)/731 | Image processing algorithms in pure Go |
-| 3593 | 312 | 34 | 5 years ago | [endless](https://github.com/fvbock/endless)/732 | Zero downtime restarts for go servers (Drop in replacement for http.ListenAndServe) |
-| 3590 | 498 | 27 | a month ago | [ion](https://github.com/ionorg/ion)/733 | Real-Distributed  RTC System by pure Go and Flutter |
-| 3586 | 60 | 18 | a month ago | [viddy](https://github.com/sachaos/viddy)/734 | 👀 A modern watch command. Time machine and pager etc. |
-| 3583 | 644 | 0 | 3 years ago | [structs](https://github.com/fatih/structs)/735 | Utilities for Go structs |
-| 3582 | 1540 | 781 | 4 days ago | [cli](https://github.com/docker/cli)/736 | The Docker CLI |
-| 3580 | 378 | 137 | 1 year, 5 months ago | [gorp](https://github.com/go-gorp/gorp)/737 | Go Relational Persistence - an ORM-ish library for Go |
-| 3577 | 289 | 115 | 1 year, 8 months ago | [go-chart](https://github.com/wcharczuk/go-chart)/738 | go chart is a basic charting library in go. |
-| 3574 | 82 | 20 | 18 minutes ago | [dasel](https://github.com/TomWright/dasel)/739 | Select, put and delete data from JSON, TOML, YAML, XML and CSV files with a single tool. Supports conversion between formats and can be used as a Go package. |
-| 3573 | 220 | 21 | an hour ago | [bytebase](https://github.com/bytebase/bytebase)/740 | Safe database schema change and version control for DevOps teams. https://www.bytebase.com |
-| 3570 | 127 | 24 | 2 years ago | [go-is-not-good](https://github.com/ksimka/go-is-not-good)/741 | A curated list of articles complaining that go (golang) isn't good enough |
-| 3567 | 262 | 27 | 4 days ago | [tcell](https://github.com/gdamore/tcell)/742 | Tcell is an alternate terminal package, similar in some ways to termbox, but better in others. |
-| 3564 | 100 | 24 | 2 months ago | [whalebrew](https://github.com/whalebrew/whalebrew)/743 | Homebrew, but with Docker images |
-| 3548 | 280 | 78 | 10 months ago | [gg](https://github.com/fogleman/gg)/744 | Go Graphics - 2D rendering in Go with a simple API. |
-| 3546 | 551 | 63 | 8 months ago | [virtual-kubelet](https://github.com/virtual-kubelet/virtual-kubelet)/745 | Virtual Kubelet is an open source Kubernetes kubelet implementation. |
-| 3543 | 3563 | 2078 | 9 minutes ago | [terraform-provider-azurerm](https://github.com/hashicorp/terraform-provider-azurerm)/746 | Terraform provider for Azure Resource Manager |
-| 3542 | 571 | 131 | 3 months ago | [service](https://github.com/kardianos/service)/747 | Run go programs as a service on major platforms. |
-| 3540 | 281 | 0 | 3 years ago | [gometalinter](https://github.com/alecthomas/gometalinter)/748 | DEPRECATED: Use https://github.com/golangci/golangci-lint |
-| 3528 | 176 | 84 | 9 months ago | [pet](https://github.com/knqyf263/pet)/749 | Simple command-line snippet manager, written in Go. |
-| 3525 | 461 | 25 | 1 year, 20 days ago | [echoip](https://github.com/mpolden/echoip)/750 | IP address lookup service |
-| 3522 | 309 | 80 | 1 year, 5 months ago | [tablewriter](https://github.com/olekukonko/tablewriter)/751 | ASCII table in golang |
-| 3520 | 541 | 192 | 5 days ago | [confluent-kafka-go](https://github.com/confluentinc/confluent-kafka-go)/752 | Confluent's Apache Kafka Golang client |
-| 3514 | 1541 | 40 | 21 hours ago | [golang-samples](https://github.com/GoogleCloudPlatform/golang-samples)/753 | Sample apps and code written for Google Cloud in the Go programming language. |
-| 3513 | 321 | 281 | 3 hours ago | [arduino-cli](https://github.com/arduino/arduino-cli)/754 | Arduino command line tool |
-| 3512 | 247 | 59 | 6 hours ago | [keto](https://github.com/ory/keto)/755 | Open Source (Go) implementation of "Zanzibar: Google's Consistent, Global Authorization System". Ships gRPC, REST APIs, newSQL, and an easy and granular permission language. Supports ACL, RBAC, and other access models. |
-| 3506 | 351 | 1158 | 17 hours ago | [gloo](https://github.com/solo-io/gloo)/756 | The Feature-rich, Kubernetes-native, Next-Generation API Gateway Built on Envoy |
-| 3504 | 389 | 48 | 4 years ago | [go-json-rest](https://github.com/ant0ine/go-json-rest)/757 | A quick and easy way to setup a RESTful JSON API |
-| 3498 | 373 | 7 | 1 year, 11 months ago | [ga-beacon](https://github.com/igrigorik/ga-beacon)/758 | Google Analytics collector-as-a-service (using GA measurement protocol). |
-| 3498 | 1062 | 49 | 1 year, 1 month ago | [blockchain_go](https://github.com/Jeiwan/blockchain_go)/759 | A simplified blockchain implementation in Golang |
-| 3493 | 449 | 60 | 1 year, 10 months ago | [lumberjack](https://github.com/natefinch/lumberjack)/760 | lumberjack is a log rolling package for Go |
-| 3480 | 375 | 48 | 2 months ago | [copier](https://github.com/jinzhu/copier)/761 | Copier for golang, copy value from struct to struct and more |
-| 3478 | 259 | 44 | 5 days ago | [grpcui](https://github.com/fullstorydev/grpcui)/762 | An interactive web UI for gRPC, along the lines of postman |
-| 3472 | 839 | 334 | 8 hours ago | [kubevirt](https://github.com/kubevirt/kubevirt)/763 | Kubernetes Virtualization API and runtime in order to define and manage virtual machines. |
-| 3469 | 221 | 35 | 2 years ago | [statik](https://github.com/rakyll/statik)/764 | Embed files into a Go executable |
-| 3468 | 152 | 21 | 4 years ago | [matcha](https://github.com/gomatcha/matcha)/765 | Build native mobile apps in Go. |
-| 3457 | 386 | 31 | a month ago | [unioffice](https://github.com/unidoc/unioffice)/766 | Pure go library for creating and processing Office Word (.docx), Excel (.xlsx) and Powerpoint (.pptx) documents |
-| 3440 | 251 | 19 | a month ago | [go-clean-template](https://github.com/evrone/go-clean-template)/767 | Clean Architecture template for Golang services |
-| 3435 | 467 | 11 | 2 years ago | [jvm.go](https://github.com/zxh0/jvm.go)/768 | A toy JVM written in Go |
-| 3435 | 385 | 185 | 8 days ago | [cloudflared](https://github.com/cloudflare/cloudflared)/769 | Cloudflare Tunnel client (formerly Argo Tunnel) |
-| 3432 | 317 | 85 | 2 years ago | [GoSublime](https://github.com/DisposaBoy/GoSublime)/770 | A Golang plugin collection for SublimeText 3, providing code completion and other IDE-like features. |
-| 3432 | 785 | 77 | 8 hours ago | [lxd](https://github.com/lxc/lxd)/771 | Powerful system container and virtual machine manager |
-| 3432 | 214 | 12 | 2 years ago | [meshbird](https://github.com/meshbird/meshbird)/772 | Distributed private networking |
-| 3425 | 2275 | 195 | 26 seconds ago | [test-infra](https://github.com/kubernetes/test-infra)/773 | Test infrastructure for the Kubernetes project. |
-| 3423 | 472 | 111 | 20 hours ago | [sliver](https://github.com/BishopFox/sliver)/774 | Adversary Emulation Framework |
-| 3415 | 195 | 67 | 8 months ago | [packr](https://github.com/gobuffalo/packr)/775 | The simple and easy way to embed static files into Go binaries. |
-| 3411 | 634 | 36 | a month ago | [kcp-go](https://github.com/xtaci/kcp-go)/776 |  A Crypto-Secure, Production-Grade Reliable-UDP Library for golang with FEC  |
-| 3411 | 553 | 234 | 6 years ago | [heka](https://github.com/mozilla-services/heka)/777 | DEPRECATED: Data collection and processing made easy. |
-| 3410 | 709 | 10 | 5 years ago | [go-best-practice](https://github.com/astaxie/go-best-practice)/778 | Trying to complete over 100 projects in various categories in golang. |
-| 3406 | 364 | 53 | 2 years ago | [fresh](https://github.com/gravityblast/fresh)/779 | Build and (re)start go web apps after saving/creating/deleting source files. |
-| 3401 | 319 | 28 | 2 months ago | [WindowsSpyBlocker](https://github.com/crazy-max/WindowsSpyBlocker)/780 | Block spying and tracking on Windows |
-| 3400 | 185 | 93 | 3 hours ago | [boundary](https://github.com/hashicorp/boundary)/781 | Boundary enables identity-based access management for dynamic infrastructure.  |
-| 3394 | 639 | 95 | 4 hours ago | [kubeapps](https://github.com/vmware-tanzu/kubeapps)/782 | A web-based UI for deploying and managing applications in Kubernetes clusters |
-| 3387 | 321 | 27 | 5 months ago | [opentracing-go](https://github.com/opentracing/opentracing-go)/783 | OpenTracing API for Go. 🛑 This library is DEPRECATED! https://github.com/opentracing/specification/issues/163 |
-| 3378 | 291 | 75 | 2 days ago | [chroma](https://github.com/alecthomas/chroma)/784 | A general purpose syntax highlighter in pure Go  |
-| 3378 | 1134 | 387 | 3 days ago | [httprunner](https://github.com/httprunner/httprunner)/785 | HttpRunner 是一个开源的 API 测试工具，支持 HTTP(S) / HTTP2 / WebSocket / RPC 等网络协议，涵盖接口测试、性能测试、数字体验监测等测试类型。简单易用，功能强大，具有丰富的插件化机制和高度的可扩展能力。 |
-| 3374 | 130 | 96 | a day ago | [porter](https://github.com/porter-dev/porter)/786 | Kubernetes powered PaaS that runs in your own cloud. |
-| 3372 | 182 | 33 | 1 year, 5 months ago | [goby](https://github.com/goby-lang/goby)/787 | Goby - Yet another programming language written in Go |
-| 3365 | 679 | 33 | 6 months ago | [interview-go](https://github.com/lifei6671/interview-go)/788 | golang面试题集合 |
-| 3355 | 338 | 113 | 7 days ago | [CBL-Mariner](https://github.com/microsoft/CBL-Mariner)/789 | Linux OS for Azure 1P services and edge appliances |
-| 3348 | 245 | 138 | 11 days ago | [prest](https://github.com/prest/prest)/790 | PostgreSQL ➕ REST, low-code, simplify and accelerate development, ⚡ instant, realtime, high-performance on any Postgres application, existing or new |
-| 3342 | 276 | 42 | 3 months ago | [cointop](https://github.com/cointop-sh/cointop)/791 | A fast and lightweight interactive terminal based UI application for tracking cryptocurrencies 🚀 |
-| 3341 | 320 | 12 | 7 months ago | [emitter](https://github.com/emitter-io/emitter)/792 | High performance, distributed and low latency publish-subscribe platform. |
-| 3340 | 238 | 50 | a month ago | [gophernotes](https://github.com/gopherdata/gophernotes)/793 | The Go kernel for Jupyter notebooks and nteract. |
-| 3331 | 414 | 26 | a month ago | [go-daily-lib](https://github.com/darjun/go-daily-lib)/794 | Go 每日一库 |
-| 3331 | 241 | 117 | 1 year, 8 months ago | [zeus](https://github.com/burke/zeus)/795 | Boot any rails app in under a second. |
-| 3325 | 470 | 34 | 44 minutes ago | [hysteria](https://github.com/HyNetwork/hysteria)/796 | Hysteria is a feature-packed proxy & relay utility optimized for lossy, unstable connections (e.g. satellite networks, congested public Wi-Fi, connecting from China to servers abroad) |
-| 3315 | 15355 | 2 | 14 hours ago | [assets](https://github.com/trustwallet/assets)/797 | A comprehensive, up-to-date collection of information about several thousands (!) of crypto tokens. |
-| 3315 | 547 | 63 | a day ago | [kruise](https://github.com/openkruise/kruise)/798 | Automate application management on Kubernetes (project under CNCF) |
-| 3314 | 274 | 70 | a month ago | [pdfcpu](https://github.com/pdfcpu/pdfcpu)/799 | A PDF processor written in Go. |
-| 3309 | 287 | 5 | 2 months ago | [macaron](https://github.com/go-macaron/macaron)/800 | Package macaron is a high productive and modular web framework in Go. |
-| 3307 | 359 | 39 | 2 days ago | [mtail](https://github.com/google/mtail)/801 | extract internal monitoring data from application logs for collection in a timeseries database |
-| 3303 | 638 | 70 | 11 days ago | [rainbond](https://github.com/goodrain/rainbond)/802 | Cloud native multi cloud application management platform | 云原生多云应用管理平台 |
-| 3301 | 273 | 34 | a day ago | [tflint](https://github.com/terraform-linters/tflint)/803 | A Pluggable Terraform Linter |
-| 3296 | 764 | 215 | 6 months ago | [Burrow](https://github.com/linkedin/Burrow)/804 | Kafka Consumer Lag Checking |
-| 3293 | 330 | 21 | 1 year, 1 month ago | [olivia](https://github.com/olivia-ai/olivia)/805 | 💁‍♀️Your new best friend powered by an artificial neural network |
-| 3292 | 95 | 19 | 2 months ago | [vulcain](https://github.com/dunglas/vulcain)/806 | Fast and idiomatic client-driven REST APIs. |
-| 3292 | 511 | 9 | 1 year, 3 months ago | [bosun](https://github.com/bosun-monitor/bosun)/807 | Time Series Alerting Framework |
-| 3290 | 616 | 87 | 6 days ago | [discordgo](https://github.com/bwmarrin/discordgo)/808 |  (Golang) Go bindings for Discord |
-| 3289 | 2642 | 11 | 14 days ago | [docker-development-youtube-series](https://github.com/marcel-dempers/docker-development-youtube-series)/809 | None |
-| 3287 | 493 | 78 | 1 year, 7 months ago | [go-metrics](https://github.com/rcrowley/go-metrics)/810 | Go port of Coda Hale's Metrics library |
-| 3284 | 164 | 256 | 4 hours ago | [werf](https://github.com/werf/werf)/811 | A solution for implementing efficient and consistent software delivery to Kubernetes facilitating best practices. |
-| 3282 | 214 | 37 | 5 months ago | [go-humanize](https://github.com/dustin/go-humanize)/812 | Go Humans! (formatters for units to human friendly sizes) |
-| 3278 | 269 | 18 | a month ago | [pb](https://github.com/cheggaaa/pb)/813 | Console progress bar for Golang |
-| 3277 | 984 | 189 | 4 months ago | [tools](https://github.com/googlecodelabs/tools)/814 | Codelabs management & hosting tools |
-| 3272 | 279 | 61 | 2 months ago | [survey](https://github.com/AlecAivazis/survey)/815 | A golang library for building interactive and accessible prompts with full support for windows and posix terminals. |
-| 3270 | 146 | 24 | 2 years ago | [devd](https://github.com/cortesi/devd)/816 |  A local webserver for developers |
-| 3269 | 245 | 28 | 2 years ago | [checkup](https://github.com/sourcegraph/checkup)/817 | Distributed, lock-free, self-hosted health checks and status pages |
-| 3265 | 212 | 51 | 4 months ago | [container-diff](https://github.com/GoogleContainerTools/container-diff)/818 | container-diff: Diff your Docker containers |
-| 3261 | 128 | 15 | a month ago | [ali](https://github.com/nakabonne/ali)/819 | Generate HTTP load and plot the results in real-time |
-| 3260 | 214 | 42 | 4 hours ago | [rudder-server](https://github.com/rudderlabs/rudder-server)/820 | Privacy and Security focused Segment-alternative, in Golang and React   |
-| 3256 | 105 | 31 | 1 year, 6 months ago | [timeliner](https://github.com/mholt/timeliner)/821 | All your digital life on a single timeline, stored locally |
-| 3245 | 274 | 27 | 8 years ago | [doozerd](https://github.com/ha/doozerd)/822 | A consistent distributed data store. |
-| 3244 | 256 | 25 | 2 months ago | [kingpin](https://github.com/alecthomas/kingpin)/823 | CONTRIBUTIONS ONLY: A Go (golang) command line and flag parser |
-| 3244 | 319 | 72 | a day ago | [dkron](https://github.com/distribworks/dkron)/824 | Dkron - Distributed, fault tolerant job scheduling system https://dkron.io |
-| 3243 | 348 | 31 | 21 days ago | [ebpf](https://github.com/cilium/ebpf)/825 | Pure-Go library to read, modify and load eBPF programs and attach them to various hooks in the Linux kernel. |
-| 3242 | 385 | 160 | 28 days ago | [terrascan](https://github.com/tenable/terrascan)/826 | Detect compliance and security violations across Infrastructure as Code to mitigate risk before provisioning cloud native infrastructure. |
-| 3239 | 263 | 322 | 7 hours ago | [talos](https://github.com/siderolabs/talos)/827 | Talos Linux is a modern Linux distribution built for Kubernetes. |
-| 3236 | 356 | 1 | 1 year, 9 months ago | [algo](https://github.com/hoanhan101/algo)/828 | 101+ coding interview problems in Go |
-| 3236 | 167 | 4 | 6 days ago | [awesome-golang-algorithm](https://github.com/kylesliu/awesome-golang-algorithm)/829 | :memo: LeetCode of algorithms with golang solution(updating). |
-| 3232 | 467 | 29 | 2 months ago | [video-srt-windows](https://github.com/wxbool/video-srt-windows)/830 | 这是一个可以识别视频语音自动生成字幕SRT文件的开源 Windows-GUI 软件工具。 |
-| 3231 | 146 | 66 | 4 days ago | [maddy](https://github.com/foxcpp/maddy)/831 | ✉️ Composable all-in-one mail server. |
-| 3227 | 605 | 61 | 2 years ago | [ElasticHD](https://github.com/qax-os/ElasticHD)/832 | Elasticsearch 可视化DashBoard, 支持Es监控、实时搜索，Index template快捷替换修改，索引列表信息查看， SQL converts to DSL等  |
-| 3224 | 871 | 2 | 1 year, 4 days ago | [glog](https://github.com/golang/glog)/833 | Leveled execution logs for Go |
-| 3221 | 109 | 7 | 27 days ago | [plow](https://github.com/six-ddc/plow)/834 | A high-performance HTTP benchmarking tool with real-time web UI and terminal displaying |
-| 3220 | 95 | 2 | 2 months ago | [panicparse](https://github.com/maruel/panicparse)/835 | Crash your app in style (Golang) |
-| 3219 | 197 | 6 | 15 days ago | [illustrated-tls12](https://github.com/syncsynchalt/illustrated-tls12)/836 | The Illustrated TLS 1.2 Connection: Every byte explained |
-| 3214 | 245 | 8 | a month ago | [ratelimit](https://github.com/uber-go/ratelimit)/837 | A Golang blocking leaky-bucket rate limit implementation |
-| 3212 | 455 | 17 | 15 days ago | [concurrent-map](https://github.com/orcaman/concurrent-map)/838 | a thread-safe concurrent map for go |
-| 3212 | 574 | 421 | 4 days ago | [contour](https://github.com/projectcontour/contour)/839 | Contour is a Kubernetes ingress controller using Envoy proxy. |
-| 3208 | 659 | 9 | 2 months ago | [go-fastdfs](https://github.com/sjqzhang/go-fastdfs)/840 | go-fastdfs 是一个简单的分布式文件系统(私有云存储)，具有无中心、高性能，高可靠，免维护等优点，支持断点续传，分块上传，小文件合并，自动同步，自动修复。Go-fastdfs is a simple distributed file system (private cloud storage), with no center, high performance, high reliability, maintenance free and other advantages, support breakpoint continuation, block upload, small file merge, automatic synchronization, automatic repair.(similar fastdfs). |
-| 3195 | 284 | 37 | 3 months ago | [xo](https://github.com/xo/xo)/841 | Command line tool to generate idiomatic Go code for SQL databases supporting PostgreSQL, MySQL, SQLite, Oracle, and Microsoft SQL Server |
-| 3194 | 144 | 10 | 3 days ago | [evans](https://github.com/ktr0731/evans)/842 | Evans: more expressive universal gRPC client |
-| 3191 | 622 | 68 | 3 hours ago | [kubeadm](https://github.com/kubernetes/kubeadm)/843 | Aggregator for issues filed against kubeadm |
-| 3190 | 253 | 63 | a day ago | [pomerium](https://github.com/pomerium/pomerium)/844 | Pomerium is an identity and context-aware access proxy. |
-| 3186 | 104 | 22 | a day ago | [encore](https://github.com/encoredev/encore)/845 | Encore is the Backend Development Engine helping developers escape the maze of complexity. |
-| 3186 | 190 | 42 | 4 days ago | [jwt](https://github.com/golang-jwt/jwt)/846 | Community maintained clone of https://github.com/dgrijalva/jwt-go |
-| 3185 | 250 | 24 | 9 days ago | [goja](https://github.com/dop251/goja)/847 | ECMAScript/JavaScript engine in pure Go |
-| 3181 | 333 | 111 | 6 minutes ago | [karpenter](https://github.com/aws/karpenter)/848 | Kubernetes Node Autoscaling: built for flexibility, performance, and simplicity. |
-| 3180 | 269 | 6 | 1 year, 1 month ago | [tunny](https://github.com/Jeffail/tunny)/849 | A goroutine pool for Go |
-| 3177 | 409 | 113 | 1 year, 11 months ago | [gorequest](https://github.com/parnurzeal/gorequest)/850 | GoRequest -- Simplified HTTP client ( inspired by nodejs SuperAgent ) |
-| 3166 | 221 | 145 | a month ago | [db](https://github.com/upper/db)/851 | Data access layer for PostgreSQL, CockroachDB, MySQL, SQLite and MongoDB with ORM-like features. |
-| 3159 | 225 | 12 | 26 days ago | [compress](https://github.com/klauspost/compress)/852 | Optimized Go Compression Packages |
-| 3159 | 190 | 38 | 1 year, 12 days ago | [authboss](https://github.com/volatiletech/authboss)/853 | The boss of http auth. |
-| 3159 | 208 | 88 | 2 months ago | [mage](https://github.com/magefile/mage)/854 | a Make/rake-like dev tool using Go |
-| 3159 | 303 | 33 | 4 years ago | [kite](https://github.com/koding/kite)/855 | Micro-service framework in Go |
-| 3151 | 396 | 6 | 3 months ago | [hakrawler](https://github.com/hakluke/hakrawler)/856 | Simple, fast web crawler designed for easy, quick discovery of endpoints and assets within a web application |
-| 3150 | 391 | 210 | 3 months ago | [k3os](https://github.com/rancher/k3os)/857 | Purpose-built OS for Kubernetes, fully managed by Kubernetes. |
-| 3150 | 783 | 1 | a day ago | [nezha](https://github.com/naiba/nezha)/858 | :trollface: Self-hosted, lightweight server and website monitoring and O&M tool |
-| 3146 | 468 | 8 | 7 days ago | [rosedb](https://github.com/flower-corp/rosedb)/859 | 🚀 A high performance NoSQL database based on bitcask, supports string, list, hash, set, and sorted set. |
-| 3144 | 186 | 1 | 1 year, 1 month ago | [cue](https://github.com/cuelang/cue)/860 | CUE has moved to https://github.com/cue-lang/cue |
-| 3144 | 348 | 37 | 2 years ago | [codesearch](https://github.com/google/codesearch)/861 | Fast, indexed regexp search over large file trees |
-| 3139 | 752 | 17 | 7 months ago | [manba](https://github.com/fagongzi/manba)/862 | HTTP API Gateway |
-| 3136 | 976 | 22 | 23 hours ago | [google-api-go-client](https://github.com/googleapis/google-api-go-client)/863 | Auto-generated Google APIs for Go. |
-| 3136 | 331 | 96 | 3 months ago | [sprig](https://github.com/Masterminds/sprig)/864 | Useful template functions for Go templates. |
-| 3130 | 343 | 0 | 1 year, 2 months ago | [high-performance-go](https://github.com/geektutu/high-performance-go)/865 | high performance coding with golang（Go 语言高性能编程，Go 语言陷阱，Gotchas，Traps） |
-| 3126 | 247 | 10 | 7 years ago | [localtunnel](https://github.com/progrium/localtunnel)/866 | Expose localhost servers to the Internet |
-| 3117 | 353 | 27 | 5 days ago | [trillian](https://github.com/google/trillian)/867 | A transparent, highly scalable and cryptographically verifiable data store. |
-| 3115 | 92 | 24 | 21 days ago | [mergestat](https://github.com/mergestat/mergestat)/868 | Query git repositories with SQL. Generate reports, perform status checks, analyze codebases. 🔍 📊 |
-| 3102 | 163 | 11 | 5 days ago | [kubefwd](https://github.com/txn2/kubefwd)/869 | Bulk port forwarding Kubernetes services for local development. |
-| 3101 | 826 | 115 | 15 days ago | [blackbox_exporter](https://github.com/prometheus/blackbox_exporter)/870 | Blackbox prober exporter |
-| 3095 | 284 | 37 | 1 year, 3 months ago | [gleam](https://github.com/chrislusf/gleam)/871 | Fast, efficient, and scalable distributed map/reduce system, DAG execution, in memory or on disk, written in pure Go, runs standalone or distributedly. |
-| 3088 | 118 | 12 | 5 years ago | [ln](https://github.com/fogleman/ln)/872 | 3D line art engine. |
-| 3085 | 225 | 0 | a day ago | [golang-for-nodejs-developers](https://github.com/miguelmota/golang-for-nodejs-developers)/873 | Examples of Golang compared to Node.js for learning |
-| 3083 | 494 | 2 | 6 days ago | [TarsGo](https://github.com/TarsCloud/TarsGo)/874 | A  high performance microservice  framework  in golang. A linux foundation project. |
-| 3082 | 242 | 13 | 3 years ago | [glow](https://github.com/chrislusf/glow)/875 | Glow is an easy-to-use distributed computation system written in Go, similar to Hadoop Map Reduce, Spark, Flink, Storm, etc. I am also working on another similar pure Go system, https://github.com/chrislusf/gleam , which is more flexible and more performant. |
-| 3077 | 878 | 26 | 4 years ago | [ReverseProxy](https://github.com/ilanyu/ReverseProxy)/876 | ReverseProxy in golang |
-| 3076 | 485 | 84 | 3 days ago | [aws-lambda-go](https://github.com/aws/aws-lambda-go)/877 | Libraries, samples and tools to help Go developers develop AWS Lambda functions. |
-| 3072 | 184 | 19 | a month ago | [go-cmp](https://github.com/google/go-cmp)/878 | Package for comparing Go values in tests |
-| 3071 | 194 | 12 | 13 days ago | [minify](https://github.com/tdewolff/minify)/879 | Go minifiers for web formats |
-| 3067 | 388 | 1 | 8 months ago | [Mastering_Go_ZH_CN](https://github.com/hantmac/Mastering_Go_ZH_CN)/880 | 《Mastering GO》中文译本，《玩转 GO》。 |
-| 3065 | 439 | 1 | 22 days ago | [google-ctf](https://github.com/google/google-ctf)/881 | Google CTF |
-| 3063 | 219 | 9 | 1 year, 7 months ago | [go-linq](https://github.com/ahmetb/go-linq)/882 | .NET LINQ capabilities in Go |
-| 3056 | 146 | 4 | 2 years ago | [LeetCode-in-Go](https://github.com/aQuaYi/LeetCode-in-Go)/883 | Go Solution for LeetCode algorithms problems, 100% coverage. |
-| 3049 | 266 | 176 | 4 days ago | [pebble](https://github.com/cockroachdb/pebble)/884 | RocksDB/LevelDB inspired key-value database in Go |
-| 3040 | 255 | 170 | 2 hours ago | [devspace](https://github.com/loft-sh/devspace)/885 | DevSpace - The Fastest Developer Tool for Kubernetes ⚡ Automate your deployment workflow with DevSpace and develop software directly inside Kubernetes. |
-| 3040 | 233 | 93 | 4 years ago | [functions](https://github.com/iron-io/functions)/886 | IronFunctions - the serverless microservices platform by |
-| 3037 | 283 | 9 | 10 months ago | [web-dev-golang-anti-textbook](https://github.com/thewhitetulip/web-dev-golang-anti-textbook)/887 | Learn how to write webapps without a framework in Go. |
-| 3037 | 349 | 30 | 16 days ago | [ini](https://github.com/go-ini/ini)/888 | Package ini provides INI file read and write functionality in Go |
-| 3036 | 1616 | 16 | 2 years ago | [golang-web-dev](https://github.com/GoesToEleven/golang-web-dev)/889 | None |
-| 3031 | 331 | 45 | a year ago | [gocron](https://github.com/jasonlvhit/gocron)/890 | A Golang Job Scheduling Package. |
-| 3030 | 196 | 37 | 10 hours ago | [fx](https://github.com/uber-go/fx)/891 | A dependency injection based application framework for Go. |
-| 3026 | 98 | 72 | an hour ago | [netbird](https://github.com/netbirdio/netbird)/892 | Connect your devices into a single secure private WireGuard®-based mesh network with SSO/MFA and simple access controls. |
-| 3013 | 1066 | 233 | an hour ago | [google-cloud-go](https://github.com/googleapis/google-cloud-go)/893 | Google Cloud Client Libraries for Go. |
-| 3011 | 216 | 74 | 8 days ago | [arkade](https://github.com/alexellis/arkade)/894 | Open Source Marketplace For Kubernetes |
-| 3009 | 680 | 150 | a day ago | [opentelemetry-go](https://github.com/open-telemetry/opentelemetry-go)/895 | OpenTelemetry Go API and SDK |
-| 3005 | 229 | 69 | a month ago | [vulcand](https://github.com/vulcand/vulcand)/896 |  Programmatic load balancer backed by Etcd |
-| 2999 | 110 | 35 | 1 year, 10 months ago | [ccat](https://github.com/owenthereal/ccat)/897 | Colorizing `cat` |
-| 2996 | 432 | 21 | 3 months ago | [cameradar](https://github.com/Ullaakut/cameradar)/898 | Cameradar hacks its way into RTSP videosurveillance cameras |
-| 2995 | 269 | 29 | 3 years ago | [goreporter](https://github.com/qax-os/goreporter)/899 | A Golang tool that does static analysis, unit testing, code review and generate code quality report. |
-| 2993 | 281 | 14 | 2 years ago | [netstack](https://github.com/google/netstack)/900 | IPv4 and IPv6 userland network stack |
-| 2992 | 395 | 4 | 19 days ago | [proposal](https://github.com/golang/proposal)/901 | Go Project Design Documents |
-| 2988 | 312 | 2 | 2 years ago | [monkey](https://github.com/bouk/monkey)/902 | Monkey patching in Go |
-| 2985 | 320 | 31 | 9 hours ago | [netpoll](https://github.com/cloudwego/netpoll)/903 | A high-performance non-blocking I/O networking framework, which focused on RPC scenarios, developed by ByteDance. |
-| 2985 | 281 | 127 | 7 days ago | [mgmt](https://github.com/purpleidea/mgmt)/904 | Next generation distributed, event-driven, parallel config management! |
-| 2981 | 363 | 21 | 6 months ago | [gotrue](https://github.com/netlify/gotrue)/905 | An SWT based API for managing users and issuing SWT tokens |
-| 2978 | 230 | 13 | 11 days ago | [mercure](https://github.com/dunglas/mercure)/906 | An open, easy, fast, reliable and battery-efficient solution for real-time communications |
-| 2975 | 1052 | 124 | a day ago | [aws-load-balancer-controller](https://github.com/kubernetes-sigs/aws-load-balancer-controller)/907 | A Kubernetes controller for Elastic Load Balancers |
-| 2975 | 334 | 61 | 6 days ago | [doctl](https://github.com/digitalocean/doctl)/908 | The official command line interface for the DigitalOcean API. |
-| 2972 | 244 | 165 | 20 hours ago | [syft](https://github.com/anchore/syft)/909 | CLI tool and library for generating a Software Bill of Materials from container images and filesystems |
-| 2971 | 150 | 4 | 1 year, 4 months ago | [roshi](https://github.com/soundcloud/roshi)/910 | Roshi is a large-scale CRDT set implementation for timestamped events. |
-| 2971 | 369 | 4 | 2 months ago | [pspy](https://github.com/DominicBreuker/pspy)/911 | Monitor linux processes without root permissions |
-| 2957 | 587 | 105 | 19 days ago | [gobgp](https://github.com/osrg/gobgp)/912 | BGP implemented in the Go Programming Language |
-| 2957 | 167 | 43 | 3 years ago | [oklog](https://github.com/oklog/oklog)/913 | A distributed and coördination-free log management system |
-| 2947 | 434 | 79 | 26 days ago | [terraform-docs](https://github.com/terraform-docs/terraform-docs)/914 | Generate documentation from Terraform modules in various output formats |
-| 2943 | 147 | 20 | 11 months ago | [prose](https://github.com/jdkato/prose)/915 | :book: A Golang library for text processing, including tokenization, part-of-speech tagging, and named-entity extraction. |
-| 2936 | 173 | 84 | 8 months ago | [sso](https://github.com/buzzfeed/sso)/916 | sso, aka S.S.Octopus, aka octoboi, is a single sign-on solution for securing internal services |
-| 2934 | 226 | 103 | 1 year, 3 months ago | [kubeval](https://github.com/instrumenta/kubeval)/917 | Validate your Kubernetes configuration files, supports multiple Kubernetes versions |
-| 2933 | 759 | 2 | 4 months ago | [k8s-deployment-strategies](https://github.com/ContainerSolutions/k8s-deployment-strategies)/918 | Kubernetes deployment strategies explained |
-| 2926 | 352 | 88 | 9 days ago | [chartmuseum](https://github.com/helm/chartmuseum)/919 | Host your own Helm Chart Repository |
-| 2926 | 399 | 78 | 7 days ago | [memberlist](https://github.com/hashicorp/memberlist)/920 | Golang package for gossip based membership and failure detection |
-| 2925 | 563 | 0 | 5 months ago | [golangFamily](https://github.com/xiaobaiTech/golangFamily)/921 | 【超全golang面试题合集+golang学习指南+golang知识图谱+入门成长路线】 一份涵盖大部分golang程序员所需要掌握的核心知识。常用第三方库(mysql,mq,es,redis等)+机器学习库+算法库+游戏库+开源框架+自然语言处理nlp库+网络库+视频库+微服务框架+视频教程+音频音乐库+图形图片库+物联网库+地理位置信息+嵌入式脚本库+编译器库+数据库+金融库+电子邮件库+电子书籍+分词+数据结构+设计模式+去html tag标签等+go学习+go面试+计算机网络基础+图解网络+操作系统面试题+数据库面试题+面试题合集 |
-| 2920 | 420 | 121 | an hour ago | [kiali](https://github.com/kiali/kiali)/922 | Kiali project, observability for the Istio service mesh |
-| 2916 | 246 | 3 | 29 minutes ago | [sish](https://github.com/antoniomika/sish)/923 | HTTP(S)/WS(S)/TCP Tunnels to localhost using only SSH. |
-| 2915 | 84 | 13 | 1 year, 8 months ago | [horcrux](https://github.com/jesseduffield/horcrux)/924 | Split your file into encrypted fragments so that you don't need to remember a passcode |
-| 2912 | 353 | 48 | 11 days ago | [goose](https://github.com/pressly/goose)/925 | A database migration tool. Supports SQL migrations and Go functions.  |
-| 2909 | 450 | 195 | 5 days ago | [postgres-operator](https://github.com/CrunchyData/postgres-operator)/926 | Production PostgreSQL for Kubernetes, from high availability Postgres clusters to full-scale database-as-a-service. |
-| 2905 | 102 | 38 | 2 days ago | [pterm](https://github.com/pterm/pterm)/927 | ✨ #PTerm is a modern Go module to easily beautify console output. Featuring charts, progressbars, tables, trees, text input, select menus and much more 🚀 It's completely configurable and 100% cross-platform compatible. |
-| 2903 | 71 | 6 | 1 year, 29 days ago | [go-pry](https://github.com/d4l3k/go-pry)/928 | An interactive REPL for Go that allows you to drop into your code at any point. |
-| 2902 | 291 | 55 | a month ago | [go-http-tunnel](https://github.com/mmatczuk/go-http-tunnel)/929 | Fast and secure tunnels over HTTP/2 |
-| 2901 | 205 | 18 | 2 months ago | [script](https://github.com/bitfield/script)/930 | Making it easy to write shell-like scripts in Go |
-| 2898 | 359 | 8 | 2 months ago | [btree](https://github.com/google/btree)/931 | BTree provides a simple, ordered, in-memory data structure for Go programs. |
-| 2897 | 395 | 30 | 1 year, 7 months ago | [golang-lru](https://github.com/hashicorp/golang-lru)/932 | Golang LRU cache |
-| 2892 | 178 | 12 | 4 days ago | [xid](https://github.com/rs/xid)/933 | xid is a globally unique id generator thought for the web |
-| 2890 | 715 | 152 | 4 months ago | [mm-wiki](https://github.com/phachon/mm-wiki)/934 | MM-Wiki 一个轻量级的企业知识分享与团队协同软件，可用于快速构建企业 Wiki 和团队知识分享平台。部署方便，使用简单，帮助团队构建一个信息共享、文档管理的协作环境。 |
-| 2888 | 261 | 289 | 49 minutes ago | [kuma](https://github.com/kumahq/kuma)/935 | 🐻 The multi-zone service mesh for containers, Kubernetes and VMs. Built with Envoy. CNCF Sandbox Project. |
-| 2883 | 603 | 7 | 13 days ago | [goku_lite](https://github.com/eolinker/goku_lite)/936 | A Powerful HTTP API Gateway in pure golang！Goku API Gateway （中文名：悟空 API 网关）是一个基于 Golang开发的微服务网关，能够实现高性能 HTTP API 转发、服务编排、多租户管理、API 访问权限控制等目的，拥有强大的自定义插件系统可以自行扩展，并且提供友好的图形化配置界面，能够快速帮助企业进行 API 服务治理、提高 API 服务的稳定性和安全性。 |
-| 2883 | 227 | 27 | 2 years ago | [aresdb](https://github.com/uber/aresdb)/937 | A GPU-powered real-time analytics storage and query engine.  |
-| 2879 | 167 | 433 | a day ago | [cue](https://github.com/cue-lang/cue)/938 | The new home of the CUE language! Validate and define text-based and dynamic configuration |
-| 2875 | 291 | 12 | 4 years ago | [resize](https://github.com/nfnt/resize)/939 | Pure golang image resizing  |
-| 2875 | 706 | 100 | 9 months ago | [BookStack](https://github.com/TruthHun/BookStack)/940 | BookStack，基于MinDoc，使用Beego开发的在线文档管理系统，功能类似Gitbook和看云。 |
-| 2871 | 512 | 302 | 2 months ago | [notary](https://github.com/notaryproject/notary)/941 | Notary is a project that allows anyone to have trust over arbitrary collections of data |
-| 2871 | 442 | 72 | 6 months ago | [imageproxy](https://github.com/willnorris/imageproxy)/942 | A caching, resizing image proxy written in Go |
-| 2865 | 284 | 25 | 2 months ago | [wild-workouts-go-ddd-example](https://github.com/ThreeDotsLabs/wild-workouts-go-ddd-example)/943 | Go DDD example application. Complete project to show how to apply DDD, Clean Architecture, and CQRS by practical refactoring. |
-| 2859 | 194 | 62 | a month ago | [tengo](https://github.com/d5/tengo)/944 | A fast script language for Go |
-| 2858 | 153 | 5 | a month ago | [gophers](https://github.com/egonelbre/gophers)/945 | Free gophers |
-| 2855 | 179 | 37 | 1 year, 9 months ago | [ozzo-validation](https://github.com/go-ozzo/ozzo-validation)/946 | An idiomatic Go (golang) validation package. Supports configurable and extensible validation rules (validators) using normal language constructs instead of error-prone struct tags. |
-| 2850 | 237 | 62 | 2 years ago | [ffjson](https://github.com/pquerna/ffjson)/947 | faster JSON serialization for Go |
-| 2850 | 598 | 313 | a month ago | [swarmkit](https://github.com/moby/swarmkit)/948 | A toolkit for orchestrating distributed systems at any scale. It includes primitives for node discovery, raft-based consensus, task scheduling and more. |
-| 2849 | 373 | 17 | 5 years ago | [go-starter-kit](https://github.com/olebedev/go-starter-kit)/949 | [abandoned] Golang isomorphic react/hot reloadable/redux/css-modules/SSR  starter kit |
-| 2846 | 428 | 134 | 5 days ago | [supervisord](https://github.com/ochinchina/supervisord)/950 | a go-lang supervisor implementation |
-| 2843 | 2430 | 8 | 1 year, 2 months ago | [proxypool](https://github.com/zu1k/proxypool)/951 | 自动抓取tg频道、订阅地址、公开互联网上的ss、ssr、vmess、trojan节点信息，聚合去重后提供节点列表 |
-| 2837 | 280 | 246 | 3 hours ago | [scorecard](https://github.com/ossf/scorecard)/952 | Security Scorecards - Security health metrics for Open Source |
-| 2824 | 187 | 29 | 1 year, 3 months ago | [gabs](https://github.com/Jeffail/gabs)/953 | For parsing, creating and editing unknown or dynamic JSON in Go |
-| 2823 | 200 | 33 | 5 years ago | [joe](https://github.com/karan/joe)/954 | :running: A .gitignore magician in your command line |
-| 2820 | 106 | 28 | 2 months ago | [darktile](https://github.com/liamg/darktile)/955 | :waning_crescent_moon: Darktile is a GPU rendered terminal emulator designed for tiling window managers.  |
-| 2817 | 105 | 13 | 6 days ago | [goleak](https://github.com/uber-go/goleak)/956 | Goroutine leak detector |
-| 2809 | 192 | 75 | 2 months ago | [writefreely](https://github.com/writefreely/writefreely)/957 | A clean, Markdown-based publishing platform made for writers. Write together, and build a community. |
-| 2808 | 501 | 63 | 7 days ago | [descheduler](https://github.com/kubernetes-sigs/descheduler)/958 | Descheduler for Kubernetes |
-| 2805 | 382 | 330 | 46 minutes ago | [kyverno](https://github.com/kyverno/kyverno)/959 | Kubernetes Native Policy Management |
-| 2790 | 212 | 52 | 14 days ago | [expr](https://github.com/antonmedv/expr)/960 | Expression language for Go |
-| 2787 | 190 | 53 | 14 hours ago | [gatus](https://github.com/TwiN/gatus)/961 | ⛑ Gatus - Automated service health dashboard |
-| 2787 | 545 | 96 | an hour ago | [rke](https://github.com/rancher/rke)/962 | Rancher Kubernetes Engine (RKE), an extremely simple, lightning fast Kubernetes distribution that runs entirely within containers. |
-| 2786 | 200 | 11 | 28 days ago | [dockertest](https://github.com/ory/dockertest)/963 | Write better integration tests! Dockertest helps you boot up ephermal docker images for your Go tests with minimal work. |
-| 2783 | 249 | 454 | 19 hours ago | [lakeFS](https://github.com/treeverse/lakeFS)/964 | Git-like capabilities for your object storage |
-| 2776 | 117 | 1 | 29 days ago | [ulid](https://github.com/oklog/ulid)/965 | Universally Unique Lexicographically Sortable Identifier (ULID) in Go |
-| 2772 | 164 | 40 | 1 year, 4 months ago | [teleconsole](https://github.com/gravitational/teleconsole)/966 | Command line tool to share your UNIX terminal and forward local TCP ports to people you trust. |
-| 2764 | 319 | 0 | a day ago | [scan4all](https://github.com/hktalent/scan4all)/967 | vuls Scan: 15000+PoCs; 23 kinds of application password crack; 7000+Web fingerprints; 146 protocols and 90000+ rules Port scanning; Fuzz, HW, awesome BugBounty( ͡° ͜ʖ ͡°)... |
-| 2762 | 825 | 7 | 9 months ago | [Go](https://github.com/xinliangnote/Go)/968 | 【Go 从入门到实战】学习笔记，从零开始学 Go、Gin 框架，基本语法包括 26 个Demo，Gin 框架包括：Gin 自定义路由配置、Gin 使用 Logrus 进行日志记录、Gin 数据绑定和验证、Gin 自定义错误处理、Go gRPC Hello World... 持续更新中...  |
-| 2762 | 340 | 77 | 7 months ago | [magnetico](https://github.com/boramalper/magnetico)/969 | Autonomous (self-hosted) BitTorrent DHT search engine suite. |
-| 2757 | 187 | 18 | 3 years ago | [go-tooling-workshop](https://github.com/campoy/go-tooling-workshop)/970 | A workshop covering all the tools gophers use in their day to day life |
-| 2750 | 140 | 42 | 3 years ago | [the_platinum_searcher](https://github.com/monochromegane/the_platinum_searcher)/971 | A code search tool similar to ack and the_silver_searcher(ag). It supports multi platforms and multi encodings. |
-| 2746 | 186 | 52 | a month ago | [dbmate](https://github.com/amacneil/dbmate)/972 | :rocket: A lightweight, framework-agnostic database migration tool. |
-| 2744 | 711 | 60 | 2 years ago | [DocHub](https://github.com/TruthHun/DocHub)/973 | 参考百度文库，使用Beego（Golang）开发的开源文库系统 |
-| 2744 | 319 | 81 | 3 months ago | [gauge](https://github.com/getgauge/gauge)/974 | Light weight cross-platform test automation |
-| 2736 | 158 | 11 | 3 years ago | [txqr](https://github.com/divan/txqr)/975 | Transfer data via animated QR codes |
-| 2730 | 245 | 1 | 7 days ago | [sonyflake](https://github.com/sony/sonyflake)/976 | A distributed unique ID generator inspired by Twitter's Snowflake |
-| 2729 | 296 | 218 | an hour ago | [skipper](https://github.com/zalando/skipper)/977 | An HTTP router and reverse proxy for service composition, including use cases like Kubernetes Ingress |
-| 2727 | 283 | 70 | 6 days ago | [oathkeeper](https://github.com/ory/oathkeeper)/978 | A cloud native Identity & Access Proxy / API (IAP) and Access Control Decision API that authenticates, authorizes, and mutates incoming HTTP(s) requests. Inspired by the BeyondCorp / Zero Trust white paper. Written in Go. |
-| 2726 | 111 | 22 | 11 months ago | [reflex](https://github.com/cespare/reflex)/979 | Run a command when files change |
-| 2723 | 740 | 439 | 37 minutes ago | [postgres-operator](https://github.com/zalando/postgres-operator)/980 | Postgres operator creates and manages PostgreSQL clusters running in Kubernetes |
-| 2717 | 458 | 189 | 4 years ago | [Sia](https://github.com/NebulousLabs/Sia)/981 | Blockchain-based marketplace for file storage. Project has moved to GitLab: https://gitlab.com/NebulousLabs/Sia |
-| 2715 | 787 | 220 | 4 years ago | [mgo](https://github.com/go-mgo/mgo)/982 | The MongoDB driver for Go. UNMAINTAINED - SEE BELOW |
-| 2713 | 575 | 217 | 14 hours ago | [gatekeeper](https://github.com/open-policy-agent/gatekeeper)/983 | Gatekeeper - Policy Controller for Kubernetes |
-| 2709 | 256 | 102 | a day ago | [opencost](https://github.com/opencost/opencost)/984 | Cross-cloud cost allocation models for Kubernetes workloads |
-| 2709 | 163 | 25 | 16 days ago | [progressbar](https://github.com/schollz/progressbar)/985 | A really basic thread-safe progress bar for Golang applications |
-| 2708 | 178 | 22 | 7 days ago | [dig](https://github.com/uber-go/dig)/986 | A reflection based dependency injection toolkit for Go. |
-| 2700 | 270 | 26 | 11 months ago | [tiedot](https://github.com/HouzuoGuo/tiedot)/987 | A rudimentary implementation of a basic document (NoSQL) database in Go |
-| 2694 | 340 | 40 | 8 days ago | [telebot](https://github.com/tucnak/telebot)/988 | Telebot is a Telegram bot framework in Go. |
-| 2693 | 133 | 13 | 3 years ago | [gophers](https://github.com/ashleymcnamara/gophers)/989 | Gopher Artwork by Ashley McNamara |
-| 2683 | 198 | 74 | 6 days ago | [rod](https://github.com/go-rod/rod)/990 | A Devtools driver for web automation and scraping |
-| 2683 | 97 | 71 | 2 days ago | [ntfy](https://github.com/binwiederhier/ntfy)/991 | Send push notifications to your phone or desktop using PUT/POST |
-| 2679 | 309 | 25 | 4 months ago | [apns2](https://github.com/sideshow/apns2)/992 | ⚡ HTTP/2 Apple Push Notification Service (APNs) push provider for Go — Send push notifications to iOS, tvOS, Safari and OSX apps, using the APNs HTTP/2 protocol. |
-| 2678 | 96 | 12 | a month ago | [dsq](https://github.com/multiprocessio/dsq)/993 | Commandline tool for running SQL queries against JSON, CSV, Excel, Parquet, and more. |
-| 2678 | 279 | 12 | 12 days ago | [gopeed-core](https://github.com/monkeyWie/gopeed-core)/994 | A fast download client,support HTTP&P2P. |
-| 2674 | 339 | 40 | 3 months ago | [ssh](https://github.com/gliderlabs/ssh)/995 | Easy SSH servers in Golang |
-| 2672 | 163 | 89 | 1 year, 5 months ago | [empire](https://github.com/remind101/empire)/996 | A PaaS built on top of Amazon EC2 Container Service (ECS) |
-| 2671 | 217 | 15 | 3 months ago | [go-web-framework-stars](https://github.com/mingrammer/go-web-framework-stars)/997 | :star: Web frameworks for Go, most starred on GitHub |
-| 2669 | 436 | 81 | 1 year, 3 months ago | [cronsun](https://github.com/shunfei/cronsun)/998 | A Distributed, Fault-Tolerant Cron-Style Job System. |
-| 2668 | 240 | 32 | 1 year, 11 months ago | [goworker](https://github.com/benmanns/goworker)/999 | goworker is a Go-based background worker that runs 10 to 100,000* times faster than Ruby-based workers. |
-| 2664 | 96 | 51 | 2 days ago | [goatcounter](https://github.com/arp242/goatcounter)/1000 | Easy web analytics. No tracking of personal data. |
+| 150873 | 12908 | 2139 | 2 days ago | [ollama](https://github.com/ollama/ollama)/1 | Get up and running with OpenAI gpt-oss, DeepSeek-R1, Gemma 3 and other models. |
+| 150763 | 12518 | 146 | 4 days ago | [awesome-go](https://github.com/avelino/awesome-go)/2 | A curated list of awesome Go frameworks, libraries and software |
+| 129578 | 18351 | 9513 | 4 days ago | [go](https://github.com/golang/go)/3 | The Go programming language |
+| 117059 | 41228 | 2628 | 4 days ago | [kubernetes](https://github.com/kubernetes/kubernetes)/4 | Production-Grade Container Scheduling and Management |
+| 97812 | 14377 | 55 | 6 hours ago | [frp](https://github.com/fatedier/frp)/5 | A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. |
+| 83709 | 8304 | 874 | 19 days ago | [gin](https://github.com/gin-gonic/gin)/6 | Gin is a HTTP web framework written in Go (Golang). It features a Martini-like API with much better performance -- up to 40 times faster. If you need smashing performance, get yourself some Gin. |
+| 83054 | 7982 | 467 | 3 days ago | [hugo](https://github.com/gohugoio/hugo)/7 | The world’s fastest framework for building websites. |
+| 75545 | 4724 | 342 | 10 hours ago | [syncthing](https://github.com/syncthing/syncthing)/8 | Open Source Continuous File Synchronization |
+| 73182 | 2572 | 300 | a day ago | [fzf](https://github.com/junegunn/fzf)/9 | :cherry_blossom: A command-line fuzzy finder |
+| 70534 | 18800 | 3667 | 5 hours ago | [moby](https://github.com/moby/moby)/10 | The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems |
+| 68466 | 2757 | 68 | 11 days ago | [node](https://github.com/base/node)/11 | Everything required to run your own Base node |
+| 66378 | 4463 | 219 | 2 days ago | [caddy](https://github.com/caddyserver/caddy)/12 | Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS |
+| 65331 | 1706 | 248 | 3 days ago | [act](https://github.com/nektos/act)/13 | Run your GitHub Actions locally 🚀 |
+| 64001 | 2205 | 771 | 5 days ago | [lazygit](https://github.com/jesseduffield/lazygit)/14 | simple terminal UI for git commands |
+| 60063 | 9736 | 729 | 2 days ago | [prometheus](https://github.com/prometheus/prometheus)/15 | The Prometheus monitoring system and time series database. |
+| 56242 | 2941 | 160 | 1 year, 4 months ago | [mkcert](https://github.com/FiloSottile/mkcert)/16 | A simple zero-config tool to make locally trusted development certificates with any names you'd like. |
+| 56199 | 5446 | 668 | 4 days ago | [traefik](https://github.com/traefik/traefik)/17 | The Cloud Native Application Proxy |
+| 54803 | 6100 | 55 | 3 days ago | [minio](https://github.com/minio/minio)/18 | MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPLv3 license. |
+| 52239 | 4656 | 1162 | 2 days ago | [rclone](https://github.com/rclone/rclone)/19 | "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files |
+| 51813 | 1904 | 177 | 3 months ago | [dive](https://github.com/wagoodman/dive)/20 | A tool for exploring each layer in a docker image |
+| 50310 | 5997 | 2789 | 5 hours ago | [gitea](https://github.com/go-gitea/gitea)/21 | Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD |
+| 50143 | 10154 | 285 | 9 hours ago | [etcd](https://github.com/etcd-io/etcd)/22 | Distributed reliable key-value store for the most critical data of a distributed system |
+| 50063 | 2576 | 20 | 2 days ago | [pocketbase](https://github.com/pocketbase/pocketbase)/23 | Open Source realtime backend in 1 file |
+| 49620 | 21144 | 318 | 7 hours ago | [go-ethereum](https://github.com/ethereum/go-ethereum)/24 | Go implementation of the Ethereum protocol |
+| 48296 | 8002 | 581 | 4 hours ago | [alist](https://github.com/AlistGo/alist)/25 | 🗂️A file list/WebDAV program that supports multiple storages, powered by Gin and Solidjs. / 一个支持多存储的文件列表/WebDAV程序，使用 Gin 和 Solidjs。 |
+| 46807 | 5035 | 980 | 21 days ago | [gogs](https://github.com/gogs/gogs)/26 | Gogs is a painless self-hosted Git service |
+| 46311 | 8904 | 9 | 2 years ago | [v2ray-core](https://github.com/v2ray/v2ray-core)/27 | A platform for building proxies to bypass network restrictions. |
+| 46220 | 9983 | 1868 | 7 hours ago | [terraform](https://github.com/hashicorp/terraform)/28 | Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned. |
+| 45762 | 1443 | 217 | 8 months ago | [lazydocker](https://github.com/jesseduffield/lazydocker)/29 | The lazier way to manage everything docker |
+| 43829 | 3129 | 32 | 4 hours ago | [memos](https://github.com/usememos/memos)/30 | A modern, open-source, self-hosted knowledge management and note-taking platform designed for privacy-conscious users and organizations. |
+| 43779 | 10592 | 133 | 2 years ago | [build-web-application-wit](https://github.com/astaxie/build-web-application-with-golang)/31 | A golang ebook intro how to build a web with golang |
+| 42525 | 3594 | 92 | 7 months ago | [nvm-windows](https://github.com/coreybutler/nvm-windows)/32 | A node.js version management utility for Windows. Ironically written in Go. |
+| 41540 | 2980 | 322 | 14 days ago | [cobra](https://github.com/spf13/cobra)/33 | A Commander for modern Go CLI interactions |
+| 40416 | 6973 | 876 | 3 days ago | [cli](https://github.com/cli/cli)/34 | GitHub’s official command line tool |
+| 39260 | 1234 | 562 | 12 days ago | [esbuild](https://github.com/evanw/esbuild)/35 | An extremely fast bundler for the web |
+| 38928 | 6001 | 5226 | 5 hours ago | [tidb](https://github.com/pingcap/tidb)/36 | TiDB - the open-source, cloud-native, distributed SQL database designed for modern applications. |
+| 38748 | 4082 | 477 | 5 days ago | [gorm](https://github.com/go-gorm/gorm)/37 | The fantastic ORM library for Golang, aims to be developer friendly |
+| 38208 | 2128 | 433 | 8 hours ago | [photoprism](https://github.com/photoprism/photoprism)/38 | AI-Powered Photos App for the Decentralized Web 🌈💎✨ |
+| 37471 | 1848 | 85 | a day ago | [fiber](https://github.com/gofiber/fiber)/39 | ⚡️ Express inspired web framework written in Go |
+| 37183 | 8049 | 520 | 9 hours ago | [istio](https://github.com/istio/istio)/40 | Connect, secure, control, and observe services. |
+| 36782 | 3358 | 679 | 6 hours ago | [milvus](https://github.com/milvus-io/milvus)/41 | Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search |
+| 36029 | 5491 | 98 | 3 days ago | [compose](https://github.com/docker/compose)/42 | Define and run multi-container applications with Docker |
+| 35019 | 8594 | 46 | 3 years ago | [the-way-to-go_ZH_CN](https://github.com/unknwon/the-way-to-go_ZH_CN)/43 | 《The Way to Go》中文译本，中文正式名《Go 入门指南》 |
+| 34825 | 2722 | 394 | 9 hours ago | [LocalAI](https://github.com/mudler/LocalAI)/44 | :robot: The free, Open Source alternative to OpenAI, Claude and others. Self-hosted and local-first. Drop-in replacement for OpenAI,  running on consumer-grade hardware. No GPU required. Runs gguf, transformers, diffusers and many more models architectures. Features: Generate Text, Audio, Video, Images, Voice Cloning, Distributed, P2P inference |
+| 34682 | 981 | 125 | 7 days ago | [bubbletea](https://github.com/charmbracelet/bubbletea)/45 | A powerful little TUI framework 🏗 |
+| 33647 | 5771 | 20 | 8 months ago | [LeetCode-Go](https://github.com/halfrost/LeetCode-Go)/46 | ✅ Solutions to LeetCode by Go, 100% test coverage, runtime beats 100% / LeetCode 题解 |
+| 33326 | 5992 | 522 | 3 years ago | [nps](https://github.com/ehang-io/nps)/47 | 一款轻量级、高性能、功能强大的内网穿透代理服务器。支持tcp、udp、socks5、http等几乎所有流量转发，可用来访问内网网站、本地支付接口调试、ssh访问、远程桌面，内网dns解析、内网socks5代理等等……，并带有功能强大的web管理端。a lightweight, high-performance, powerful intranet penetration proxy server, with a powerful web management terminal. |
+| 33127 | 2858 | 76 | 6 hours ago | [harness](https://github.com/harness/harness)/48 | Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer Environments, and Artifact Registries. |
+| 32997 | 4425 | 1361 | 2 days ago | [vault](https://github.com/hashicorp/vault)/49 | A tool for secrets management, encryption as a service, and privileged access management |
+| 32220 | 5630 | 20 | 2 months ago | [beego](https://github.com/beego/beego)/50 | beego is an open-source, high-performance web framework for the Go programming language. |
+| 31813 | 4872 | 52 | 30 days ago | [v2ray-core](https://github.com/v2fly/v2ray-core)/51 | A platform for building proxies to bypass network restrictions. |
+| 31675 | 4190 | 343 | 5 days ago | [go-zero](https://github.com/zeromicro/go-zero)/52 | A cloud-native Go microservices framework with cli tool for productivity. |
+| 31445 | 2282 | 110 | 13 days ago | [echo](https://github.com/labstack/echo)/53 | High performance, minimalist Go web framework |
+| 31396 | 1718 | 680 | 19 days ago | [CasaOS](https://github.com/IceWhaleTech/CasaOS)/54 | CasaOS - A simple, easy-to-use, elegant open-source Personal Cloud system. |
+| 31211 | 3958 | 7631 | 4 hours ago | [cockroach](https://github.com/cockroachdb/cockroach)/55 | CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement. |
+| 30926 | 3462 | 34 | 4 days ago | [filebrowser](https://github.com/filebrowser/filebrowser)/56 | 📂 Web File Browser |
+| 30909 | 2702 | 624 | 5 hours ago | [1Panel](https://github.com/1Panel-dev/1Panel)/57 | 🔥 1Panel provides an intuitive web interface and MCP Server to manage websites, files, containers, databases, and LLMs on a Linux server. |
+| 30901 | 1231 | 11 | 12 days ago | [croc](https://github.com/schollz/croc)/58 | Easily and securely send things from one computer to another :crocodile: :package: |
+| 30855 | 5042 | 550 | 2 days ago | [minikube](https://github.com/kubernetes/minikube)/59 | Run Kubernetes locally |
+| 30833 | 1942 | 473 | 2 days ago | [k9s](https://github.com/derailed/k9s)/60 | 🐶 Kubernetes CLI To Manage Your Clusters In Style! |
+| 30827 | 4525 | 33 | 4 hours ago | [Xray-core](https://github.com/XTLS/Xray-core)/61 | Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses. |
+| 30726 | 1641 | 116 | a day ago | [headscale](https://github.com/juanfont/headscale)/62 | An open source, self-hosted implementation of the Tailscale control server |
+| 30590 | 2496 | 129 | 11 days ago | [k3s](https://github.com/k3s-io/k3s)/63 | Lightweight Kubernetes |
+| 30338 | 3201 | 528 | a month ago | [lux](https://github.com/iawia002/lux)/64 | 👾 Fast and simple video download library and CLI tool written in Go |
+| 29816 | 2109 | 1185 | 3 days ago | [AdGuardHome](https://github.com/AdguardTeam/AdGuardHome)/65 | Network-wide ads & trackers blocking DNS server |
+| 29781 | 1631 | 492 | 18 days ago | [restic](https://github.com/restic/restic)/66 | Fast, secure, efficient backup program |
+| 29759 | 1454 | 288 | 5 days ago | [wails](https://github.com/wailsapp/wails)/67 | Create beautiful applications using Go |
+| 29247 | 4504 | 1343 | 5 hours ago | [consul](https://github.com/hashicorp/consul)/68 | Consul is a distributed, highly available, and data center aware solution to connect and configure applications across dynamic, distributed infrastructure. |
+| 29137 | 2061 | 520 | 9 days ago | [viper](https://github.com/spf13/viper)/69 | Go configuration with fangs |
+| 28583 | 1409 | 754 | 6 days ago | [k6](https://github.com/grafana/k6)/70 | A modern load testing tool, using Go and JavaScript |
+| 28450 | 2761 | 885 | 4 hours ago | [podman](https://github.com/containers/podman)/71 | Podman: A tool for managing OCI containers and pods. |
+| 28389 | 7313 | 839 | 2 days ago | [helm](https://github.com/helm/helm)/72 | The Kubernetes Package Manager |
+| 28040 | 2684 | 202 | 16 hours ago | [trivy](https://github.com/aquasecurity/trivy)/73 | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more |
+| 27311 | 1029 | 207 | 2 months ago | [glance](https://github.com/glanceapp/glance)/74 | A self-hosted dashboard that puts all your feeds in one place |
+| 27258 | 2455 | 57 | 1 year, 5 months ago | [kit](https://github.com/go-kit/kit)/75 | A standard library for microservices. |
+| 26986 | 1476 | 749 | 4 days ago | [fyne](https://github.com/fyne-io/fyne)/76 | Cross platform GUI toolkit in Go inspired by Material Design |
+| 26802 | 2315 | 66 | 8 years ago | [go-patterns](https://github.com/tmrts/go-patterns)/77 | Curated list of Go design patterns, recipes and idioms |
+| 26735 | 1234 | 958 | 4 days ago | [micro](https://github.com/zyedidia/micro)/78 | A modern and intuitive terminal-based text editor |
+| 26344 | 1073 | 326 | 2 days ago | [opentofu](https://github.com/opentofu/opentofu)/79 | OpenTofu lets you declaratively manage your cloud infrastructure. |
+| 26294 | 3762 | 2123 | 4 hours ago | [loki](https://github.com/grafana/loki)/80 | Like Prometheus, but for logs. |
+| 26250 | 4940 | 699 | 4 days ago | [harbor](https://github.com/goharbor/harbor)/81 | An open source trusted cloud native registry project that stores, signs, and scans content. |
+| 26100 | 3065 | 169 | 6 months ago | [sing-box](https://github.com/SagerNet/sing-box)/82 | The universal proxy platform |
+| 25958 | 2411 | 167 | 3 hours ago | [Wox](https://github.com/Wox-launcher/Wox)/83 | A cross-platform launcher that simply works |
+| 25859 | 1026 | 363 | 15 hours ago | [ntfy](https://github.com/binwiederhier/ntfy)/84 | Send push notifications to your phone or desktop using PUT/POST |
+| 25844 | 1974 | 31 | 4 months ago | [faas](https://github.com/openfaas/faas)/85 | OpenFaaS - Serverless Functions Made Simple |
+| 25600 | 2455 | 609 | a day ago | [seaweedfs](https://github.com/seaweedfs/seaweedfs)/86 | SeaweedFS is a fast distributed storage system for blobs, objects, files, and data lake, for billions of files! Blob store has O(1) disk seek, cloud tiering. Filer supports Cloud Drive, xDC replication, Kubernetes, POSIX FUSE mount, S3 API, S3 Gateway, Hadoop, WebDAV, encryption, Erasure Coding. Enterprise version is at seaweedfs.com. |
+| 25558 | 2478 | 133 | 8 days ago | [iris](https://github.com/kataras/iris)/87 | The fastest HTTP/2 Go Web Framework. New, modern and easy to learn. Fast development with Code you control. Unbeatable cost-performance ratio :rocket: |
+| 25539 | 5775 | 9 | 7 months ago | [docker_practice](https://github.com/yeasy/docker_practice)/88 | Learn and understand Docker&Container technologies, with real DevOps practice! |
+| 25523 | 2912 | 68 | a month ago | [nsq](https://github.com/nsqio/nsq)/89 | A realtime distributed messaging platform |
+| 25446 | 2280 | 74 | 21 days ago | [logrus](https://github.com/sirupsen/logrus)/90 | Structured, pluggable logging for Go. |
+| 25082 | 1994 | 425 | 20 days ago | [dapr](https://github.com/dapr/dapr)/91 | Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration. |
+| 25073 | 1264 | 83 | 7 hours ago | [authelia](https://github.com/authelia/authelia)/92 | The Single Sign-On Multi-Factor portal for web apps, now OpenID Certified™ |
+| 25060 | 1667 | 373 | 6 days ago | [testify](https://github.com/stretchr/testify)/93 | A toolkit with common assertions and mocks that plays nicely with the standard library |
+| 24752 | 4102 | 126 | 25 days ago | [kratos](https://github.com/go-kratos/kratos)/94 | Your ultimate Go microservices framework for the cloud-native era. |
+| 24703 | 3656 | 238 | 3 days ago | [cloudreve](https://github.com/cloudreve/cloudreve)/95 | 🌩 Self-hosted file management and sharing system, supports multiple storage providers |
+| 24597 | 3090 | 3124 | 2 days ago | [rancher](https://github.com/rancher/rancher)/96 | Complete container management platform |
+| 24571 | 1819 | 191 | 3 days ago | [colly](https://github.com/gocolly/colly)/97 | Elegant Scraper and Crawler Framework for Golang |
+| 24507 | 2869 | 404 | 8 hours ago | [nuclei](https://github.com/projectdiscovery/nuclei)/98 | Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations. |
+| 24476 | 1408 | 96 | 1 year, 26 days ago | [vegeta](https://github.com/tsenart/vegeta)/99 | HTTP load testing tool and library. It's over 9000! |
+| 24414 | 1952 | 3754 | 3 hours ago | [tailscale](https://github.com/tailscale/tailscale)/100 | The easiest, most secure way to use WireGuard and 2FA. |
+| 24383 | 4295 | 0 | 1 year, 3 months ago | [ngrok](https://github.com/inconshreveable/ngrok)/101 | Unified ingress for developers |
+| 24234 | 474 | 354 | 12 hours ago | [colima](https://github.com/abiosoft/colima)/102 | Container runtimes on macOS (and Linux) with minimal setup |
+| 24156 | 2179 | 120 | 21 hours ago | [delve](https://github.com/go-delve/delve)/103 | Delve is a debugger for the Go programming language. |
+| 24119 | 884 | 137 | 3 days ago | [asdf](https://github.com/asdf-vm/asdf)/104 | Extendable version manager with support for Ruby, Node.js, Elixir, Erlang & more |
+| 23968 | 3558 | 60 | 5 months ago | [websocket](https://github.com/gorilla/websocket)/105 | Package gorilla/websocket is a fast, well-tested and widely used WebSocket implementation for Go. |
+| 23649 | 1226 | 2348 | 8 hours ago | [pulumi](https://github.com/pulumi/pulumi)/106 | Pulumi - Infrastructure as Code in any programming language 🚀 |
+| 23543 | 1483 | 166 | 2 months ago | [zap](https://github.com/uber-go/zap)/107 | Blazing fast, structured, leveled logging in Go. |
+| 23455 | 1752 | 50 | 9 days ago | [cli](https://github.com/urfave/cli)/108 | A declarative, simple, fast, and fun package for building command line tools in Go |
+| 23397 | 6801 | 29 | 6 days ago | [gin-vue-admin](https://github.com/flipped-aurora/gin-vue-admin)/109 | 🚀Vite+Vue3+Gin拥有AI辅助的基础开发平台，支持TS和JS混用。它集成了JWT鉴权、权限管理、动态路由、显隐可控组件、分页封装、多点登录拦截、资源权限、上传下载、代码生成器、表单生成器和可配置的导入导出等开发必备功能。 |
+| 23207 | 996 | 214 | 1 year, 7 months ago | [watchtower](https://github.com/containrrr/watchtower)/110 | A process for automating Docker container base image updates.  |
+| 23086 | 2892 | 68 | 4 days ago | [learn-go-with-tests](https://github.com/quii/learn-go-with-tests)/111 | Learn Go with test-driven development |
+| 23030 | 1759 | 294 | 10 days ago | [gitleaks](https://github.com/gitleaks/gitleaks)/112 | Find secrets with Gitleaks 🔑 |
+| 22916 | 2204 | 293 | 1 year, 10 months ago | [hub](https://github.com/mislav/hub)/113 | A command-line tool that makes git easier to use with GitHub. |
+| 22855 | 1812 | 97 | a day ago | [fasthttp](https://github.com/valyala/fasthttp)/114 | Fast HTTP package for Go. Tuned for high performance. Zero memory allocations in hot paths. Up to 10x faster than net/http |
+| 22752 | 4487 | 18 | a month ago | [CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest)/115 | 🌩「自选优选 IP」测试 Cloudflare CDN 延迟和速度，获取最快 IP ！当然也支持其他 CDN / 多个解析 IP 的网站 ~ |
+| 22461 | 2378 | 22 | 6 days ago | [go-micro](https://github.com/micro/go-micro)/116 | A Go microservices framework |
+| 22317 | 3380 | 1050 | 6 days ago | [cilium](https://github.com/cilium/cilium)/117 | eBPF-based Networking, Security, and Observability |
+| 22129 | 4551 | 144 | 3 days ago | [grpc-go](https://github.com/grpc/grpc-go)/118 | The Go language implementation of gRPC. HTTP/2 based RPC |
+| 22054 | 782 | 199 | 3 days ago | [slim](https://github.com/slimtoolkit/slim)/119 | Slim(toolkit): Don't change anything in your container image and minify it by up to 30x (and for compiled languages even more) making it secure too! (free and open source) |
+| 21837 | 687 | 150 | 2 days ago | [typescript-go](https://github.com/microsoft/typescript-go)/120 | Staging repo for development of native port of TypeScript |
+| 21774 | 2637 | 312 | 13 hours ago | [jaeger](https://github.com/jaegertracing/jaeger)/121 | CNCF Jaeger, a Distributed Tracing Platform |
+| 21673 | 2273 | 242 | 3 days ago | [github-mcp-server](https://github.com/github/github-mcp-server)/122 | GitHub's official MCP Server |
+| 21562 | 567 | 444 | a day ago | [d2](https://github.com/terrastruct/d2)/123 | D2 is a modern diagram scripting language that turns text to diagrams. |
+| 21549 | 1873 | 34 | 1 year, 2 months ago | [mux](https://github.com/gorilla/mux)/124 | Package gorilla/mux is a powerful HTTP router and URL matcher for building Go web servers with 🦍 |
+| 21486 | 885 | 186 | 2 months ago | [air](https://github.com/air-verse/air)/125 | ☁️ Live reload for Go apps |
+| 21437 | 2493 | 86 | 6 days ago | [go-redis](https://github.com/redis/go-redis)/126 | Redis Go client |
+| 21168 | 1546 | 43 | 2 days ago | [dgraph](https://github.com/hypermodeinc/dgraph)/127 | high-performance graph database for real-time use cases |
+| 20883 | 1400 | 847 | 4 hours ago | [opencode](https://github.com/sst/opencode)/128 | AI coding agent, built for the terminal. |
+| 20882 | 415 | 113 | 7 days ago | [gum](https://github.com/charmbracelet/gum)/129 | A tool for glamorous shell scripts 🎀 |
+| 20443 | 6316 | 3761 | 8 hours ago | [argo-cd](https://github.com/argoproj/argo-cd)/130 | Declarative Continuous Deployment for Kubernetes |
+| 20384 | 1039 | 86 | 10 days ago | [chi](https://github.com/go-chi/chi)/131 | lightweight, idiomatic and composable router for building Go HTTP services |
+| 20296 | 1956 | 267 | 5 hours ago | [trufflehog](https://github.com/trufflesecurity/trufflehog)/132 | Find, verify, and analyze leaked credentials |
+| 20042 | 896 | 209 | a day ago | [lo](https://github.com/samber/lo)/133 | 💥  A Lodash-style Go library based on Go 1.18+ Generics (map, filter, contains, find...) |
+| 20029 | 2238 | 880 | 3 hours ago | [vitess](https://github.com/vitessio/vitess)/134 | Vitess is a database clustering system for horizontal scaling of MySQL. |
+| 19863 | 2581 | 21 | 15 hours ago | [oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh)/135 | The most customisable and low-latency cross platform/shell prompt renderer |
+| 19856 | 3229 | 61 | 20 days ago | [advanced-go-programming-b](https://github.com/chai2010/advanced-go-programming-book)/136 | :books: 《Go语言高级编程》开源图书，涵盖CGO、Go汇编语言、RPC实现、Protobuf插件实现、Web框架实现、分布式系统等高阶主题(完稿) |
+| 19778 | 456 | 5 | 3 days ago | [fx](https://github.com/antonmedv/fx)/137 | Terminal JSON viewer & processor |
+| 19543 | 1827 | 134 | 5 days ago | [excelize](https://github.com/qax-os/excelize)/138 | Go language library for reading and writing Microsoft Excel™ (XLAM / XLSM / XLSX / XLTM / XLTX) spreadsheets |
+| 19537 | 568 | 49 | a month ago | [age](https://github.com/FiloSottile/age)/139 | A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. |
+| 19495 | 2342 | 152 | 2 days ago | [grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway)/140 | gRPC to JSON proxy generator following the gRPC HTTP spec |
+| 19449 | 2671 | 40 | 2 months ago | [learngo](https://github.com/inancgumus/learngo)/141 | ❤️ 1000+ Hand-Crafted Go Examples, Exercises, and Quizzes. 🚀 Learn Go by fixing 1000+ tiny programs. |
+| 19236 | 958 | 410 | 3 days ago | [sops](https://github.com/getsops/sops)/142 | Simple and flexible tool for managing secrets |
+| 19194 | 1257 | 182 | 4 years ago | [hey](https://github.com/rakyll/hey)/143 | HTTP load generator, ApacheBench (ab) replacement |
+| 19179 | 1403 | 163 | 7 years ago | [gotty](https://github.com/yudai/gotty)/144 | Share your terminal as a web application |
+| 19171 | 3640 | 426 | 2 days ago | [containerd](https://github.com/containerd/containerd)/145 | An open and reliable container runtime |
+| 19065 | 71 | 340 | 4 months ago | [goreplay](https://github.com/buger/goreplay)/146 | GoReplay is an open-source tool for capturing and replaying live HTTP traffic into a test environment in order to continuously test your system with real data. It can be used to increase confidence in code deployments, configuration changes and infrastructure changes. |
+| 19055 | 1687 | 31 | 11 days ago | [casbin](https://github.com/casbin/casbin)/147 | An authorization library that supports access control models like ACL, RBAC, ABAC in Golang: https://discord.gg/S5UjpzGZjN |
+| 19053 | 1904 | 2921 | 4 hours ago | [teleport](https://github.com/gravitational/teleport)/148 | The easiest, and most secure way to access and protect all of your infrastructure. |
+| 19007 | 578 | 434 | 2 days ago | [dolt](https://github.com/dolthub/dolt)/149 | Dolt – Git for Data |
+| 18934 | 1325 | 67 | 7 months ago | [kubectx](https://github.com/ahmetb/kubectx)/150 | Faster way to switch between clusters and namespaces in kubectl |
+| 18931 | 445 | 130 | 7 days ago | [glow](https://github.com/charmbracelet/glow)/151 | Render markdown on the CLI, with pizzazz! 💅🏻 |
+| 18902 | 1378 | 319 | 10 days ago | [validator](https://github.com/go-playground/validator)/152 | :100:Go Struct and Field validation, including Cross Field, Cross Struct, Map, Slice and Array diving |
+| 18873 | 8436 | 434 | 7 hours ago | [ingress-nginx](https://github.com/kubernetes/ingress-nginx)/153 | Ingress NGINX Controller for Kubernetes |
+| 18842 | 8662 | 61 | 7 days ago | [microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo)/154 | Sample cloud-first application with 10 microservices showcasing Kubernetes, Istio, and gRPC. |
+| 18299 | 2390 | 829 | 2 months ago | [cadvisor](https://github.com/google/cadvisor)/155 | Analyzes resource usage and performance characteristics of running containers. |
+| 18252 | 855 | 931 | 3 days ago | [netbird](https://github.com/netbirdio/netbird)/156 | Connect your devices into a secure WireGuard®-based overlay network with SSO, MFA and granular access controls. |
+| 18099 | 2908 | 50 | 3 days ago | [ip2region](https://github.com/lionsoul2014/ip2region)/157 | Ip2region (2.0 - xdb) is a offline IP address manager framework and locator, support billions of data segments, ten microsecond searching performance. xdb engine implementation for many programming languages |
+| 18029 | 1560 | 43 | 2 days ago | [bettercap](https://github.com/bettercap/bettercap)/158 | The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks. |
+| 17939 | 696 | 399 | 6 hours ago | [lima](https://github.com/lima-vm/lima)/159 | Linux virtual machines, with a focus on running containers |
+| 17903 | 652 | 178 | 11 months ago | [xbar](https://github.com/matryer/xbar)/160 | Put the output from any script or program into your macOS Menu Bar (the BitBar reboot) |
+| 17856 | 1621 | 440 | 3 days ago | [nats-server](https://github.com/nats-io/nats-server)/161 | High-Performance server for NATS.io, the cloud and edge native messaging system. |
+| 17662 | 1726 | 106 | 7 days ago | [listmonk](https://github.com/knadh/listmonk)/162 | High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app. |
+| 17552 | 1493 | 114 | a day ago | [golangci-lint](https://github.com/golangci/golangci-lint)/163 | Fast linters runner for Go |
+| 17534 | 1077 | 29 | 11 days ago | [SafeLine](https://github.com/chaitin/SafeLine)/164 | SafeLine is a self-hosted WAF(Web Application Firewall) / reverse proxy to protect your web apps from attacks and exploits. |
+| 17516 | 760 | 45 | 3 months ago | [zincsearch](https://github.com/zincsearch/zincsearch)/165 | ZincSearch . A lightweight alternative to elasticsearch that requires minimal resources, written in Go. |
+| 17398 | 1016 | 56 | 2 years ago | [websocketd](https://github.com/joewalnes/websocketd)/166 | Turn any program that uses STDIN/STDOUT into a WebSocket server. Like inetd, but for WebSockets.  |
+| 17250 | 1503 | 436 | a day ago | [migrate](https://github.com/golang-migrate/migrate)/167 | Database migrations. CLI and Golang library. |
+| 17250 | 2735 | 10 | 7 months ago | [Go](https://github.com/TheAlgorithms/Go)/168 | Algorithms and Data Structures implemented in Go for beginners, following best practices. |
+| 17173 | 1877 | 193 | 29 days ago | [hysteria](https://github.com/apernet/hysteria)/169 | Hysteria is a powerful, lightning fast and censorship resistant proxy. |
+| 17146 | 1111 | 382 | 1 year, 2 months ago | [sqlx](https://github.com/jmoiron/sqlx)/170 | general purpose extensions to golang's database/sql |
+| 17131 | 307 | 115 | 14 days ago | [vhs](https://github.com/charmbracelet/vhs)/171 | Your CLI home video recorder 📼 |
+| 17098 | 1811 | 68 | 5 months ago | [gods](https://github.com/emirpasic/gods)/172 | GoDS (Go Data Structures) - Sets, Lists, Stacks, Maps, Trees, Queues, and much more |
+| 17052 | 2596 | 289 | 7 months ago | [gost](https://github.com/ginuerzh/gost)/173 | GO Simple Tunnel - a simple tunnel written in golang |
+| 16964 | 1475 | 82 | 1 year, 6 months ago | [httprouter](https://github.com/julienschmidt/httprouter)/174 | A high performance HTTP request router that scales well |
+| 16891 | 749 | 74 | 21 hours ago | [rqlite](https://github.com/rqlite/rqlite)/175 | The lightweight, user-friendly, distributed relational database built on SQLite. |
+| 16875 | 1427 | 488 | a day ago | [gvisor](https://github.com/google/gvisor)/176 | Application Kernel for Containers |
+| 16794 | 566 | 115 | 3 years ago | [ctop](https://github.com/bcicen/ctop)/177 | Top-like interface for container metrics |
+| 16657 | 3094 | 1074 | a day ago | [kubo](https://github.com/ipfs/kubo)/178 | An IPFS implementation in Go |
+| 16604 | 980 | 528 | 7 days ago | [tinygo](https://github.com/tinygo-org/tinygo)/179 | Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM. |
+| 16541 | 2646 | 317 | 2 months ago | [kubesphere](https://github.com/kubesphere/kubesphere)/180 | The container platform tailored for Kubernetes multi-cloud, datacenter, and edge management ⎈ 🖥 ☁️ |
+| 16536 | 3074 | 144 | 2 months ago | [goproxy](https://github.com/snail007/goproxy)/181 | 🔥  Proxy is a high performance HTTP(S) proxies, SOCKS5 proxies,WEBSOCKET, TCP, UDP proxy server implemented by golang. Now, it supports chain-style proxies,nat forwarding in different lan,TCP/UDP port forwarding, SSH forwarding.Proxy是golang实现的高性能http,https,websocket,tcp,socks5代理服务器,支持内网穿透,链式代理,通讯加密,智能HTTP,SOCKS5代理,黑白名单,限速,限流量,限连接数,跨平台,KCP支持,认证API。 |
+| 16482 | 974 | 598 | 25 days ago | [ent](https://github.com/ent/ent)/182 | An entity framework for Go |
+| 16463 | 1570 | 103 | 4 hours ago | [hydra](https://github.com/ory/hydra)/183 | The only web-scale, fully customizable OpenID Certified™ OpenID Connect and OAuth2 Provider in the world. Become an OpenID Connect and OAuth2 Provider over night. Written in Go, cloud native, headless, API-first. Available as a service on Ory Network and for self-hosters. Relied upon by OpenAI and others for web-scale security. |
+| 16387 | 4688 | 129 | 9 hours ago | [kops](https://github.com/kubernetes/kops)/184 | Kubernetes Operations (kOps) - Production Grade k8s Installation, Upgrades and Management |
+| 16308 | 2538 | 52 | 4 years ago | [7days-golang](https://github.com/geektutu/7days-golang)/185 | 7 days golang programs from scratch (web framework Gee, distributed cache GeeCache, object relational mapping ORM framework GeeORM, rpc framework GeeRPC etc)  7天用Go动手写/从零实现系列 |
+| 16244 | 9049 | 184 | 5 hours ago | [fabric](https://github.com/hyperledger/fabric)/186 | Hyperledger Fabric is an enterprise-grade permissioned distributed ledger framework for developing solutions and applications. Its modular and versatile design satisfies a broad range of industry use cases. It offers a unique approach to consensus that enables performance at scale while preserving privacy. |
+| 16243 | 820 | 57 | 3 days ago | [wtf](https://github.com/wtfutil/wtf)/187 | The personal information dashboard for your terminal |
+| 16139 | 1228 | 29 | 10 months ago | [chaosmonkey](https://github.com/Netflix/chaosmonkey)/188 | Chaos Monkey is a resiliency tool that helps applications tolerate random instance failures. |
+| 16130 | 1922 | 187 | a day ago | [mediamtx](https://github.com/bluenviron/mediamtx)/189 | Ready-to-use SRT / WebRTC / RTSP / RTMP / LL-HLS media server and media proxy that allows to read, publish, proxy, record and playback video and audio streams. |
+| 16130 | 5687 | 426 | 3 days ago | [telegraf](https://github.com/influxdata/telegraf)/190 | Agent for collecting, processing, aggregating, and writing metrics, logs, and other arbitrary data. |
+| 16115 | 1152 | 200 | 25 days ago | [navidrome](https://github.com/navidrome/navidrome)/191 | 🎧☁️ Your Personal Streaming Service |
+| 16067 | 1061 | 121 | 26 days ago | [nebula](https://github.com/slackhq/nebula)/192 | A scalable overlay networking tool with a focus on performance, simplicity and security |
+| 15961 | 3369 | 1269 | 4 days ago | [argo-workflows](https://github.com/argoproj/argo-workflows)/193 | Workflow Engine for Kubernetes |
+| 15855 | 554 | 35 | 7 days ago | [chezmoi](https://github.com/twpayne/chezmoi)/194 | Manage your dotfiles across multiple diverse machines, securely. |
+| 15807 | 920 | 605 | a day ago | [sqlc](https://github.com/sqlc-dev/sqlc)/195 | Generate type-safe code from SQL |
+| 15716 | 2011 | 1674 | 3 hours ago | [nomad](https://github.com/hashicorp/nomad)/196 | Nomad is an easy-to-use, flexible, and performant workload orchestrator that can deploy a mix of microservice, batch, containerized, and non-containerized applications. Nomad is easy to operate and scale and has native Consul and Vault integrations. |
+| 15669 | 1513 | 762 | 2 months ago | [kaniko](https://github.com/GoogleContainerTools/kaniko)/197 | Build Container Images In Kubernetes |
+| 15618 | 1560 | 59 | a month ago | [transfer.sh](https://github.com/dutchcoders/transfer.sh)/198 | Easy and fast file sharing from the command-line. |
+| 15491 | 1668 | 835 | 7 days ago | [skaffold](https://github.com/GoogleContainerTools/skaffold)/199 | Easy and Repeatable Kubernetes Development |
+| 15456 | 16608 | 0 | 3 years ago | [charts](https://github.com/helm/charts)/200 | ⚠️(OBSOLETE) Curated applications for Kubernetes |
+| 15443 | 3330 | 297 | 7 days ago | [packer](https://github.com/hashicorp/packer)/201 | Packer is a tool for creating identical machine images for multiple platforms from a single source configuration. |
+| 15431 | 2597 | 28 | 1 year, 6 months ago | [algorithm-pattern](https://github.com/greyireland/algorithm-pattern)/202 | 算法模板，最科学的刷题方式，最快速的刷题路径，你值得拥有~ |
+| 15427 | 1068 | 615 | 2 days ago | [temporal](https://github.com/temporalio/temporal)/203 | Temporal service |
+| 15221 | 1765 | 107 | 3 days ago | [webrtc](https://github.com/pion/webrtc)/204 | Pure Go implementation of the WebRTC API |
+| 15197 | 1123 | 252 | 3 years ago | [MailHog](https://github.com/mailhog/MailHog)/205 | Web and API based SMTP testing |
+| 15159 | 4261 | 158 | 17 days ago | [dashboard](https://github.com/kubernetes/dashboard)/206 | General-purpose web UI for Kubernetes clusters |
+| 15145 | 2665 | 112 | 6 days ago | [open-im-server](https://github.com/openimsdk/open-im-server)/207 | IM Chat ChatGPT |
+| 15143 | 886 | 91 | 10 months ago | [gjson](https://github.com/tidwall/gjson)/208 | Get JSON values quickly - JSON parser for Go |
+| 15111 | 1691 | 15 | 4 days ago | [ddns-go](https://github.com/jeessy2/ddns-go)/209 | Simple and easy to use DDNS. Support Aliyun, Tencent Cloud, Dnspod, Cloudflare, Callback, Huawei Cloud, Baidu Cloud, Porkbun, GoDaddy, Namecheap, NameSilo... |
+| 15090 | 997 | 147 | 5 days ago | [neko](https://github.com/m1k1o/neko)/210 | A self hosted virtual browser that runs in docker and uses WebRTC. |
+| 15050 | 1011 | 24 | 21 hours ago | [goreleaser](https://github.com/goreleaser/goreleaser)/211 | Release engineering, simplified |
+| 15022 | 2328 | 63 | 2 months ago | [mysql](https://github.com/go-sql-driver/mysql)/212 | Go MySQL Driver is a MySQL driver for Go's (golang) database/sql package |
+| 14993 | 1094 | 121 | 23 hours ago | [OpenList](https://github.com/OpenListTeam/OpenList)/213 | A new AList Fork to Anti Trust Crisis |
+| 14992 | 11191 | 2530 | 8 months ago | [lantern](https://github.com/getlantern/lantern)/214 | Lantern官方版本下载 蓝灯 翻墙 代理 科学上网 外网 加速器 梯子 路由 - Быстрый, надежный и безопасный доступ к открытому интернету - lantern proxy vpn censorship-circumvention censorship gfw accelerator پراکسی لنترن، ضدسانسور، امن، قابل اعتماد و پرسرعت |
+| 14957 | 1250 | 92 | 1 year, 1 month ago | [cayley](https://github.com/cayleygraph/cayley)/215 | An open-source graph database |
+| 14953 | 1179 | 0 | 2 months ago | [ultimate-go](https://github.com/hoanhan101/ultimate-go)/216 | The Ultimate Go Study Guide |
+| 14951 | 1512 | 248 | 10 months ago | [chisel](https://github.com/jpillora/chisel)/217 | A fast TCP/UDP tunnel over HTTP |
+| 14943 | 1248 | 32 | 5 days ago | [badger](https://github.com/hypermodeinc/badger)/218 | Fast key-value DB in Go. |
+| 14919 | 2391 | 16 | 3 days ago | [brook](https://github.com/txthinking/brook)/219 | A cross-platform programmable network tool |
+| 14886 | 4301 | 65 | 1 year, 6 months ago | [phoneinfoga](https://github.com/sundowndev/phoneinfoga)/220 | Information gathering framework for phone numbers |
+| 14844 | 1447 | 804 | 23 hours ago | [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)/221 | VictoriaMetrics: fast, cost-effective monitoring solution and time series database |
+| 14835 | 1195 | 78 | a month ago | [answer](https://github.com/apache/answer)/222 | A Q&A platform software for teams at any scales. Whether it's a community forum, help center, or knowledge management platform, you can always count on Apache Answer. |
+| 14695 | 371 | 131 | 7 days ago | [superfile](https://github.com/yorukot/superfile)/223 | Pretty fancy and modern terminal file manager |
+| 14677 | 927 | 4 | 17 days ago | [goquery](https://github.com/PuerkitoBio/goquery)/224 | A little like that j-thing, only in Go. |
+| 14589 | 783 | 783 | 6 hours ago | [dagger](https://github.com/dagger/dagger)/225 | An open-source runtime for composable workflows. Great for AI agents and CI/CD. |
+| 14574 | 1450 | 213 | 4 months ago | [ffuf](https://github.com/ffuf/ffuf)/226 | Fast web fuzzer written in Go |
+| 14484 | 1532 | 84 | 7 years ago | [bolt](https://github.com/boltdb/bolt)/227 | An embedded key/value database for Go. |
+| 14468 | 1646 | 214 | 4 days ago | [kind](https://github.com/kubernetes-sigs/kind)/228 | Kubernetes IN Docker - local clusters for testing Kubernetes |
+| 14356 | 1010 | 33 | a month ago | [plandex](https://github.com/plandex-ai/plandex)/229 | Open source AI coding agent. Designed for large projects and real world tasks. |
+| 14297 | 1048 | 505 | 4 hours ago | [weaviate](https://github.com/weaviate/weaviate)/230 | Weaviate is an open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a cloud-native database​. |
+| 14213 | 2561 | 133 | 12 days ago | [kcptun](https://github.com/xtaci/kcptun)/231 | A Quantum-Safe Secure Tunnel based on QPP, KCP, FEC, and N:M multiplexing. |
+| 14201 | 678 | 109 | 3 days ago | [wire](https://github.com/google/wire)/232 | Compile-time Dependency Injection for Go |
+| 14154 | 330 | 47 | 2 months ago | [gron](https://github.com/tomnomnom/gron)/233 | Make JSON greppable! |
+| 14078 | 783 | 90 | a month ago | [katana](https://github.com/projectdiscovery/katana)/234 | A next-generation crawling and spidering framework. |
+| 14042 | 433 | 267 | 14 hours ago | [beszel](https://github.com/henrygd/beszel)/235 | Lightweight server monitoring hub with historical data, docker stats, and alerts. |
+| 13975 | 464 | 80 | a month ago | [devpod](https://github.com/loft-sh/devpod)/236 | Codespaces but open-source, client-only and unopinionated: Works with any IDE and lets you use any cloud, kubernetes or just localhost docker. |
+| 13970 | 1798 | 83 | 26 days ago | [terraformer](https://github.com/GoogleCloudPlatform/terraformer)/237 | CLI tool to generate terraform files from existing infrastructure (reverse Terraform). Infrastructure to Code |
+| 13968 | 685 | 216 | a month ago | [yq](https://github.com/mikefarah/yq)/238 | yq is a portable command-line YAML, JSON, XML, CSV, TOML  and properties processor |
+| 13967 | 696 | 383 | 11 days ago | [direnv](https://github.com/direnv/direnv)/239 | unclutter your .profile |
+| 13922 | 1409 | 0 | 17 days ago | [ants](https://github.com/panjf2000/ants)/240 | 🐜🐜🐜 ants is the most powerful and reliable pooling solution for Go. |
+| 13920 | 1318 | 196 | 5 days ago | [livekit](https://github.com/livekit/livekit)/241 | End-to-end realtime stack for connecting humans and AI |
+| 13912 | 639 | 61 | 2 years ago | [sampler](https://github.com/sqshq/sampler)/242 | Tool for shell commands execution, visualization and alerting. Configured with a simple YAML file. |
+| 13859 | 1054 | 267 | 2 years ago | [go](https://github.com/json-iterator/go)/243 | A high-performance 100% compatible drop-in replacement of "encoding/json" |
+| 13793 | 1672 | 161 | 4 years ago | [cron](https://github.com/robfig/cron)/244 | a cron library for go |
+| 13693 | 2141 | 440 | 5 days ago | [git-lfs](https://github.com/git-lfs/git-lfs)/245 | Git extension for versioning large files |
+| 13676 | 2503 | 4 | 12 days ago | [opennhp](https://github.com/OpenNHP/opennhp)/246 | A lightweight, cryptography-powered, open-source toolkit built to enforce Zero Trust security for infrastructure, applications, and data in the AI-driven world. |
+| 13676 | 2196 | 795 | 6 hours ago | [thanos](https://github.com/thanos-io/thanos)/247 | Highly available Prometheus setup with long term storage capabilities. A CNCF Incubating project. |
+| 13655 | 2379 | 270 | 7 months ago | [evilginx2](https://github.com/kgretzky/evilginx2)/248 | Standalone man-in-the-middle attack framework used for phishing login credentials along with session cookies, allowing for the bypass of 2-factor authentication |
+| 13628 | 416 | 82 | 10 hours ago | [duf](https://github.com/muesli/duf)/249 | Disk Usage/Free Utility - a better 'df' alternative |
+| 13606 | 751 | 76 | 16 days ago | [server](https://github.com/gotify/server)/250 | A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui) |
+| 13480 | 2040 | 208 | 22 days ago | [amass](https://github.com/owasp-amass/amass)/251 | In-depth attack surface mapping and asset discovery |
+| 13412 | 800 | 104 | a month ago | [termui](https://github.com/gizak/termui)/252 | Golang terminal dashboard |
+| 13402 | 720 | 401 | 3 hours ago | [task](https://github.com/go-task/task)/253 | A task runner / simpler Make alternative written in Go |
+| 13319 | 1399 | 338 | a day ago | [v2rayA](https://github.com/v2rayA/v2rayA)/254 | A web GUI client of Project V which supports VMess, VLESS, SS, SSR, Trojan, Tuic and Juicity protocols. 🚀 |
+| 13284 | 2291 | 277 | 3 days ago | [coredns](https://github.com/coredns/coredns)/255 | CoreDNS is a DNS server that chains plugins |
+| 13238 | 1397 | 42 | 8 months ago | [groupcache](https://github.com/golang/groupcache)/256 | groupcache is a caching and cache-filling library, intended as a replacement for memcached in many cases. |
+| 13223 | 1382 | 99 | 3 years ago | [revel](https://github.com/revel/revel)/257 | A high productivity, full-stack web framework for the Go language. |
+| 13221 | 2689 | 304 | 6 years ago | [codis](https://github.com/CodisLabs/codis)/258 | Proxy based Redis cluster solution supporting pipeline and scaling dynamically |
+| 13134 | 1889 | 3 | 1 year, 7 months ago | [Halfrost-Field](https://github.com/halfrost/Halfrost-Field)/259 | ✍🏻 这里是写博客的地方 —— Halfrost-Field 冰霜之地 |
+| 13091 | 2232 | 213 | 22 hours ago | [cert-manager](https://github.com/cert-manager/cert-manager)/260 | Automatically provision and manage TLS certificates in Kubernetes |
+| 13044 | 647 | 54 | 5 years ago | [primitive](https://github.com/fogleman/primitive)/261 | Reproducing images with geometric primitives. |
+| 13008 | 2756 | 104 | 5 days ago | [rook](https://github.com/rook/rook)/262 | Storage Orchestration for Kubernetes |
+| 13008 | 2686 | 778 | 11 months ago | [gophish](https://github.com/gophish/gophish)/263 | Open-Source Phishing Toolkit |
+| 13005 | 569 | 192 | 5 days ago | [gopherjs](https://github.com/gopherjs/gopherjs)/264 | A compiler from Go to JavaScript for running Go code in a browser |
+| 12957 | 832 | 45 | 1 year, 7 months ago | [cheat](https://github.com/cheat/cheat)/265 | cheat allows you to create and view interactive cheatsheets on the command-line. It was designed to help remind *nix system administrators of options for commands that they use frequently, but not frequently enough to remember. |
+| 12913 | 840 | 127 | 7 hours ago | [bytebase](https://github.com/bytebase/bytebase)/266 | World's most advanced database DevSecOps solution for Developer, Security, DBA and Platform Engineering teams. The GitHub/GitLab for database DevSecOps. |
+| 12894 | 1322 | 326 | 13 days ago | [gh-ost](https://github.com/github/gh-ost)/267 | GitHub's Online Schema-migration Tool for MySQL |
+| 12814 | 1705 | 81 | 8 days ago | [HackBrowserData](https://github.com/moonD4rk/HackBrowserData)/268 | Extract and decrypt browser data, supporting multiple data types, runnable on various operating systems (macOS, Windows, Linux). |
+| 12795 | 1034 | 0 | 4 years ago | [dep](https://github.com/golang/dep)/269 | Go dependency management tool experiment (deprecated) |
+| 12715 | 1981 | 35 | 16 days ago | [chat](https://github.com/tinode/chat)/270 | Instant messaging platform. Backend in Go. Clients: Swift iOS, Java Android, JS webapp, scriptable command line; chatbots |
+| 12654 | 1705 | 223 | 2 days ago | [gf](https://github.com/gogf/gf)/271 | A powerful framework for faster, easier, and more efficient project development. |
+| 12597 | 2210 | 361 | a day ago | [runc](https://github.com/opencontainers/runc)/272 | CLI tool for spawning and running containers according to the OCI specification |
+| 12577 | 631 | 131 | a month ago | [tview](https://github.com/rivo/tview)/273 | Terminal UI library with rich, interactive widgets — written in Golang |
+| 12574 | 1784 | 86 | a month ago | [fscan](https://github.com/shadow1ng/fscan)/274 | 一款内网综合扫描工具，方便一键自动化、全方位漏扫扫描。 |
+| 12549 | 1704 | 87 | 4 days ago | [gofr](https://github.com/gofr-dev/gofr)/275 | An opinionated GoLang framework for accelerated microservice development. Built in support for databases and observability. |
+| 12478 | 4977 | 1070 | 2 days ago | [beats](https://github.com/elastic/beats)/276 | :tropical_fish: Beats - Lightweight shippers for Elasticsearch & Logstash |
+| 12460 | 2523 | 265 | 18 days ago | [node_exporter](https://github.com/prometheus/node_exporter)/277 | Exporter for machine metrics |
+| 12398 | 1443 | 13 | 28 days ago | [gobuster](https://github.com/OJ/gobuster)/278 | Directory/File, DNS and VHost busting tool written in Go |
+| 12388 | 1064 | 8 | 10 days ago | [dnscrypt-proxy](https://github.com/DNSCrypt/dnscrypt-proxy)/279 | dnscrypt-proxy 2 - A flexible DNS proxy, with support for encrypted DNS protocols. |
+| 12378 | 1164 | 845 | 10 hours ago | [semaphore](https://github.com/semaphoreui/semaphore)/280 | Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools. |
+| 12364 | 721 | 297 | 5 hours ago | [ebiten](https://github.com/hajimehoshi/ebiten)/281 | Ebitengine - A dead simple 2D game engine for Go |
+| 12347 | 938 | 240 | 16 days ago | [pgx](https://github.com/jackc/pgx)/282 | PostgreSQL driver and toolkit for Go |
+| 12333 | 380 | 160 | 7 days ago | [yay](https://github.com/Jguer/yay)/283 | Yet another Yogurt - An AUR Helper written in Go |
+| 12290 | 1063 | 7 | 16 days ago | [micro](https://github.com/micro/micro)/284 | A microservices toolkit |
+| 12245 | 1026 | 226 | 5 hours ago | [kratos](https://github.com/ory/kratos)/285 | Headless cloud-native authentication and identity management written in Go. Scales to a billion+ users. Replace Homegrown, Auth0, Okta, Firebase with better UX and DX. Passkeys, Social Sign In, OIDC, Magic Link, Multi-Factor Auth, SMS, SAML, TOTP, and more. Runs everywhere, runs best on Ory Network.  |
+| 12242 | 1170 | 11 | 26 days ago | [night](https://github.com/talkgo/night)/286 | Weekly Go Online Meetup via Bilibili｜Go 夜读｜通过 bilibili 在线直播的方式分享 Go 相关的技术话题，每天大家在微信/telegram/Slack 上及时沟通交流编程技术话题。 |
+| 12238 | 2523 | 65 | 3 months ago | [go-admin](https://github.com/go-admin-team/go-admin)/287 | 基于Gin + Vue + Element UI &  Arco Design & Ant Design 的前后端分离权限管理系统脚手架（包含了：多租户的支持，基础用户管理功能，jwt鉴权，代码生成器，RBAC资源控制，表单构建，定时任务等）3分钟构建自己的中后台项目；项目文档》：https://www.go-admin.pro   V2 Demo： https://vue2.go-admin.dev V3 Demo： https://vue3.go-admin.dev Antd PRO：https://antd.go-admin.pro |
+| 12176 | 831 | 149 | 20 days ago | [chromedp](https://github.com/chromedp/chromedp)/288 | A faster, simpler way to drive browsers supporting the Chrome DevTools Protocol. |
+| 12175 | 1427 | 16 | 10 days ago | [subfinder](https://github.com/projectdiscovery/subfinder)/289 | Fast passive subdomain enumeration tool. |
+| 12170 | 1829 | 51 | 5 hours ago | [sarama](https://github.com/IBM/sarama)/290 | Sarama is a Go library for Apache Kafka. |
+| 12167 | 338 | 179 | 16 hours ago | [anubis](https://github.com/TecharoHQ/anubis)/291 | Weighs the soul of incoming HTTP requests to stop AI crawlers |
+| 12139 | 2438 | 89 | 5 years ago | [pan-light](https://github.com/peterq/pan-light)/292 | 百度网盘不限速客户端, golang + qt5, 跨平台图形界面 |
+| 12118 | 1295 | 395 | 6 days ago | [swag](https://github.com/swaggo/swag)/293 | Automatically generate RESTful API documentation with Swagger 2.0 for Go. |
+| 12115 | 1414 | 113 | 3 days ago | [casdoor](https://github.com/casdoor/casdoor)/294 | An open-source UI-first Identity and Access Management (IAM) / Single-Sign-On (SSO) platform with web UI supporting OAuth 2.0, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, TOTP, MFA, Face ID, RADIUS, Google Workspace, Active Directory and Kerberos |
+| 12071 | 2195 | 0 | 12 days ago | [gotraining](https://github.com/ardanlabs/gotraining)/295 | Go Training Class Material :  |
+| 12063 | 1069 | 150 | 4 days ago | [juicefs](https://github.com/juicedata/juicefs)/296 | JuiceFS is a distributed POSIX file system built on top of Redis and S3. |
+| 11955 | 541 | 110 | 12 days ago | [grpcurl](https://github.com/fullstorydev/grpcurl)/297 | Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers |
+| 11892 | 1855 | 147 | 10 months ago | [crawlab](https://github.com/crawlab-team/crawlab)/298 | Distributed web crawler admin platform for spiders management regardless of languages and frameworks. 分布式爬虫管理平台，支持任何语言和框架 |
+| 11873 | 842 | 253 | 4 months ago | [asynq](https://github.com/hibiken/asynq)/299 | Simple, reliable, and efficient distributed task queue in Go |
+| 11848 | 1779 | 250 | 5 days ago | [oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy)/300 | A reverse proxy that provides authentication with Google, Azure, OpenID Connect and many more identity providers. |
+| 11821 | 438 | 737 | a month ago | [earthly](https://github.com/earthly/earthly)/301 | Super simple build framework with fast, repeatable builds and an instantly familiar syntax – like Dockerfile and Makefile had a baby. |
+| 11751 | 600 | 144 | 4 months ago | [zerolog](https://github.com/rs/zerolog)/302 | Zero Allocation JSON Logger |
+| 11733 | 625 | 230 | 3 days ago | [infracost](https://github.com/infracost/infracost)/303 | Cloud cost estimates for Terraform in pull requests💰📉 Shift FinOps Left! |
+| 11713 | 1199 | 60 | 5 days ago | [vuls](https://github.com/future-architect/vuls)/304 | Agent-less vulnerability scanner for Linux, FreeBSD, Container, WordPress, Programming language libraries, Network devices |
+| 11651 | 2327 | 166 | 21 hours ago | [kustomize](https://github.com/kubernetes-sigs/kustomize)/305 | Customization of kubernetes YAML configurations |
+| 11622 | 1096 | 16 | 8 years ago | [martini](https://github.com/go-martini/martini)/306 | Classy web framework for Go |
+| 11562 | 796 | 869 | 5 hours ago | [zitadel](https://github.com/zitadel/zitadel)/307 | ZITADEL - Identity infrastructure, simplified for you. |
+| 11478 | 498 | 142 | 12 days ago | [kubeshark](https://github.com/kubeshark/kubeshark)/308 | The API traffic analyzer for Kubernetes providing real-time K8s protocol-level visibility, capturing and monitoring all traffic and payloads going in, out and across containers, pods, nodes and clusters. Inspired by Wireshark, purposely built for Kubernetes |
+| 11440 | 472 | 93 | 7 days ago | [toxiproxy](https://github.com/Shopify/toxiproxy)/309 | :alarm_clock: :fire: A TCP proxy to simulate network and system conditions for chaos and resiliency testing |
+| 11422 | 1267 | 106 | 4 days ago | [nakama](https://github.com/heroiclabs/nakama)/310 | Distributed server for social and realtime games and apps. |
+| 11403 | 1630 | 223 | 2 days ago | [gopsutil](https://github.com/shirou/gopsutil)/311 | psutil for golang |
+| 11361 | 1016 | 454 | 4 days ago | [cloudflared](https://github.com/cloudflare/cloudflared)/312 | Cloudflare Tunnel client (formerly Argo Tunnel) |
+| 11327 | 1556 | 147 | 3 days ago | [nightingale](https://github.com/ccfos/nightingale)/313 | Nightingale for monitoring and alerting, just as Grafana for visualization. |
+| 11165 | 855 | 116 | 13 days ago | [webhook](https://github.com/adnanh/webhook)/314 | webhook is a lightweight incoming webhook server to run shell commands |
+| 11164 | 765 | 46 | 3 months ago | [resty](https://github.com/go-resty/resty)/315 | Simple HTTP, REST, and SSE client library for Go |
+| 11075 | 1310 | 213 | 3 days ago | [linkerd2](https://github.com/linkerd/linkerd2)/316 | Ultralight, security-first service mesh for Kubernetes. Main repo for Linkerd 2.x. |
+| 11054 | 432 | 356 | 2 days ago | [waveterm](https://github.com/wavetermdev/waveterm)/317 | An open-source, cross-platform terminal for seamless workflows |
+| 10962 | 878 | 56 | 4 days ago | [kubescape](https://github.com/kubescape/kubescape)/318 | Kubescape is an open-source Kubernetes security platform for your IDE, CI/CD pipelines, and clusters. It includes risk analysis, security, compliance, and misconfiguration scanning, saving Kubernetes users and administrators precious time, effort, and resources. |
+| 10950 | 530 | 632 | 3 days ago | [kopia](https://github.com/kopia/kopia)/319 | Cross-platform backup tool for Windows, macOS & Linux with fast, incremental backups, client-side end-to-end encryption, compression and data deduplication. CLI and GUI included. |
+| 10928 | 1429 | 189 | 9 hours ago | [quic-go](https://github.com/quic-go/quic-go)/320 | A production-ready QUIC implementation in pure Go |
+| 10922 | 827 | 75 | 3 years ago | [OpenDiablo2](https://github.com/OpenDiablo2/OpenDiablo2)/321 | An open source re-implementation of Diablo 2 |
+| 10917 | 526 | 227 | 7 hours ago | [crowdsec](https://github.com/crowdsecurity/crowdsec)/322 | CrowdSec - the open-source and participative security solution offering crowdsourced protection against malicious IPs and access to the most advanced real-world CTI. |
+| 10915 | 2154 | 51 | 7 days ago | [go-github](https://github.com/google/go-github)/323 | Go library for accessing the GitHub v3 API |
+| 10896 | 849 | 121 | 3 days ago | [sftpgo](https://github.com/drakkan/sftpgo)/324 | Full-featured and highly configurable SFTP, HTTP/S, FTP/S and WebDAV server - S3, Google Cloud Storage, Azure Blob |
+| 10869 | 294 | 71 | 1 year, 2 months ago | [slides](https://github.com/maaslalani/slides)/325 | Terminal based presentation tool |
+| 10864 | 896 | 1024 | a month ago | [stash](https://github.com/stashapp/stash)/326 | An organizer for your porn, written in Go.  Documentation:  https://docs.stashapp.cc |
+| 10840 | 680 | 355 | 4 hours ago | [pyroscope](https://github.com/grafana/pyroscope)/327 | Continuous Profiling Platform. Debug performance issues down to a single line of code |
+| 10830 | 594 | 90 | 26 days ago | [shiori](https://github.com/go-shiori/shiori)/328 | Simple bookmark manager built with Go |
+| 10798 | 476 | 355 | 8 days ago | [gluetun](https://github.com/qdm12/gluetun)/329 | VPN client in a thin Docker container for multiple VPN providers, written in Go, and using OpenVPN or Wireguard, DNS over TLS, with a few proxy servers built-in. |
+| 10798 | 990 | 139 | 4 years ago | [jwt-go](https://github.com/dgrijalva/jwt-go)/330 | ARCHIVE - Golang implementation of JSON Web Tokens (JWT). This project is now maintained at: |
+| 10778 | 974 | 702 | 3 hours ago | [coder](https://github.com/coder/coder)/331 | Secure environments for developers and their agents |
+| 10777 | 1063 | 183 | 11 days ago | [crossplane](https://github.com/crossplane/crossplane)/332 | The Cloud Native Control Plane |
+| 10776 | 1190 | 39 | 11 days ago | [clair](https://github.com/quay/clair)/333 | Vulnerability Static Analysis for Containers |
+| 10764 | 599 | 183 | 9 hours ago | [netmaker](https://github.com/gravitl/netmaker)/334 | Netmaker makes networks with WireGuard. Netmaker automates fast, secure, and distributed virtual networks. |
+| 10753 | 1086 | 4 | 15 days ago | [gnet](https://github.com/panjf2000/gnet)/335 | 🚀 gnet is a high-performance, lightweight, non-blocking, event-driven networking framework written in pure Go. |
+| 10710 | 753 | 372 | 4 years ago | [qt](https://github.com/therecipe/qt)/336 | Qt binding for Go (Golang) with support for Windows / macOS / Linux / FreeBSD / Android / iOS / Sailfish OS / Raspberry Pi / AsteroidOS / Ubuntu Touch / JavaScript / WebAssembly |
+| 10677 | 414 | 46 | 3 months ago | [wuzz](https://github.com/asciimoo/wuzz)/337 | Interactive cli tool for HTTP inspection |
+| 10668 | 369 | 87 | 14 days ago | [portmaster](https://github.com/safing/portmaster)/338 | 🏔 Love Freedom - ❌ Block Mass Surveillance |
+| 10651 | 504 | 297 | 4 hours ago | [crush](https://github.com/charmbracelet/crush)/339 | The glamourous AI coding agent for your favourite terminal 💘 |
+| 10648 | 997 | 75 | 3 months ago | [dtm](https://github.com/dtm-labs/dtm)/340 | A distributed transaction framework, supports workflow, saga, tcc, xa, 2-phase message, outbox patterns, supports many languages. |
+| 10606 | 1406 | 137 | 2 months ago | [dice](https://github.com/DiceDB/dice)/341 | DiceDB is an open-source, fast, reactive, in-memory database optimized for modern hardware. |
+| 10591 | 1455 | 392 | 7 hours ago | [opa](https://github.com/open-policy-agent/opa)/342 | Open Policy Agent (OPA) is an open source, general-purpose policy engine. |
+| 10577 | 518 | 131 | 3 hours ago | [vcluster](https://github.com/loft-sh/vcluster)/343 | vCluster - Create fully functional virtual Kubernetes clusters - Each vcluster runs inside a namespace of the underlying k8s cluster. It's cheaper than creating separate full-blown clusters and it offers better multi-tenancy and isolation than regular namespaces. |
+| 10565 | 1625 | 313 | 1 year, 3 months ago | [go-cqhttp](https://github.com/Mrs4s/go-cqhttp)/344 | cqhttp的golang实现，轻量、原生跨平台. |
+| 10537 | 473 | 191 | 3 days ago | [encore](https://github.com/encoredev/encore)/345 | Open Source Development Platform for building robust type-safe distributed systems with declarative infrastructure |
+| 10534 | 642 | 80 | 7 years ago | [grumpy](https://github.com/google/grumpy)/346 | Grumpy is a Python to Go source code transcompiler and runtime. |
+| 10529 | 785 | 34 | 9 months ago | [OpenGFW](https://github.com/apernet/OpenGFW)/347 | OpenGFW is a flexible, easy-to-use, open source implementation of GFW (Great Firewall of China) on Linux |
+| 10514 | 696 | 300 | 4 days ago | [bleve](https://github.com/blevesearch/bleve)/348 | A modern text/numeric/geo-spatial/vector indexing library for go |
+| 10512 | 680 | 327 | a day ago | [grype](https://github.com/anchore/grype)/349 | A vulnerability scanner for container images and filesystems |
+| 10476 | 9674 | 3542 | 3 hours ago | [terraform-provider-aws](https://github.com/hashicorp/terraform-provider-aws)/350 | The AWS Provider enables Terraform to manage AWS resources. |
+| 10446 | 1220 | 374 | a day ago | [gqlgen](https://github.com/99designs/gqlgen)/351 | go generate based graphql server library |
+| 10441 | 1111 | 213 | a day ago | [owncast](https://github.com/owncast/owncast)/352 | Take control over your live stream video by running it yourself.  Streaming + chat out of the box. |
+| 10433 | 384 | 26 | 5 months ago | [comcast](https://github.com/tylertreat/comcast)/353 | Simulating shitty network connections so you can build better systems. |
+| 10433 | 383 | 3 | 3 months ago | [caire](https://github.com/esimov/caire)/354 | Content aware image resize library |
+| 10367 | 457 | 411 | 3 hours ago | [FerretDB](https://github.com/FerretDB/FerretDB)/355 | A truly Open Source MongoDB alternative |
+| 10349 | 1505 | 264 | 3 hours ago | [keploy](https://github.com/keploy/keploy)/356 | Unit, API & Integration Testing Agent for Developers. Generate tests, mocks/stubs for your APIs that actually work! |
+| 10347 | 623 | 60 | 3 months ago | [gocui](https://github.com/jroimartin/gocui)/357 | Minimalist Go package aimed at creating Console User Interfaces. |
+| 10336 | 1129 | 341 | 8 hours ago | [tyk](https://github.com/TykTechnologies/tyk)/358 | Tyk Open Source API Gateway written in Go, supporting REST, GraphQL, TCP and gRPC protocols |
+| 10331 | 927 | 137 | 22 days ago | [robotgo](https://github.com/go-vgo/robotgo)/359 | RobotGo, Go Native cross-platform RPA and GUI automation  @vcaesar |
+| 10281 | 953 | 30 | 11 days ago | [fsnotify](https://github.com/fsnotify/fsnotify)/360 | Cross-platform filesystem notifications for Go. |
+| 10264 | 1652 | 214 | 13 days ago | [go-openai](https://github.com/sashabaranov/go-openai)/361 | OpenAI ChatGPT, GPT-5, GPT-Image-1, Whisper API clients for Go |
+| 10259 | 539 | 7 | 2 months ago | [qrcp](https://github.com/claudiodangelis/qrcp)/362 | :zap: Transfer files over wifi from your computer to your mobile device by scanning a QR code without leaving the terminal. |
+| 10258 | 260 | 383 | 2 days ago | [devbox](https://github.com/jetify-com/devbox)/363 | Instant, easy, and predictable development environments |
+| 10233 | 3616 | 51 | 1 year, 11 months ago | [GolangTraining](https://github.com/GoesToEleven/GolangTraining)/364 | Training for Golang (go language) |
+| 10209 | 238 | 56 | 10 days ago | [fq](https://github.com/wader/fq)/365 | jq for binary formats - tool, language and decoders for working with binary and text formats |
+| 10200 | 1324 | 4748 | 1 year, 3 days ago | [sourcegraph-public-snapsh](https://github.com/sourcegraph/sourcegraph-public-snapshot)/366 | Code AI platform with Code Search & Cody |
+| 10189 | 315 | 56 | 2 days ago | [buf](https://github.com/bufbuild/buf)/367 | The best way of working with Protocol Buffers. |
+| 10186 | 785 | 23 | 13 days ago | [kompose](https://github.com/kubernetes/kompose)/368 | Convert Compose to Kubernetes |
+| 10119 | 379 | 198 | 8 hours ago | [frankenphp](https://github.com/php/frankenphp)/369 | 🧟 The modern PHP app server |
+| 10099 | 845 | 238 | 28 days ago | [graphql](https://github.com/graphql-go/graphql)/370 | An implementation of GraphQL for Go / Golang |
+| 10091 | 1832 | 470 | 6 days ago | [dex](https://github.com/dexidp/dex)/371 | OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors |
+| 10059 | 337 | 25 | 1 year, 7 months ago | [conc](https://github.com/sourcegraph/conc)/372 | Better structured concurrency for go |
+| 10029 | 1934 | 366 | 4 days ago | [new-api](https://github.com/QuantumNous/new-api)/373 | AI模型接口管理与分发系统，支持将多种大模型转为统一格式调用，支持OpenAI、Claude等格式，可供个人或者企业内部管理与分发渠道使用，本项目基于One API二次开发。🍥 The next-generation LLM gateway and AI asset management system supports multiple languages. |
+| 10002 | 1578 | 116 | 1 year, 5 months ago | [protobuf](https://github.com/golang/protobuf)/374 | Go support for Google's protocol buffers |
+| 9990 | 2025 | 139 | 9 months ago | [livego](https://github.com/gwuhaolin/livego)/375 | live video streaming server in golang |
+| 9961 | 718 | 521 | 4 hours ago | [go2rtc](https://github.com/AlexxIT/go2rtc)/376 | Ultimate camera streaming application with support RTSP, RTMP, HTTP-FLV, WebRTC, MSE, HLS, MP4, MJPEG, HomeKit, FFmpeg, etc. |
+| 9889 | 663 | 48 | 5 days ago | [gotenberg](https://github.com/gotenberg/gotenberg)/377 | A developer-friendly API for converting numerous document formats into PDF files, and more! |
+| 9873 | 1347 | 261 | a month ago | [sliver](https://github.com/BishopFox/sliver)/378 | Adversary Emulation Framework |
+| 9848 | 1248 | 23 | 3 months ago | [redigo](https://github.com/gomodule/redigo)/379 | Go client for Redis |
+| 9833 | 1169 | 26 | 27 days ago | [res-downloader](https://github.com/putyy/res-downloader)/380 | 视频号、小程序、抖音、快手、小红书、直播流、m3u8、酷狗、QQ音乐等常见网络资源下载! |
+| 9820 | 1286 | 614 | a month ago | [go-swagger](https://github.com/go-swagger/go-swagger)/381 | Swagger 2.0 implementation for go |
+| 9807 | 242 | 64 | 7 months ago | [NoiseTorch](https://github.com/noisetorch/NoiseTorch)/382 | Real-time microphone noise suppression on Linux. |
+| 9804 | 2647 | 478 | 11 days ago | [distribution](https://github.com/distribution/distribution)/383 | The toolkit to pack, ship, store, and deliver container content |
+| 9793 | 687 | 76 | 4 days ago | [imgproxy](https://github.com/imgproxy/imgproxy)/384 | Fast and secure standalone server for resizing and converting remote images |
+| 9757 | 1277 | 34 | 1 year, 5 months ago | [go-clean-arch](https://github.com/bxcodec/go-clean-arch)/385 | Go (Golang) Clean Architecture based on Reading Uncle Bob's Clean Architecture |
+| 9744 | 823 | 5 | 2 days ago | [go-cloud](https://github.com/google/go-cloud)/386 | The Go Cloud Development Kit (Go CDK): A library and tools for open cloud development in Go. |
+| 9684 | 433 | 77 | 8 months ago | [godotenv](https://github.com/joho/godotenv)/387 | A Go port of Ruby's dotenv library (Loads environment variables from .env files) |
+| 9666 | 675 | 2 | 1 year, 5 months ago | [awesomo](https://github.com/lk-geimfari/awesomo)/388 | Cool open source projects. Choose your project and get involved in Open Source development now. |
+| 9619 | 854 | 64 | 5 hours ago | [skopeo](https://github.com/containers/skopeo)/389 | Work with remote images registries - retrieving information, images, signing content |
+| 9610 | 322 | 61 | 7 days ago | [templ](https://github.com/a-h/templ)/390 | A language for writing HTML user interfaces in Go. |
+| 9608 | 3789 | 251 | 4 hours ago | [prometheus-operator](https://github.com/prometheus-operator/prometheus-operator)/391 | Prometheus Operator creates/configures/manages Prometheus clusters atop Kubernetes |
+| 9596 | 931 | 338 | 9 months ago | [pq](https://github.com/lib/pq)/392 | Pure Go Postgres driver for database/sql |
+| 9579 | 3014 | 0 | 9 days ago | [client-go](https://github.com/kubernetes/client-go)/393 | Go client for Kubernetes. |
+| 9569 | 679 | 11 | 2 months ago | [server](https://github.com/screego/server)/394 | screen sharing for developers https://screego.net/ |
+| 9553 | 2010 | 35 | 3 years ago | [The-Golang-Standard-Libra](https://github.com/polaris1119/The-Golang-Standard-Library-by-Example)/395 | Golang标准库。对于程序员而言，标准库与语言本身同样重要，它好比一个百宝箱，能为各种常见的任务提供完美的解决方案。以示例驱动的方式讲解Golang的标准库。 |
+| 9548 | 419 | 42 | 2 years ago | [termshark](https://github.com/gcla/termshark)/396 | A terminal UI for tshark, inspired by Wireshark |
+| 9530 | 723 | 126 | 2 days ago | [genai-toolbox](https://github.com/googleapis/genai-toolbox)/397 | MCP Toolbox for Databases is an open source MCP server for databases. |
+| 9524 | 269 | 91 | 7 days ago | [lipgloss](https://github.com/charmbracelet/lipgloss)/398 | Style definitions for nice terminal layouts 👄 |
+| 9520 | 823 | 127 | 3 days ago | [BillionMail](https://github.com/aaPanel/BillionMail)/399 | BillionMail gives you open-source MailServer, NewsLetter,  Email Marketing — fully self-hosted, dev-friendly, and free from monthly fees. Join the discord: https://discord.gg/asfXzBUhZr |
+| 9502 | 371 | 94 | 4 months ago | [usql](https://github.com/xo/usql)/400 | Universal command-line interface for SQL databases |
+| 9475 | 289 | 136 | 21 days ago | [git-bug](https://github.com/git-bug/git-bug)/401 | Distributed, offline-first bug tracker embedded in git |
+| 9459 | 585 | 152 | 10 days ago | [tile38](https://github.com/tidwall/tile38)/402 | Real-time Geospatial and Geofencing |
+| 9426 | 1190 | 89 | 2 years ago | [golearn](https://github.com/sjwhitworth/golearn)/403 | Machine Learning for Go |
+| 9418 | 1467 | 652 | 3 days ago | [velero](https://github.com/vmware-tanzu/velero)/404 | Backup and migrate Kubernetes applications and their persistent volumes |
+| 9415 | 227 | 130 | 3 days ago | [miller](https://github.com/johnkerl/miller)/405 | Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON |
+| 9378 | 1209 | 249 | a day ago | [keda](https://github.com/kedacore/keda)/406 |  KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event driven scale for any container running in Kubernetes  |
+| 9375 | 403 | 2 | 14 hours ago | [dozzle](https://github.com/amir20/dozzle)/407 | Realtime log viewer for containers.  Supports Docker, Swarm and K8s.  |
+| 9365 | 606 | 81 | 2 years ago | [mock](https://github.com/golang/mock)/408 | GoMock is a mocking framework for the Go programming language. |
+| 9333 | 1283 | 924 | 3 days ago | [buildkit](https://github.com/moby/buildkit)/409 | concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit |
+| 9318 | 672 | 39 | 7 hours ago | [nginx-ui](https://github.com/0xJacky/nginx-ui)/410 | Yet another WebUI for Nginx |
+| 9294 | 749 | 163 | 26 days ago | [opencode](https://github.com/opencode-ai/opencode)/411 | A powerful AI coding agent. Built for the terminal. |
+| 9287 | 558 | 41 | a day ago | [xgo](https://github.com/goplus/xgo)/412 | XGo is the first AI-native programming language that integrates software engineering into a unified whole. Our vision is to enable everyone to become a builder of the world. |
+| 9277 | 1052 | 91 | 6 months ago | [gobot](https://github.com/hybridgroup/gobot)/413 | Golang framework for robotics, drones, and the Internet of Things (IoT) |
+| 9244 | 693 | 338 | 4 days ago | [nerdctl](https://github.com/containerd/nerdctl)/414 | contaiNERD CTL - Docker-compatible CLI for containerd, with support for Compose, Rootless, eStargz, OCIcrypt, IPFS, ... |
+| 9237 | 641 | 28 | 13 days ago | [centrifugo](https://github.com/centrifugal/centrifugo)/415 | Scalable real-time messaging server in a language-agnostic way. Self-hosted alternative to Pubnub, Pusher, Ably. Set up once and forever. |
+| 9218 | 2889 | 25 | 5 days ago | [flannel](https://github.com/flannel-io/flannel)/416 | flannel is a network fabric for containers, designed for Kubernetes |
+| 9170 | 1135 | 329 | 5 months ago | [cfssl](https://github.com/cloudflare/cfssl)/417 | CFSSL: Cloudflare's PKI and TLS toolkit |
+| 9124 | 2036 | 2 | 3 years ago | [go-fundamental-programmin](https://github.com/unknwon/go-fundamental-programming)/418 | 《Go 编程基础》是一套针对 Google 出品的 Go 语言的视频语音教程，主要面向新手级别的学习者。 |
+| 9124 | 1496 | 35 | 2 days ago | [nezha](https://github.com/nezhahq/nezha)/419 | :trollface: Self-hosted, lightweight server and website monitoring and O&M tool |
+| 9108 | 300 | 39 | 1 year, 10 months ago | [textql](https://github.com/dinedal/textql)/420 | Execute SQL against structured text like CSV or TSV |
+| 9087 | 826 | 112 | 10 hours ago | [gorse](https://github.com/gorse-io/gorse)/421 | Gorse open source recommender system engine |
+| 9075 | 1260 | 4232 | 2 days ago | [client](https://github.com/keybase/client)/422 | Keybase Go Library, Client, Service, OS X, iOS, Android, Electron |
+| 9036 | 703 | 44 | 5 days ago | [bbolt](https://github.com/etcd-io/bbolt)/423 | An embedded key/value database for Go. |
+| 9015 | 592 | 134 | 3 hours ago | [Reloader](https://github.com/stakater/Reloader)/424 | A Kubernetes controller to watch changes in ConfigMap and Secrets and do rolling upgrades on Pods with their associated Deployment, StatefulSet, DaemonSet and DeploymentConfig – [✩Star] if you're using it! |
+| 8991 | 596 | 102 | 20 hours ago | [goose](https://github.com/pressly/goose)/425 | A database migration tool. Supports SQL migrations and Go functions.  |
+| 8988 | 1180 | 433 | 2 years ago | [gdrive](https://github.com/prasmussen/gdrive)/426 | Google Drive CLI Client |
+| 8987 | 792 | 38 | 2 months ago | [pgweb](https://github.com/sosedoff/pgweb)/427 | Cross-platform client for PostgreSQL databases |
+| 8945 | 2094 | 4 | 2 years ago | [golang-design-pattern](https://github.com/senghoo/golang-design-pattern)/428 | 设计模式 Golang实现－《研磨设计模式》读书笔记 |
+| 8924 | 350 | 493 | 23 hours ago | [tilt](https://github.com/tilt-dev/tilt)/429 | Define your dev environment as code. For microservice apps on Kubernetes. |
+| 8919 | 958 | 53 | 11 days ago | [httpx](https://github.com/projectdiscovery/httpx)/430 | httpx is a fast and multi-purpose HTTP toolkit that allows running multiple probes using the retryablehttp library. |
+| 8880 | 1076 | 253 | a day ago | [terragrunt](https://github.com/gruntwork-io/terragrunt)/431 | Terragrunt is a flexible orchestration tool that allows Infrastructure as Code written in OpenTofu/Terraform to scale. |
+| 8829 | 843 | 41 | 1 year, 3 months ago | [aws-vault](https://github.com/99designs/aws-vault)/432 | A vault for securely storing and accessing AWS credentials in development environments |
+| 8827 | 853 | 136 | 4 hours ago | [cadence](https://github.com/cadence-workflow/cadence)/433 | Cadence is a distributed, scalable, durable, and highly available orchestration engine to execute asynchronous long-running business logic in a scalable and resilient way. |
+| 8822 | 1079 | 158 | 20 hours ago | [lego](https://github.com/go-acme/lego)/434 | Let's Encrypt/ACME client and library written in Go |
+| 8815 | 384 | 292 | 3 years ago | [up](https://github.com/apex/up)/435 | Deploy infinitely scalable serverless apps, apis, and sites in seconds to AWS. |
+| 8806 | 353 | 139 | 2 months ago | [immudb](https://github.com/codenotary/immudb)/436 | immudb - immutable database based on zero trust, SQL/Key-Value/Document model, tamperproof, data change history |
+| 8804 | 883 | 499 | 5 years ago | [rkt](https://github.com/rkt/rkt)/437 | [Project ended] rkt is a pod-native container engine for Linux. It is composable, secure, and built on standards. |
+| 8802 | 627 | 446 | 3 days ago | [cog](https://github.com/replicate/cog)/438 | Containers for machine learning |
+| 8791 | 451 | 88 | 3 hours ago | [watermill](https://github.com/ThreeDotsLabs/watermill)/439 | Building event-driven applications the easy way in Go. |
+| 8783 | 677 | 108 | 3 days ago | [ginkgo](https://github.com/onsi/ginkgo)/440 | A Modern Testing Framework for Go |
+| 8755 | 1328 | 75 | 1 year, 8 months ago | [soar](https://github.com/XiaoMi/soar)/441 | SQL Optimizer And Rewriter |
+| 8755 | 389 | 45 | 23 days ago | [go-app](https://github.com/maxence-charriere/go-app)/442 | A package to build progressive web apps with Go programming language and WebAssembly. |
+| 8751 | 2012 | 153 | 5 months ago | [Yearning](https://github.com/cookieY/Yearning)/443 | 🐳 A most popular sql audit platform for mysql  |
+| 8737 | 1834 | 409 | 11 days ago | [pipeline](https://github.com/tektoncd/pipeline)/444 | A cloud-native Pipeline resource. |
+| 8732 | 1037 | 46 | a month ago | [raft](https://github.com/hashicorp/raft)/445 | Golang implementation of the Raft consensus protocol |
+| 8729 | 789 | 200 | 5 days ago | [fission](https://github.com/fission/fission)/446 | Fast and Simple Serverless Functions for Kubernetes |
+| 8703 | 2071 | 0 | 25 days ago | [aws-sdk-go](https://github.com/aws/aws-sdk-go)/447 | This SDK has reached end-of-support. The AWS SDK for Go v2 is available here: https://github.com/aws/aws-sdk-go-v2 |
+| 8695 | 1383 | 233 | 2 months ago | [go-admin](https://github.com/GoAdminGroup/go-admin)/448 | A golang framework helps gopher to build a data visualization and admin panel in ten minutes |
+| 8690 | 634 | 59 | 4 days ago | [pprof](https://github.com/google/pprof)/449 | pprof is a tool for visualization and analysis of profiling data |
+| 8661 | 1585 | 67 | 9 hours ago | [kubebuilder](https://github.com/kubernetes-sigs/kubebuilder)/450 | Kubebuilder - SDK for building Kubernetes APIs using CRDs |
+| 8655 | 456 | 139 | 14 hours ago | [reviewdog](https://github.com/reviewdog/reviewdog)/451 | 🐶 Automated code review tool integrated with any code analysis tools regardless of programming language |
+| 8629 | 281 | 82 | a month ago | [gh-dash](https://github.com/dlvhdr/gh-dash)/452 | A beautiful CLI dashboard for GitHub 🚀  |
+| 8609 | 892 | 75 | 5 years ago | [go-cache](https://github.com/patrickmn/go-cache)/453 | An in-memory key:value store/cache (similar to Memcached) library for Go, suitable for single-machine applications. |
+| 8580 | 701 | 298 | 4 hours ago | [talos](https://github.com/siderolabs/talos)/454 | Talos Linux is a modern Linux distribution built for Kubernetes. |
+| 8572 | 4742 | 255 | 2 days ago | [origin](https://github.com/openshift/origin)/455 | Conformance test suite for OpenShift |
+| 8568 | 129 | 28 | 4 years ago | [up](https://github.com/akavel/up)/456 | Ultimate Plumber is a tool for writing Linux pipes with instant live preview |
+| 8532 | 4183 | 214 | 3 days ago | [autoscaler](https://github.com/kubernetes/autoscaler)/457 | Autoscaling components for Kubernetes |
+| 8532 | 411 | 26 | 8 days ago | [sonic](https://github.com/bytedance/sonic)/458 | A blazingly fast JSON serializing & deserializing library |
+| 8505 | 347 | 98 | 3 hours ago | [lf](https://github.com/gokcehan/lf)/459 | Terminal file manager |
+| 8496 | 1021 | 364 | 11 days ago | [linuxkit](https://github.com/linuxkit/linuxkit)/460 | A toolkit for building secure, portable and lean operating systems for containers |
+| 8489 | 717 | 69 | 4 days ago | [sealed-secrets](https://github.com/bitnami-labs/sealed-secrets)/461 | A Kubernetes controller and tool for one-way encrypted Secrets |
+| 8484 | 382 | 16 | 10 months ago | [anteon](https://github.com/getanteon/anteon)/462 | Anteon (formerly Ddosify) - Effortless Kubernetes Monitoring and Performance Testing. Available on CLI, Self-Hosted, and Cloud |
+| 8477 | 868 | 58 | a day ago | [gorush](https://github.com/appleboy/gorush)/463 | A push notification server written in Go (Golang). |
+| 8476 | 1175 | 3 | 7 days ago | [dns](https://github.com/miekg/dns)/464 | DNS library in Go |
+| 8464 | 1616 | 230 | 9 years ago | [cow](https://github.com/cyfdecyf/cow)/465 | HTTP proxy written in Go. COW can automatically identify blocked sites and use parent proxies to access. |
+| 8451 | 1135 | 737 | 15 hours ago | [atlantis](https://github.com/runatlantis/atlantis)/466 | Terraform Pull Request Automation |
+| 8434 | 884 | 531 | 6 days ago | [connect](https://github.com/redpanda-data/connect)/467 | Fancy stream processing made operationally mundane |
+| 8429 | 916 | 10 | 3 days ago | [mongo-go-driver](https://github.com/mongodb/mongo-go-driver)/468 | The Official Golang driver for MongoDB |
+| 8428 | 2741 | 187 | a day ago | [external-dns](https://github.com/kubernetes-sigs/external-dns)/469 | Configure external DNS servers dynamically from Kubernetes resources |
+| 8426 | 654 | 13 | 15 hours ago | [gosec](https://github.com/securego/gosec)/470 | Go security checker |
+| 8410 | 1413 | 180 | 1 year, 8 months ago | [confd](https://github.com/kelseyhightower/confd)/471 | Manage local application configuration files using templates and data from etcd or consul |
+| 8409 | 404 | 43 | 4 days ago | [jwt](https://github.com/golang-jwt/jwt)/472 | Go implementation of JSON Web Tokens (JWT). |
+| 8382 | 556 | 167 | 1 year, 5 months ago | [goconvey](https://github.com/smartystreets/goconvey)/473 | Go testing in the browser. Integrates with `go test`. Write behavioral tests in Go. |
+| 8356 | 667 | 16 | 8 days ago | [KlicStudio](https://github.com/krillinai/KlicStudio)/474 |  A video translation and dubbing tool powered by LLMs, offering 99 language translations and one-click full-process deployment. It can generate content optimized for platforms like YouTube，TikTok, and Shorts.  AI视频翻译配音工具，99种语言双向翻译，一键部署全流程，可以生成适配抖音，小红书，哔哩哔哩，视频号，TikTok，Youtube Shorts等形态的内容 |
+| 8355 | 595 | 50 | 2 months ago | [otto](https://github.com/robertkrimen/otto)/475 | A JavaScript interpreter in Go (golang) |
+| 8353 | 647 | 127 | 5 years ago | [ui](https://github.com/andlabs/ui)/476 | Platform-native GUI library for Go. |
+| 8319 | 967 | 73 | 24 days ago | [hanko](https://github.com/teamhanko/hanko)/477 | Modern Authentication—On Your Terms. Open source alternative to Auth0, Cognito, Clerk, Descope, Stytch. |
+| 8263 | 504 | 27 | 5 months ago | [wego](https://github.com/schachmat/wego)/478 | weather app for the terminal |
+| 8249 | 426 | 14 | 3 hours ago | [lago](https://github.com/getlago/lago)/479 | Open Source Metering and Usage Based Billing API ⭐️ Consumption tracking, Subscription management, Pricing iterations, Payment orchestration & Revenue analytics |
+| 8240 | 1188 | 9 | 3 months ago | [rpcx](https://github.com/smallnest/rpcx)/480 | Best microservices framework in Go, like alibaba Dubbo, but with more features, Scale easily. Try it. Test it. If you feel it's better, use it! 𝐉𝐚𝐯𝐚有𝐝𝐮𝐛𝐛𝐨, 𝐆𝐨𝐥𝐚𝐧𝐠有𝐫𝐩𝐜𝐱! build for cloud! |
+| 8239 | 708 | 42 | 4 years ago | [errors](https://github.com/pkg/errors)/481 | Simple error handling primitives |
+| 8227 | 419 | 83 | 3 days ago | [roadrunner](https://github.com/roadrunner-server/roadrunner)/482 | 🤯 High-performance PHP application server, process manager written in Go and powered with plugins |
+| 8218 | 584 | 21 | 3 months ago | [buffalo](https://github.com/gobuffalo/buffalo)/483 | Rapid Web Development w/ Go |
+| 8217 | 826 | 244 | 3 days ago | [kafka-go](https://github.com/segmentio/kafka-go)/484 | Kafka library in Go |
+| 8176 | 843 | 205 | 4 days ago | [buildah](https://github.com/containers/buildah)/485 | A tool that facilitates building OCI images. |
+| 8163 | 547 | 76 | 1 year, 7 months ago | [lorca](https://github.com/zserge/lorca)/486 | Build cross-platform modern desktop apps in Go + HTML5 |
+| 8158 | 1745 | 151 | 3 years ago | [trojan-go](https://github.com/p4gefau1t/trojan-go)/487 | Go实现的Trojan代理，支持多路复用/路由功能/CDN中转/Shadowsocks混淆插件，多平台，无依赖。A Trojan proxy written in Go. An unidentifiable mechanism that helps you bypass GFW. https://p4gefau1t.github.io/trojan-go/ |
+| 8139 | 446 | 29 | 7 months ago | [hetty](https://github.com/dstotijn/hetty)/488 | An HTTP toolkit for security research. |
+| 8127 | 571 | 251 | 5 months ago | [gonum](https://github.com/gonum/gonum)/489 | Gonum is a set of numeric libraries for the Go programming language. It contains libraries for matrices, statistics, optimization, and more |
+| 8125 | 536 | 400 | 6 years ago | [glide](https://github.com/Masterminds/glide)/490 | Package Management for Golang |
+| 8107 | 421 | 53 | 7 hours ago | [ko](https://github.com/ko-build/ko)/491 | Build and deploy Go applications |
+| 8062 | 454 | 29 | a month ago | [go-blueprint](https://github.com/Melkeydev/go-blueprint)/492 | Go-blueprint allows users to spin up a quick Go project using a popular framework |
+| 8032 | 607 | 131 | 2 years ago | [cortex](https://github.com/cortexlabs/cortex)/493 | Production infrastructure for machine learning at scale |
+| 8021 | 1969 | 6 | 1 year, 3 months ago | [Introduction-to-Golang](https://github.com/0voice/Introduction-to-Golang)/494 | 【未来服务器端编程语言】最全空降golang资料补给包（满血战斗），包含文章，书籍，作者论文，理论分析，开源框架，云原生，大佬视频，大厂实战分享ppt |
+| 8018 | 709 | 82 | 1 year, 8 months ago | [mapstructure](https://github.com/mitchellh/mapstructure)/495 | Go library for decoding generic map values into native Go structures and vice versa. |
+| 8009 | 371 | 96 | 7 days ago | [sh](https://github.com/mvdan/sh)/496 | A shell parser, formatter, and interpreter with bash support; includes shfmt |
+| 8006 | 549 | 223 | 20 hours ago | [gatus](https://github.com/TwiN/gatus)/497 | ⛑ Automated developer-oriented status page |
+| 8005 | 2196 | 806 | 5 days ago | [lnd](https://github.com/lightningnetwork/lnd)/498 | Lightning Network Daemon ⚡️ |
+| 7979 | 619 | 2 | 17 days ago | [DeepLX](https://github.com/OwO-Network/DeepLX)/499 | Powerful Free DeepL API, No Token Required |
+| 7963 | 795 | 271 | 20 hours ago | [v2](https://github.com/miniflux/v2)/500 | Minimalist and opinionated feed reader |
+| 7927 | 557 | 138 | 21 days ago | [pdfcpu](https://github.com/pdfcpu/pdfcpu)/501 | A PDF processor written in Go. |
+| 7922 | 377 | 5 | 1 year, 9 months ago | [fathom](https://github.com/usefathom/fathom)/502 | Fathom Lite. Simple, privacy-focused website analytics. Built with Golang & Preact. |
+| 7917 | 601 | 99 | 27 days ago | [bigcache](https://github.com/allegro/bigcache)/503 | Efficient cache for gigabytes of data written in Go. |
+| 7912 | 1135 | 48 | a day ago | [chatlog](https://github.com/sjzar/chatlog)/504 | chat log tool, easily use your own chat data. 聊天记录工具，轻松使用自己的聊天数据 |
+| 7903 | 351 | 11 | 7 years ago | [go-internals](https://github.com/teh-cmc/go-internals)/505 | A book about the internals of the Go programming language. |
+| 7876 | 2792 | 14 | 3 years ago | [gopl.io](https://github.com/adonovan/gopl.io)/506 | Example programs from "The Go Programming Language" |
+| 7872 | 6429 | 96 | 3 months ago | [go-ibax](https://github.com/IBAX-io/go-ibax)/507 | An innovative Blockchain Protocol Platform, which everyone can deploy their own applications quickly and easily, such as Dapp, DeFi, DAO, Cross-Blockchain transactions, etc.  |
+| 7836 | 591 | 0 | 3 years ago | [flynn](https://github.com/flynn/flynn)/508 | [UNMAINTAINED] A next generation open source platform as a service (PaaS) |
+| 7831 | 843 | 30 | 1 year, 3 months ago | [go-datastructures](https://github.com/Workiva/go-datastructures)/509 | A collection of useful, performant, and threadsafe Go datastructures. |
+| 7818 | 951 | 244 | 3 days ago | [machinery](https://github.com/RichardKnop/machinery)/510 | Machinery is an asynchronous task queue/job queue based on distributed message passing. |
+| 7784 | 1106 | 128 | a month ago | [Havoc](https://github.com/HavocFramework/Havoc)/511 | The Havoc Framework |
+| 7781 | 232 | 52 | 2 months ago | [peco](https://github.com/peco/peco)/512 | Simplistic interactive filtering tool |
+| 7780 | 2322 | 102 | 4 days ago | [tools](https://github.com/golang/tools)/513 | [mirror] Go Tools |
+| 7764 | 382 | 165 | 3 months ago | [yaegi](https://github.com/traefik/yaegi)/514 | Yaegi is Another Elegant Go Interpreter |
+| 7750 | 1351 | 9 | 12 days ago | [gobyexample](https://github.com/mmcgrana/gobyexample)/515 | Go by Example |
+| 7744 | 1364 | 76 | 4 days ago | [terratest](https://github.com/gruntwork-io/terratest)/516 |  Terratest is a Go library that makes it easier to write automated tests for your infrastructure code. |
+| 7729 | 627 | 25 | 4 months ago | [color](https://github.com/fatih/color)/517 | Color package for Go (golang) |
+| 7724 | 993 | 72 | 24 days ago | [metallb](https://github.com/metallb/metallb)/518 | A network load-balancer implementation for Kubernetes using standard routing protocols |
+| 7685 | 1967 | 318 | 4 months ago | [mindoc](https://github.com/mindoc-org/mindoc)/519 | Golang实现的基于beego框架的接口在线文档管理系统 |
+| 7668 | 1295 | 68 | 3 days ago | [kube-bench](https://github.com/aquasecurity/kube-bench)/520 | Checks whether Kubernetes is deployed according to security best practices as defined in the CIS Kubernetes Benchmark |
+| 7664 | 452 | 110 | 5 days ago | [osv-scanner](https://github.com/google/osv-scanner)/521 | Vulnerability scanner written in Go which uses the data provided by https://osv.dev |
+| 7622 | 865 | 104 | 3 days ago | [concourse](https://github.com/concourse/concourse)/522 | Concourse is a container-based automation system written in Go. It's mostly used for CI/CD. |
+| 7622 | 886 | 62 | 8 hours ago | [kitex](https://github.com/cloudwego/kitex)/523 | Go RPC framework with high-performance and strong-extensibility for building micro-services. |
+| 7607 | 1694 | 7 | 5 years ago | [pholcus](https://github.com/andeya/pholcus)/524 | Pholcus is a distributed high-concurrency crawler software written in pure golang |
+| 7600 | 213 | 1 | a day ago | [mailpit](https://github.com/axllent/mailpit)/525 | An email and SMTP testing tool with API for developers |
+| 7586 | 1248 | 84 | a month ago | [zinx](https://github.com/aceld/zinx)/526 | A lightweight concurrent server framework based on Golang. |
+| 7586 | 294 | 54 | a day ago | [scc](https://github.com/boyter/scc)/527 | Sloc, Cloc and Code: scc is a very fast accurate code counter with complexity calculations and COCOMO estimates written in pure Go |
+| 7579 | 479 | 15 | 4 months ago | [100-go-mistakes](https://github.com/teivah/100-go-mistakes)/528 | 📖 100 Go Mistakes and How to Avoid Them |
+| 7578 | 492 | 234 | 4 days ago | [certificates](https://github.com/smallstep/certificates)/529 | 🛡️ A private certificate authority (X.509 & SSH) & ACME server for secure automated certificate management, so you can use TLS everywhere & SSO for SSH. |
+| 7567 | 484 | 92 | 1 year, 5 months ago | [squirrel](https://github.com/Masterminds/squirrel)/530 | Fluent SQL generation for golang |
+| 7536 | 580 | 9 | 3 months ago | [negroni](https://github.com/urfave/negroni)/531 | Idiomatic HTTP Middleware for Golang |
+| 7536 | 152 | 49 | 3 hours ago | [dasel](https://github.com/TomWright/dasel)/532 | Select, put and delete data from JSON, TOML, YAML, XML and CSV files with a single tool. Supports conversion between formats and can be used as a Go package. |
+| 7520 | 694 | 476 | 4 hours ago | [syft](https://github.com/anchore/syft)/533 | CLI tool and library for generating a Software Bill of Materials from container images and filesystems |
+| 7516 | 966 | 714 | 12 days ago | [oapi-codegen](https://github.com/oapi-codegen/oapi-codegen)/534 | Generate Go client and server boilerplate from OpenAPI 3 specifications |
+| 7486 | 1774 | 62 | 26 days ago | [operator-sdk](https://github.com/operator-framework/operator-sdk)/535 | SDK for building Kubernetes applications. Provides high level APIs, useful abstractions, and project scaffolding. |
+| 7477 | 1820 | 244 | 8 hours ago | [chainlink](https://github.com/smartcontractkit/chainlink)/536 | node of the decentralized oracle network, bridging on and off-chain computation |
+| 7471 | 303 | 36 | a month ago | [steampipe](https://github.com/turbot/steampipe)/537 | Zero-ETL, infinite possibilities. Live query APIs, code & more with SQL. No DB required. |
+| 7465 | 1155 | 115 | 1 year, 17 days ago | [elastic](https://github.com/olivere/elastic)/538 | Deprecated: Use the official Elasticsearch client for Go at https://github.com/elastic/go-elasticsearch |
+| 7451 | 924 | 363 | a day ago | [langchaingo](https://github.com/tmc/langchaingo)/539 | LangChain for Go, the easiest way to write LLM-based programs in Go |
+| 7433 | 267 | 293 | 3 years ago | [noms](https://github.com/attic-labs/noms)/540 | The versioned, forkable, syncable database |
+| 7416 | 457 | 73 | 4 years ago | [gotop](https://github.com/cjbassi/gotop)/541 | A terminal based graphical activity monitor inspired by gtop and vtop |
+| 7412 | 328 | 12 | 1 year, 19 days ago | [twirp](https://github.com/twitchtv/twirp)/542 | A simple RPC framework with protobuf service definitions |
+| 7408 | 1154 | 444 | 2 days ago | [karpenter-provider-aws](https://github.com/aws/karpenter-provider-aws)/543 | Karpenter is a Kubernetes Node Autoscaler built for flexibility, performance, and simplicity. |
+| 7376 | 674 | 0 | 13 hours ago | [yao](https://github.com/YaoApp/yao)/544 | ✨ Yao is an all-in-one application engine that enables developers to create web apps, REST APIs, business applications, and more, with AI as a development partner. |
+| 7372 | 586 | 61 | 7 days ago | [go-echarts](https://github.com/go-echarts/go-echarts)/545 | 🎨 The adorable charts library for Golang. |
+| 7370 | 674 | 262 | 12 days ago | [flux2](https://github.com/fluxcd/flux2)/546 | Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit. |
+| 7347 | 597 | 22 | a month ago | [ipatool](https://github.com/majd/ipatool)/547 | Command-line tool that allows searching and downloading app packages (known as ipa files) from the iOS App Store |
+| 7315 | 1798 | 64 | 3 years ago | [goim](https://github.com/Terry-Mao/goim)/548 | goim |
+| 7310 | 687 | 51 | 3 days ago | [certimate](https://github.com/certimate-go/certimate)/549 | 开源的 SSL 证书管理工具，可以帮助你自动申请、部署 SSL 证书，并在证书即将过期时自动续期。An open-source SSL certificate management tool that helps you automatically apply for and deploy SSL certificates, as well as automatically renew them when they are about to expire. |
+| 7306 | 624 | 244 | 6 days ago | [fabio](https://github.com/fabiolb/fabio)/550 | Consul Load-Balancing made simple |
+| 7280 | 1525 | 181 | 2 years ago | [falcon-plus](https://github.com/open-falcon/falcon-plus)/551 |  An open-source and enterprise-level monitoring system. |
+| 7262 | 894 | 467 | 3 days ago | [chaos-mesh](https://github.com/chaos-mesh/chaos-mesh)/552 | A Chaos Engineering Platform for Kubernetes. |
+| 7247 | 729 | 8 | 13 hours ago | [codeforces-go](https://github.com/EndlessCheng/codeforces-go)/553 | 算法竞赛模板库 by 灵茶山艾府 💭💡🎈 |
+| 7231 | 306 | 227 | 3 days ago | [atlas](https://github.com/ariga/atlas)/554 | Manage your database schema as code |
+| 7194 | 1806 | 768 | 4 days ago | [kubeedge](https://github.com/kubeedge/kubeedge)/555 | Kubernetes Native Edge Computing Framework (project under CNCF) |
+| 7193 | 895 | 339 | a month ago | [gocv](https://github.com/hybridgroup/gocv)/556 | Go package for computer vision using OpenCV 4 and beyond. Includes support for DNN, CUDA, OpenCV Contrib, and OpenVINO. |
+| 7166 | 392 | 17 | 7 months ago | [httpstat](https://github.com/davecheney/httpstat)/557 | It's like curl -v, with colours.  |
+| 7165 | 2246 | 719 | 12 days ago | [alertmanager](https://github.com/prometheus/alertmanager)/558 | Prometheus Alertmanager |
+| 7123 | 452 | 49 | a month ago | [expr](https://github.com/expr-lang/expr)/559 | Expression language and expression evaluation for Go |
+| 7107 | 676 | 330 | 11 months ago | [matterbridge](https://github.com/42wim/matterbridge)/560 | bridge between mattermost, IRC, gitter, xmpp, slack, discord, telegram, rocketchat, twitch, ssh-chat, zulip, whatsapp, keybase, matrix, microsoft teams, nextcloud, mumble, vk and more with REST API (mattermost not required!) |
+| 7081 | 765 | 31 | 10 days ago | [ebpf](https://github.com/cilium/ebpf)/561 | ebpf-go is a pure-Go library to read, modify and load eBPF programs and attach them to various hooks in the Linux kernel. |
+| 7072 | 1615 | 51 | 4 years ago | [go-gin-example](https://github.com/eddycjy/go-gin-example)/562 | An example of gin |
+| 7055 | 203 | 29 | 1 year, 3 months ago | [GeoIP2-CN](https://github.com/Hackl0us/GeoIP2-CN)/563 | 小巧精悍、准确、实用 GeoIP2 数据库 |
+| 7034 | 743 | 18 | 3 days ago | [wgcf](https://github.com/ViRb3/wgcf)/564 | 🚤 Cross-platform, unofficial CLI for Cloudflare Warp |
+| 7031 | 601 | 8 | 8 hours ago | [go-clean-template](https://github.com/evrone/go-clean-template)/565 | Clean Architecture template for Golang services |
+| 7028 | 1091 | 424 | 4 months ago | [yaml](https://github.com/go-yaml/yaml)/566 | YAML support for the Go language. |
+| 7024 | 145 | 17 | 9 days ago | [sidekick](https://github.com/MightyMoud/sidekick)/567 | Bare metal to production ready in mins; your own fly server on your VPS. |
+| 7008 | 904 | 346 | 4 years ago | [walk](https://github.com/lxn/walk)/568 | A Windows GUI toolkit for the Go Programming Language |
+| 6997 | 1959 | 4 | 6 days ago | [blockchain_guide](https://github.com/yeasy/blockchain_guide)/569 | Introduce blockchain related technologies, from theory to practice with bitcoin, ethereum and hyperledger. |
+| 6994 | 157 | 20 | 2 years ago | [jid](https://github.com/simeji/jid)/570 | json incremental digger |
+| 6993 | 418 | 3 | 30 days ago | [NTrace-core](https://github.com/nxtrace/NTrace-core)/571 | NextTrace, an open source visual route tracking CLI tool |
+| 6989 | 645 | 23 | 2 years ago | [traitor](https://github.com/liamg/traitor)/572 | :arrow_up: :skull_and_crossbones: :fire: Automatic Linux privesc via exploitation of low-hanging fruit e.g. gtfobins, pwnkit, dirty pipe, +w docker.sock |
+| 6973 | 306 | 84 | 4 days ago | [coroot](https://github.com/coroot/coroot)/573 | Coroot is an open-source observability and APM tool with AI-powered Root Cause Analysis. It combines metrics, logs, traces, continuous profiling, and SLO-based alerting with predefined dashboards and inspections. |
+| 6970 | 701 | 141 | a day ago | [mcp-go](https://github.com/mark3labs/mcp-go)/574 | A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools. |
+| 6955 | 539 | 68 | 11 hours ago | [eino](https://github.com/cloudwego/eino)/575 | The ultimate LLM/AI application development framework in Golang. |
+| 6942 | 546 | 27 | a day ago | [telepresence](https://github.com/telepresenceio/telepresence)/576 | Local development against a remote Kubernetes or OpenShift cluster |
+| 6932 | 336 | 31 | 6 months ago | [gops](https://github.com/google/gops)/577 | A tool to list and diagnose Go processes currently running on your system |
+| 6916 | 557 | 105 | 17 days ago | [sqlboiler](https://github.com/aarondl/sqlboiler)/578 | Generate a Go ORM tailored to your database schema. |
+| 6901 | 645 | 145 | 2 months ago | [decimal](https://github.com/shopspring/decimal)/579 | Arbitrary-precision fixed-point decimal numbers in Go |
+| 6881 | 858 | 113 | 22 hours ago | [k8sgpt](https://github.com/k8sgpt-ai/k8sgpt)/580 | Giving Kubernetes Superpowers to everyone |
+| 6876 | 1072 | 0 | 2 years ago | [flux](https://github.com/fluxcd/flux)/581 | Successor: https://github.com/fluxcd/flux2 |
+| 6874 | 550 | 15 | 3 months ago | [tfsec](https://github.com/aquasecurity/tfsec)/582 | Tfsec is now part of Trivy |
+| 6871 | 747 | 200 | 3 years ago | [kubeless](https://github.com/vmware-archive/kubeless)/583 | Kubernetes Native Serverless Framework |
+| 6826 | 325 | 170 | 7 days ago | [bubbles](https://github.com/charmbracelet/bubbles)/584 | TUI components for Bubble Tea 🫧 |
+| 6818 | 944 | 552 | a day ago | [kubevela](https://github.com/kubevela/kubevela)/585 | The Modern Application Platform. |
+| 6811 | 314 | 67 | 3 months ago | [fx](https://github.com/uber-go/fx)/586 | A dependency injection based application framework for Go. |
+| 6807 | 339 | 41 | 5 months ago | [script](https://github.com/bitfield/script)/587 | Making it easy to write shell-like scripts in Go |
+| 6802 | 819 | 175 | 6 days ago | [go-git](https://github.com/go-git/go-git)/588 | A highly extensible Git implementation in pure Go. |
+| 6792 | 396 | 26 | 5 days ago | [k3sup](https://github.com/alexellis/k3sup)/589 | bootstrap K3s over SSH in < 60s 🚀 |
+| 6760 | 375 | 57 | 10 months ago | [blackbox](https://github.com/StackExchange/blackbox)/590 | Safely store secrets in Git/Mercurial/Subversion |
+| 6759 | 444 | 49 | 2 days ago | [mockery](https://github.com/vektra/mockery)/591 | A mock code autogenerator for Go |
+| 6727 | 380 | 20 | a month ago | [krew](https://github.com/kubernetes-sigs/krew)/592 | 📦 Find and install kubectl plugins |
+| 6725 | 591 | 121 | 4 days ago | [kubectl-ai](https://github.com/GoogleCloudPlatform/kubectl-ai)/593 | AI powered Kubernetes Assistant |
+| 6719 | 1468 | 248 | 2 days ago | [calico](https://github.com/projectcalico/calico)/594 | Cloud native networking and network security |
+| 6709 | 681 | 102 | 9 months ago | [gopher-lua](https://github.com/yuin/gopher-lua)/595 | GopherLua: VM and compiler for Lua in Go |
+| 6705 | 4008 | 208 | 3 days ago | [cosmos-sdk](https://github.com/cosmos/cosmos-sdk)/596 | :chains: A Framework for Building High Value Public Blockchains :sparkles: |
+| 6669 | 1090 | 374 | 2 days ago | [kyverno](https://github.com/kyverno/kyverno)/597 | Cloud Native Policy Management |
+| 6655 | 454 | 399 | 3 months ago | [perkeep](https://github.com/perkeep/perkeep)/598 | Perkeep (née Camlistore) is your personal storage system for life: a way of storing, syncing, sharing, modelling and backing up content. |
+| 6654 | 605 | 39 | 4 days ago | [hertz](https://github.com/cloudwego/hertz)/599 | Go HTTP framework with high-performance and strong-extensibility for building micro-services. |
+| 6664 | 755 | 307 | 5 years ago | [xorm](https://github.com/go-xorm/xorm)/600 | Simple and Powerful ORM for Go, support mysql,postgres,tidb,sqlite3,mssql,oracle, Moved to https://gitea.com/xorm/xorm |
+| 6644 | 1967 | 1067 | 5 years ago | [docker.machine](https://github.com/docker-archive-public/docker.machine)/601 | Machine management for a container-centric world |
+| 6643 | 497 | 272 | 8 hours ago | [cloudnative-pg](https://github.com/cloudnative-pg/cloudnative-pg)/602 | CloudNativePG is a comprehensive platform designed to seamlessly manage PostgreSQL databases within Kubernetes environments, covering the entire operational lifecycle from initial deployment to ongoing maintenance |
+| 6628 | 680 | 529 | 2 years ago | [weave](https://github.com/weaveworks/weave)/603 | Simple, resilient multi-host containers networking and more. |
+| 6602 | 1150 | 359 | 5 months ago | [gopacket](https://github.com/google/gopacket)/604 | Provides packet processing capabilities for Go |
+| 6599 | 575 | 10 | 6 days ago | [lura](https://github.com/luraproject/lura)/605 | Ultra performant API Gateway with middlewares. A project hosted at The Linux Foundation |
+| 6595 | 732 | 99 | 5 days ago | [go-grpc-middleware](https://github.com/grpc-ecosystem/go-grpc-middleware)/606 | Golang gRPC Middlewares: interceptor chaining, auth, logging, retries and more. |
+| 6588 | 3291 | 45 | 5 years ago | [shadowsocks-go](https://github.com/shadowsocks/shadowsocks-go)/607 | go port of shadowsocks (Deprecated) |
+| 6552 | 392 | 586 | 16 days ago | [go-tools](https://github.com/dominikh/go-tools)/608 | Staticcheck - The advanced Go linter |
+| 6538 | 200 | 247 | 11 days ago | [scrutiny](https://github.com/AnalogJ/scrutiny)/609 | Hard Drive S.M.A.R.T Monitoring, Historical Trends & Real World Failure Thresholds |
+| 6535 | 2478 | 286 | 4 days ago | [btcd](https://github.com/btcsuite/btcd)/610 | An alternative full node bitcoin implementation written in Go (golang) |
+| 6507 | 222 | 68 | 5 years ago | [slack-term](https://github.com/jpbruinsslot/slack-term)/611 | Slack client for your terminal |
+| 6504 | 1181 | 294 | 4 days ago | [go-libp2p](https://github.com/libp2p/go-libp2p)/612 | libp2p implementation in Go |
+| 6500 | 451 | 89 | 8 hours ago | [kraken](https://github.com/uber/kraken)/613 | P2P Docker registry capable of distributing TBs of data in seconds |
+| 6487 | 992 | 1 | 10 months ago | [golangFamily](https://github.com/xiaobaiTech/golangFamily)/614 | 【超全golang面试题合集+golang学习指南+golang知识图谱+入门成长路线】 一份涵盖大部分golang程序员所需要掌握的核心知识。常用第三方库(mysql,mq,es,redis等)+机器学习库+算法库+游戏库+开源框架+自然语言处理nlp库+网络库+视频库+微服务框架+视频教程+音频音乐库+图形图片库+物联网库+地理位置信息+嵌入式脚本库+编译器库+数据库+金融库+电子邮件库+电子书籍+分词+数据结构+设计模式+去html tag标签等+go学习+go面试+计算机网络基础+图解网络+操作系统面试题+数据库面试题+面试题合集 |
+| 6484 | 334 | 18 | 11 days ago | [gocron](https://github.com/go-co-op/gocron)/615 | Easy and fluent Go cron scheduling. This is a fork from https://github.com/jasonlvhit/gocron |
+| 6479 | 246 | 38 | 6 hours ago | [lefthook](https://github.com/evilmartians/lefthook)/616 | Fast and powerful Git hooks manager for any type of projects. |
+| 6478 | 327 | 18 | 5 months ago | [bombardier](https://github.com/codesenberg/bombardier)/617 | Fast cross-platform HTTP benchmarking tool written in Go |
+| 6457 | 1153 | 89 | 5 months ago | [goproxy](https://github.com/elazarl/goproxy)/618 | An HTTP proxy library for Go |
+| 6448 | 858 | 61 | 5 days ago | [agones](https://github.com/googleforgames/agones)/619 | Dedicated Game Server Hosting and Scaling for Multiplayer Games on Kubernetes |
+| 6443 | 745 | 214 | 2 days ago | [flyte](https://github.com/flyteorg/flyte)/620 | Scalable and flexible workflow orchestration platform that seamlessly unifies data, ML and analytics stacks. |
+| 6442 | 653 | 457 | 3 years ago | [os](https://github.com/rancher/os)/621 | Tiny Linux distro that runs the entire OS as Docker containers |
+| 6441 | 330 | 119 | 3 years ago | [beehive](https://github.com/muesli/beehive)/622 | A flexible event/agent & automation system with lots of bees 🐝 |
+| 6437 | 409 | 41 | 11 months ago | [go-sqlmock](https://github.com/DATA-DOG/go-sqlmock)/623 | Sql mock driver for golang to test database interactions |
+| 6435 | 522 | 87 | 5 days ago | [gopass](https://github.com/gopasspw/gopass)/624 | The slightly more awesome standard unix password manager for teams |
+| 6424 | 1234 | 161 | 1 year, 3 months ago | [kingshard](https://github.com/flike/kingshard)/625 | A high-performance MySQL proxy |
+| 6401 | 313 | 129 | a month ago | [upspin](https://github.com/upspin/upspin)/626 | Upspin: A framework for naming everyone's everything. |
+| 6400 | 416 | 7 | 5 days ago | [ristretto](https://github.com/hypermodeinc/ristretto)/627 | A high performance memory-bound Go cache |
+| 6390 | 414 | 25 | a month ago | [goja](https://github.com/dop251/goja)/628 | ECMAScript/JavaScript engine in pure Go |
+| 6362 | 360 | 25 | 2 years ago | [datree](https://github.com/datreeio/datree)/629 | Prevent Kubernetes misconfigurations from reaching production (again 😤 )! From code to cloud, Datree provides an E2E policy enforcement solution to run automatic checks for rule violations. See our docs: https://hub.datree.io |
+| 6359 | 436 | 71 | 7 months ago | [go-callvis](https://github.com/ondrajz/go-callvis)/630 | Visualize call graph of a Go program using Graphviz |
+| 6339 | 1076 | 106 | 8 hours ago | [domain-list-community](https://github.com/v2fly/domain-list-community)/631 | Community managed domain list. Generate geosite.dat for V2Ray. |
+| 6332 | 383 | 21 | 8 days ago | [ws](https://github.com/gobwas/ws)/632 | Tiny WebSocket library for Go. |
+| 6323 | 539 | 159 | 17 days ago | [afero](https://github.com/spf13/afero)/633 | The Universal Filesystem Abstraction for Go |
+| 6313 | 1956 | 57 | 17 days ago | [metrics-server](https://github.com/kubernetes-sigs/metrics-server)/634 | Scalable and efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines. |
+| 6307 | 163 | 10 | 1 year, 2 months ago | [gitql](https://github.com/filhodanuvem/gitql)/635 | 💊 A git query language |
+| 6301 | 373 | 65 | 6 years ago | [go-spew](https://github.com/davecgh/go-spew)/636 | Implements a deep pretty printer for Go data structures to aid in debugging |
+| 6295 | 979 | 108 | 3 years ago | [goleveldb](https://github.com/syndtr/goleveldb)/637 | LevelDB key/value database in Go. |
+| 6287 | 339 | 89 | 3 years ago | [promptui](https://github.com/manifoldco/promptui)/638 | Interactive prompt for command-line applications |
+| 6282 | 1486 | 480 | 3 hours ago | [kubevirt](https://github.com/kubevirt/kubevirt)/639 | Kubernetes Virtualization API and runtime in order to define and manage virtual machines. |
+| 6274 | 316 | 38 | 14 days ago | [dbmate](https://github.com/amacneil/dbmate)/640 | 🚀 A lightweight, framework-agnostic database migration tool. |
+| 6271 | 1087 | 16 | 4 months ago | [simplebank](https://github.com/techschool/simplebank)/641 | Backend master class: build a simple bank service in Go |
+| 6269 | 487 | 286 | 2 years ago | [octant](https://github.com/vmware-archive/octant)/642 | Highly extensible platform for developers to better understand the complexity of Kubernetes clusters. |
+| 6269 | 587 | 7 | 5 hours ago | [lucky](https://github.com/gdy666/lucky)/643 | 软硬路由公网神器,ipv6/ipv4 端口转发,反向代理,DDNS,WOL,ipv4 stun内网穿透,cron,acme,阿里云盘,ftp,webdav,filebrowser |
+| 6249 | 565 | 933 | 7 months ago | [pachyderm](https://github.com/pachyderm/pachyderm)/644 | Data-Centric Pipelines and Data Versioning |
+| 6240 | 802 | 579 | 10 hours ago | [higress](https://github.com/alibaba/higress)/645 | 🤖 AI Gateway | AI Native API Gateway |
+| 6239 | 967 | 172 | 2 years ago | [telegram-bot-api](https://github.com/go-telegram-bot-api/telegram-bot-api)/646 | Golang bindings for the Telegram Bot API |
+| 6210 | 665 | 18 | 8 months ago | [go-questions](https://github.com/golang-design/go-questions)/647 | 📖 Go 程序员面试笔试宝典 | 从问题切入，串连  Go 语言相关的所有知识，融会贯通。 https://golang.design/go-questions |
+| 6208 | 949 | 21 | a month ago | [bfe](https://github.com/bfenetworks/bfe)/648 | A modern layer 7 load balancer from baidu |
+| 6188 | 405 | 192 | 8 months ago | [rod](https://github.com/go-rod/rod)/649 | A Chrome DevTools Protocol driver for web automation and scraping. |
+| 6183 | 967 | 314 | 8 months ago | [chaosblade](https://github.com/chaosblade-io/chaosblade)/650 | An easy to use and powerful chaos engineering experiment toolkit.（阿里巴巴开源的一款简单易用、功能强大的混沌实验注入工具） |
+| 6182 | 621 | 131 | 2 days ago | [goth](https://github.com/markbates/goth)/651 | Package goth provides a simple, clean, and idiomatic way to write authentication packages for Go web applications. |
+| 6181 | 540 | 160 | 3 hours ago | [cloudquery](https://github.com/cloudquery/cloudquery)/652 | The open source ELT framework powered by Apache Arrow |
+| 6178 | 563 | 167 | 7 months ago | [govalidator](https://github.com/asaskevich/govalidator)/653 | [Go] Package of validators and sanitizers for strings, numerics, slices and structs |
+| 6178 | 1297 | 163 | 4 years ago | [gocron](https://github.com/ouqiang/gocron)/654 | 定时任务管理系统 |
+| 6168 | 172 | 64 | 4 days ago | [soft-serve](https://github.com/charmbracelet/soft-serve)/655 | The mighty, self-hostable Git server for the command line🍦 |
+| 6160 | 3673 | 610 | 17 hours ago | [optimism](https://github.com/ethereum-optimism/optimism)/656 | Optimism is Ethereum, scaled. |
+| 6103 | 765 | 156 | 3 days ago | [nats.go](https://github.com/nats-io/nats.go)/657 | Golang client for NATS, the cloud native messaging system. |
+| 6091 | 476 | 50 | 4 years ago | [riot](https://github.com/go-ego/riot)/658 | Go Open Source, Distributed, Simple and efficient Search Engine; Warning: This is V1 and beta version, because of big memory consume, and the V2 will be rewrite all code. |
+| 6089 | 316 | 339 | 5 months ago | [elvish](https://github.com/elves/elvish)/659 | Powerful scripting language & versatile interactive shell |
+| 6089 | 108 | 32 | 2 years ago | [bit](https://github.com/chriswalz/bit)/660 | Bit is a modern Git CLI |
+| 6068 | 842 | 74 | 7 years ago | [gitrob](https://github.com/michenriksen/gitrob)/661 | Reconnaissance tool for GitHub organizations |
+| 6040 | 1811 | 153 | 8 months ago | [cloud-torrent](https://github.com/jpillora/cloud-torrent)/662 | ☁️ Cloud Torrent: a self-hosted remote torrent client |
+| 6036 | 1221 | 214 | 3 hours ago | [opentelemetry-go](https://github.com/open-telemetry/opentelemetry-go)/663 | OpenTelemetry Go API and SDK |
+| 6019 | 795 | 36 | 12 days ago | [mobile](https://github.com/golang/mobile)/664 | [mirror] Go on Mobile |
+| 6015 | 499 | 25 | 3 years ago | [evio](https://github.com/tidwall/evio)/665 | Fast event-loop networking for Go |
+| 6002 | 680 | 178 | 2 days ago | [opencost](https://github.com/opencost/opencost)/666 | Cost monitoring for Kubernetes workloads and cloud costs |
+| 5991 | 823 | 13 | 12 days ago | [xlsx](https://github.com/tealeg/xlsx)/667 | Go library for reading and writing XLSX files.  |
+| 5989 | 602 | 133 | a month ago | [serf](https://github.com/hashicorp/serf)/668 | Service orchestration and management tool. |
+| 5989 | 327 | 50 | 4 months ago | [popeye](https://github.com/derailed/popeye)/669 | 👀 A Kubernetes cluster resource sanitizer |
+| 5988 | 494 | 74 | 13 days ago | [copier](https://github.com/jinzhu/copier)/670 | Copier for golang, copy value from struct to struct and more |
+| 5974 | 499 | 253 | a month ago | [k3d](https://github.com/k3d-io/k3d)/671 | Little helper to run CNCF's k3s in Docker |
+| 5972 | 339 | 114 | 9 days ago | [spicedb](https://github.com/authzed/spicedb)/672 | Open Source, Google Zanzibar-inspired database for scalably storing and querying fine-grained authorization data |
+| 5970 | 765 | 194 | 2 years ago | [dragonfly-archived](https://github.com/dragonflyoss/dragonfly-archived)/673 | This repository has be archived and moved to the new repository https://github.com/dragonflyoss/Dragonfly2. |
+| 5957 | 197 | 49 | 7 days ago | [huh](https://github.com/charmbracelet/huh)/674 | Build terminal forms and prompts 🤷🏻‍♀️ |
+| 5952 | 631 | 4 | 3 years ago | [1m-go-websockets](https://github.com/eranyanay/1m-go-websockets)/675 | handling 1M websockets connections in Go |
+| 5948 | 375 | 58 | 3 months ago | [LLocalSearch](https://github.com/nilsherzig/LLocalSearch)/676 | LLocalSearch is a completely locally running search aggregator using LLM Agents. The user can ask a question and the system will use a chain of LLMs to find the answer. The user can see the progress of the agents and the final answer. No OpenAI or Google API keys are needed. |
+| 5943 | 632 | 83 | 25 days ago | [go-elasticsearch](https://github.com/elastic/go-elasticsearch)/677 | The official Go client for Elasticsearch |
+| 5933 | 574 | 30 | a day ago | [goa](https://github.com/goadesign/goa)/678 | Design-first Go framework that generates API code, documentation, and clients. Define once in an elegant DSL, deploy as HTTP and gRPC services with zero drift between code and docs. |
+| 5926 | 282 | 64 | 2 years ago | [go-flutter](https://github.com/go-flutter-desktop/go-flutter)/679 | Flutter on Windows, MacOS and Linux - based on Flutter Embedding, Go and GLFW. |
+| 5922 | 235 | 19 | a month ago | [faktory](https://github.com/contribsys/faktory)/680 | Language-agnostic persistent background job server |
+| 5915 | 723 | 454 | 2 years ago | [scope](https://github.com/weaveworks/scope)/681 | Monitoring, visualisation & management for Docker & Kubernetes |
+| 5904 | 482 | 134 | 7 months ago | [imaginary](https://github.com/h2non/imaginary)/682 | Fast, simple, scalable, Docker-ready HTTP microservice for high-level image processing |
+| 5881 | 1122 | 38 | 1 year, 8 months ago | [go-gin-api](https://github.com/xinliangnote/go-gin-api)/683 | 基于 Gin 进行模块化设计的 API 框架，封装了常用功能，使用简单，致力于进行快速的业务研发。比如，支持 cors 跨域、jwt 签名验证、zap 日志收集、panic 异常捕获、trace 链路追踪、prometheus 监控指标、swagger 文档生成、viper 配置文件解析、gorm 数据库组件、gormgen 代码生成工具、graphql 查询语言、errno 统一定义错误码、gRPC 的使用、cron 定时任务 等等。 |
+| 5862 | 2117 | 103 | 11 hours ago | [kube-state-metrics](https://github.com/kubernetes/kube-state-metrics)/684 | Add-on agent to generate and expose cluster-level metrics. |
+| 5858 | 1111 | 146 | a month ago | [cni](https://github.com/containernetworking/cni)/685 | Container Network Interface - networking for Linux containers |
+| 5857 | 409 | 162 | 2 years ago | [fn](https://github.com/fnproject/fn)/686 | The container native, cloud agnostic serverless platform. |
+| 5853 | 941 | 20 | 17 days ago | [osmedeus](https://github.com/j3ssie/osmedeus)/687 | A Workflow Engine for Offensive Security |
+| 5851 | 311 | 51 | a month ago | [ferret](https://github.com/MontFerret/ferret)/688 | Declarative web scraping |
+| 5849 | 493 | 7 | 9 hours ago | [easegress](https://github.com/easegress-io/easegress)/689 | A Cloud Native traffic orchestration system |
+| 5848 | 366 | 15 | 1 year, 6 months ago | [goproxy](https://github.com/goproxyio/goproxy)/690 | A global proxy for Go modules. |
+| 5847 | 698 | 14 | 1 year, 8 months ago | [scan4all](https://github.com/GhostTroops/scan4all)/691 | Official repository  vuls Scan: 15000+PoCs; 23 kinds of application password crack; 7000+Web fingerprints; 146 protocols and 90000+ rules Port scanning; Fuzz, HW, awesome BugBounty( ͡° ͜ʖ ͡°)... |
+| 5842 | 532 | 32 | 2 years ago | [wild-workouts-go-ddd-exam](https://github.com/ThreeDotsLabs/wild-workouts-go-ddd-example)/692 | Go DDD example application. Complete project to show how to apply DDD, Clean Architecture, and CQRS by practical refactoring. |
+| 5838 | 903 | 106 | 6 years ago | [aquatone](https://github.com/michenriksen/aquatone)/693 | A Tool for Domain Flyovers |
+| 5834 | 652 | 66 | 3 days ago | [torrent](https://github.com/anacrolix/torrent)/694 | Full-featured BitTorrent client package and utilities |
+| 5827 | 2103 | 26 | 5 months ago | [tendermint](https://github.com/tendermint/tendermint)/695 | ⟁ Tendermint Core (BFT Consensus) in Go |
+| 5827 | 404 | 47 | 2 years ago | [ethr](https://github.com/microsoft/ethr)/696 | Ethr is a Comprehensive Network Measurement Tool for TCP, UDP & ICMP. |
+| 5827 | 452 | 112 | 1 year, 10 months ago | [gorgonia](https://github.com/gorgonia/gorgonia)/697 | Gorgonia is a library that helps facilitate machine learning in Go. |
+| 5821 | 1191 | 179 | 4 days ago | [serving](https://github.com/knative/serving)/698 | Kubernetes-based, scale-to-zero, request-driven compute |
+| 5807 | 398 | 46 | 9 months ago | [uuid](https://github.com/google/uuid)/699 | Go package for UUIDs based on RFC 4122 and DCE 1.1: Authentication and Security Services. |
+| 5795 | 1321 | 467 | 19 days ago | [syzkaller](https://github.com/google/syzkaller)/700 | syzkaller is an unsupervised coverage-guided kernel fuzzer |
+| 5791 | 727 | 0 | 10 months ago | [aws-nuke](https://github.com/rebuy-de/aws-nuke)/701 | Nuke a whole AWS account and delete all its resources. |
+| 5781 | 850 | 0 | 10 months ago | [go-socket.io](https://github.com/googollee/go-socket.io)/702 | socket.io library for golang, a realtime application framework. |
+| 5780 | 484 | 81 | 3 months ago | [goss](https://github.com/goss-org/goss)/703 | Quick and Easy server testing/validation |
+| 5779 | 299 | 16 | 3 months ago | [alda](https://github.com/alda-lang/alda)/704 | A music programming language for musicians. :notes: |
+| 5776 | 1525 | 2 | 3 years ago | [docker-ce](https://github.com/docker-archive/docker-ce)/705 | :warning: This repository is deprecated and will be archived (Docker CE itself is NOT deprecated) see the https://github.com/docker/docker-ce/blob/master/README.md :warning: |
+| 5768 | 567 | 167 | a month ago | [tdl](https://github.com/iyear/tdl)/706 | 📥 A Telegram toolkit written in Golang |
+| 5762 | 1225 | 108 | 7 hours ago | [client_golang](https://github.com/prometheus/client_golang)/707 | Prometheus instrumentation library for Go applications |
+| 5758 | 388 | 35 | 5 years ago | [ponzu](https://github.com/ponzu-cms/ponzu)/708 | Headless CMS with automatic JSON API. Featuring auto-HTTPS from Let's Encrypt, HTTP/2 Server Push, and flexible server framework written in Go. |
+| 5756 | 421 | 51 | 5 months ago | [ssh-chat](https://github.com/shazow/ssh-chat)/709 | Chat over SSH. |
+| 5755 | 830 | 61 | 3 days ago | [rainbond](https://github.com/goodrain/rainbond)/710 | A container platform that needs no Kubernetes learning, Build, deploy, assemble, and manage apps on Kubernetes, no K8s expertise needed, all in a graphical platform. |
+| 5749 | 415 | 119 | 11 days ago | [pg](https://github.com/go-pg/pg)/711 | Golang ORM with focus on PostgreSQL features and performance |
+| 5746 | 1073 | 0 | 5 years ago | [classicswarm](https://github.com/docker-archive/classicswarm)/712 | Swarm Classic: a container clustering system. Not to be confused with Docker Swarm which is at https://github.com/docker/swarmkit |
+| 5725 | 214 | 44 | 5 years ago | [sshcode](https://github.com/coder/sshcode)/713 | Run VS Code on any server over SSH. |
+| 5713 | 1711 | 661 | 3 hours ago | [opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector)/714 | OpenTelemetry Collector |
+| 5712 | 1054 | 208 | 4 hours ago | [external-secrets](https://github.com/external-secrets/external-secrets)/715 | External Secrets Operator reads information from a third-party service like AWS Secrets Manager and automatically injects the values as Kubernetes Secrets. |
+| 5709 | 269 | 12 | 13 days ago | [env](https://github.com/caarlos0/env)/716 | A simple, zero-dependencies library to parse environment variables into structs |
+| 5706 | 936 | 419 | 6 months ago | [orchestrator](https://github.com/openark/orchestrator)/717 | MySQL replication topology management and HA |
+| 5685 | 810 | 235 | 2 years ago | [protobuf](https://github.com/gogo/protobuf)/718 | [Deprecated] Protocol Buffers for Go with Gadgets |
+| 5680 | 1029 | 43 | 12 days ago | [oauth2](https://github.com/golang/oauth2)/719 | Go OAuth2 |
+| 5677 | 1816 | 30 | 3 days ago | [podinfo](https://github.com/stefanprodan/podinfo)/720 | Go microservice template for Kubernetes |
+| 5672 | 510 | 17 | 4 months ago | [seesaw](https://github.com/google/seesaw)/721 | Seesaw v2 is a Linux Virtual Server (LVS) based load balancing platform. |
+| 5667 | 666 | 229 | 8 months ago | [dendrite](https://github.com/matrix-org/dendrite)/722 | Dendrite is a second-generation Matrix homeserver written in Go! |
+| 5655 | 828 | 253 | 3 days ago | [cortex](https://github.com/cortexproject/cortex)/723 | A horizontally scalable, highly available, multi-tenant, long term Prometheus. |
+| 5651 | 487 | 89 | 10 hours ago | [go-plugin](https://github.com/hashicorp/go-plugin)/724 | Golang plugin system over RPC. |
+| 5649 | 290 | 132 | 5 months ago | [maddy](https://github.com/foxcpp/maddy)/725 | ✉️ Composable all-in-one mail server. |
+| 5639 | 400 | 72 | 12 days ago | [grpcui](https://github.com/fullstorydev/grpcui)/726 | An interactive web UI for gRPC, along the lines of postman |
+| 5632 | 327 | 956 | 3 days ago | [cue](https://github.com/cue-lang/cue)/727 | The home of the CUE language! Validate and define text-based and dynamic configuration |
+| 5613 | 552 | 2 | 2 years ago | [pspy](https://github.com/DominicBreuker/pspy)/728 | Monitor linux processes without root permissions |
+| 5606 | 1557 | 194 | 1 year, 11 months ago | [trojan](https://github.com/Jrohy/trojan)/729 | trojan多用户管理部署程序, 支持web页面管理 |
+| 5598 | 4227 | 10 | 12 days ago | [docker-development-youtub](https://github.com/marcel-dempers/docker-development-youtube-series)/730 | None |
+| 5594 | 527 | 12 | 1 year, 11 months ago | [nes](https://github.com/fogleman/nes)/731 | NES emulator written in Go. |
+| 5594 | 944 | 88 | a month ago | [feishu-openai](https://github.com/ConnectAI-E/feishu-openai)/732 | 🎒 飞书  ×（GPT-4 + GPT-4V + DALL·E-3 + Whisper）=  飞一般的工作体验  🚀 语音对话、角色扮演、多话题讨论、图片创作、表格分析、文档导出 🚀 |
+| 5592 | 1591 | 66 | a month ago | [bk-cmdb](https://github.com/TencentBlueKing/bk-cmdb)/733 | 蓝鲸智云配置平台(BlueKing CMDB) |
+| 5584 | 600 | 218 | 4 years ago | [blackfriday](https://github.com/russross/blackfriday)/734 | Blackfriday: a markdown processor for Go |
+| 5580 | 627 | 152 | 4 days ago | [gost](https://github.com/go-gost/gost)/735 | GO Simple Tunnel - a simple tunnel written in golang |
+| 5572 | 242 | 70 | 9 hours ago | [blocky](https://github.com/0xERR0R/blocky)/736 | Fast and lightweight DNS proxy as ad-blocker for local network with many features |
+| 5570 | 638 | 223 | a month ago | [hcl](https://github.com/hashicorp/hcl)/737 | HCL is the HashiCorp configuration language. |
+| 5564 | 463 | 33 | 4 years ago | [imaging](https://github.com/disintegration/imaging)/738 | Imaging is a simple image processing package for Go |
+| 5562 | 552 | 114 | 7 days ago | [nuclio](https://github.com/nuclio/nuclio)/739 | High-Performance Serverless event and data processing platform |
+| 5561 | 1290 | 363 | 11 days ago | [actions-runner-controller](https://github.com/actions/actions-runner-controller)/740 | Kubernetes controller for GitHub Actions self-hosted runners |
+| 5553 | 259 | 79 | 6 hours ago | [permify](https://github.com/Permify/permify)/741 | An open-source authorization as a service inspired by Google Zanzibar, designed to build and manage fine-grained and scalable authorization systems for any application. |
+| 5549 | 290 | 26 | a day ago | [wazero](https://github.com/tetratelabs/wazero)/742 | wazero: the zero dependency WebAssembly runtime for Go developers |
+| 5549 | 436 | 69 | 3 years ago | [jsonparser](https://github.com/buger/jsonparser)/743 | One of the fastest alternative JSON parser for Go that does not require schema |
+| 5537 | 864 | 199 | a month ago | [discordgo](https://github.com/bwmarrin/discordgo)/744 |  (Golang) Go bindings for Discord |
+| 5535 | 618 | 188 | 2 days ago | [boulder](https://github.com/letsencrypt/boulder)/745 | An ACME-based certificate authority, written in Go.  |
+| 5523 | 451 | 79 | 7 years ago | [godep](https://github.com/tools/godep)/746 | dependency tool for go |
+| 5500 | 344 | 323 | 3 months ago | [duplicacy](https://github.com/gilbertchen/duplicacy)/747 | A new generation cloud backup tool  |
+| 5485 | 1106 | 89 | 4 hours ago | [cri-o](https://github.com/cri-o/cri-o)/748 | Open Container Initiative-based implementation of Kubernetes Container Runtime Interface |
+| 5482 | 653 | 8 | 10 months ago | [go-ast-book](https://github.com/chai2010/go-ast-book)/749 | :books: 《Go语言定制指南》(原名：Go语法树入门/开源免费图书/Go语言进阶/掌握抽象语法树/Go语言AST) |
+| 5476 | 106 | 74 | 13 days ago | [pgroll](https://github.com/xataio/pgroll)/750 | PostgreSQL zero-downtime migrations made easy |
+| 5472 | 292 | 35 | 21 days ago | [ticker](https://github.com/achannarasappa/ticker)/751 | Track stocks, crypto, and derivatives prices and positions in real time from your terminal |
+| 5461 | 511 | 311 | 3 days ago | [pebble](https://github.com/cockroachdb/pebble)/752 | RocksDB/LevelDB inspired key-value database in Go |
+| 5446 | 456 | 63 | 4 months ago | [wechatDataBackup](https://github.com/git-jiadong/wechatDataBackup)/753 | 一键导出PC微信聊天记录工具 |
+| 5444 | 1332 | 25 | 2 years ago | [leaf](https://github.com/name5566/leaf)/754 | A game server framework in Go (golang) |
+| 5439 | 600 | 3 | 7 days ago | [k8s-tutorials](https://github.com/guangzhengli/k8s-tutorials)/755 | k8s tutorials | k8s 教程 |
+| 5439 | 650 | 2679 | 2 days ago | [fleet](https://github.com/fleetdm/fleet)/756 | Open device management |
+| 5432 | 610 | 22 | 1 year, 11 months ago | [mosint](https://github.com/alpkeskin/mosint)/757 | An automated e-mail OSINT tool |
+| 5415 | 1005 | 138 | 7 months ago | [openwechat](https://github.com/eatmoreapple/openwechat)/758 | golang微信SDK |
+| 5410 | 2043 | 825 | 5 hours ago | [cli](https://github.com/docker/cli)/759 | The Docker CLI |
+| 5406 | 150 | 7 | 2 months ago | [gore](https://github.com/x-motemen/gore)/760 |   Yet another Go REPL that works nicely. Featured with line editing, code completion, and more. |
+| 5403 | 533 | 292 | 2 years ago | [goofys](https://github.com/kahing/goofys)/761 | a high-performance, POSIX-ish Amazon S3 file system written in Go |
+| 5400 | 454 | 348 | 15 hours ago | [woodpecker](https://github.com/woodpecker-ci/woodpecker)/762 | Woodpecker is a simple, yet powerful CI/CD engine with great extensibility. |
+| 5398 | 366 | 114 | 4 years ago | [go-prompt](https://github.com/c-bata/go-prompt)/763 | Building powerful interactive prompts in Go, inspired by python-prompt-toolkit. |
+| 5396 | 379 | 28 | 4 days ago | [tflint](https://github.com/terraform-linters/tflint)/764 | A Pluggable Terraform Linter |
+| 5389 | 613 | 19 | 6 days ago | [naabu](https://github.com/projectdiscovery/naabu)/765 | A fast port scanner written in go with a focus on reliability and simplicity. Designed to be used in combination with other tools for attack surface discovery in bug bounties and pentests |
+| 5380 | 926 | 42 | 7 months ago | [interview-go](https://github.com/lifei6671/interview-go)/766 | golang面试题集合 |
+| 5376 | 576 | 18 | 13 days ago | [go-backend-clean-architec](https://github.com/amitshekhariitbhu/go-backend-clean-architecture)/767 | A Go (Golang) Backend Clean Architecture project with Gin, MongoDB, JWT Authentication Middleware, Test, and Docker. |
+| 5358 | 844 | 20 | 4 months ago | [merlin](https://github.com/Ne0nd0g/merlin)/768 | Merlin is a cross-platform post-exploitation HTTP/2 Command & Control  server and agent written in golang. |
+| 5358 | 970 | 148 | 8 years ago | [battery-historian](https://github.com/google/battery-historian)/769 | Battery Historian is a tool to analyze battery consumers using Android "bugreport" files. |
+| 5343 | 694 | 60 | 4 months ago | [qor](https://github.com/qor/qor)/770 | QOR is a set of libraries written in Go that abstracts common features needed for business applications, CMSs, and E-commerce systems. |
+| 5318 | 430 | 164 | 5 hours ago | [k0s](https://github.com/k0sproject/k0s)/771 | k0s - The Zero Friction Kubernetes |
+| 5305 | 307 | 25 | 19 days ago | [certmagic](https://github.com/caddyserver/certmagic)/772 | Automatic HTTPS for any Go program: fully-managed TLS certificate issuance and renewal |
+| 5304 | 548 | 57 | 8 hours ago | [protoactor-go](https://github.com/asynkron/protoactor-go)/773 | Proto Actor - Ultra fast distributed actors for Go, C# and Java/Kotlin |
+| 5304 | 393 | 59 | a month ago | [envconfig](https://github.com/kelseyhightower/envconfig)/774 | Golang library for managing configuration data from environment variables |
+| 5297 | 167 | 39 | 1 year, 1 month ago | [darwinkit](https://github.com/progrium/darwinkit)/775 | Native Mac APIs for Go. Previously known as MacDriver |
+| 5279 | 398 | 43 | 1 year, 4 months ago | [freecache](https://github.com/coocood/freecache)/776 | A cache library for Go with zero GC overhead. |
+| 5272 | 304 | 68 | a day ago | [revive](https://github.com/mgechev/revive)/777 | 🔥 ~6x faster, stricter, configurable, extensible, and beautiful drop-in replacement for golint |
+| 5248 | 144 | 33 | 2 years ago | [git-appraise](https://github.com/google/git-appraise)/778 | Distributed code review system for Git repos |
+| 5236 | 612 | 41 | 2 years ago | [go-daily-lib](https://github.com/darjun/go-daily-lib)/779 | Go 每日一库 |
+| 5233 | 244 | 55 | 3 years ago | [gaia](https://github.com/gaia-pipeline/gaia)/780 | Build powerful pipelines in any programming language. |
+| 5226 | 560 | 55 | a month ago | [dragonboat](https://github.com/lni/dragonboat)/781 | A feature complete and high performance multi-group Raft library in Go.   |
+| 5221 | 1133 | 165 | 24 days ago | [blackbox_exporter](https://github.com/prometheus/blackbox_exporter)/782 | Blackbox prober exporter |
+| 5221 | 633 | 100 | 2 years ago | [lumberjack](https://github.com/natefinch/lumberjack)/783 | lumberjack is a log rolling package for Go |
+| 5219 | 671 | 236 | 19 days ago | [cubefs](https://github.com/cubefs/cubefs)/784 | cloud-native distributed storage |
+| 5217 | 208 | 66 | 2 months ago | [pterm](https://github.com/pterm/pterm)/785 | ✨ #PTerm is a modern Go module to easily beautify console output. Featuring charts, progressbars, tables, trees, text input, select menus and much more 🚀 It's completely configurable and 100% cross-platform compatible. |
+| 5207 | 855 | 25 | 7 days ago | [gopay](https://github.com/go-pay/gopay)/786 | 微信、支付宝、通联支付、拉卡拉、PayPal、Apple 的Go版本SDK。【极简、易用的聚合支付SDK】 |
+| 5205 | 407 | 99 | a month ago | [remark42](https://github.com/umputun/remark42)/787 | comment engine |
+| 5203 | 712 | 6 | 1 year, 10 months ago | [Go42](https://github.com/ffhelicopter/Go42)/788 | 《Go语言四十二章经》详细讲述Go语言规范与语法细节及开发中常见的误区，通过研读标准库等经典代码设计模式，启发读者深刻理解Go语言的核心思维，进入Go语言开发的更高阶段。 |
+| 5201 | 1067 | 42 | 11 months ago | [KillWxapkg](https://github.com/Ackites/KillWxapkg)/789 | 自动化反编译微信小程序，小程序安全评估工具，发现小程序安全问题，自动解密，解包，可还原工程目录，支持Hook，小程序修改 |
+| 5195 | 337 | 5 | 12 days ago | [compress](https://github.com/klauspost/compress)/790 | Optimized Go Compression Packages |
+| 5187 | 997 | 85 | 4 hours ago | [evcc](https://github.com/evcc-io/evcc)/791 | solar charging ☀️🚘 |
+| 5185 | 384 | 18 | 1 year, 2 months ago | [Go-SCP](https://github.com/OWASP/Go-SCP)/792 | Golang Secure Coding Practices guide |
+| 5176 | 514 | 38 | 4 years ago | [deej](https://github.com/omriharel/deej)/793 | Set app volumes with real sliders! deej is an Arduino & Go project to let you build your own hardware mixer for Windows and Linux |
+| 5174 | 704 | 251 | 3 years ago | [sqlflow](https://github.com/sql-machine-learning/sqlflow)/794 | Brings SQL and AI together. |
+| 5172 | 540 | 13 | 19 days ago | [tsuru](https://github.com/tsuru/tsuru)/795 | Open source and extensible Platform as a Service (PaaS). |
+| 5169 | 519 | 7 | a month ago | [lancet](https://github.com/duke-git/lancet)/796 | A comprehensive, efficient, and reusable util function library of Go. |
+| 5169 | 220 | 23 | 10 months ago | [ladder](https://github.com/everywall/ladder)/797 | Selfhosted alternative to 12ft.io. and 1ft.io bypass paywalls with a proxy ladder and remove CORS headers from any URL |
+| 5157 | 615 | 265 | 4 days ago | [cosign](https://github.com/sigstore/cosign)/798 | Code signing and transparency for containers and binaries |
+| 5151 | 194 | 22 | 1 year, 10 months ago | [ksuid](https://github.com/segmentio/ksuid)/799 | K-Sortable Globally Unique IDs |
+| 5148 | 159 | 151 | 4 days ago | [mox](https://github.com/mjl-/mox)/800 | modern full-featured open source secure mail server for low-maintenance self-hosted email |
+| 5147 | 229 | 17 | 5 months ago | [go-diagrams](https://github.com/blushft/go-diagrams)/801 | Create beautiful system diagrams with Go |
+| 5145 | 766 | 355 | 4 months ago | [flagger](https://github.com/fluxcd/flagger)/802 | Progressive delivery Kubernetes operator (Canary, A/B Testing and Blue/Green deployments) |
+| 5136 | 718 | 134 | 8 hours ago | [kubeapps](https://github.com/vmware-tanzu/kubeapps)/803 | A web-based UI for deploying and managing applications in Kubernetes clusters |
+| 5134 | 287 | 13 | 6 days ago | [gofakeit](https://github.com/brianvoe/gofakeit)/804 | Random fake data generator written in go |
+| 5129 | 532 | 281 | a month ago | [terrascan](https://github.com/tenable/terrascan)/805 | Detect compliance and security violations across Infrastructure as Code to mitigate risk before provisioning cloud native infrastructure. |
+| 5128 | 327 | 69 | 6 months ago | [wireproxy](https://github.com/whyvl/wireproxy)/806 | Wireguard client that exposes itself as a socks5 proxy |
+| 5116 | 257 | 2 | 5 days ago | [carbon](https://github.com/dromara/carbon)/807 | A simple, semantic and developer-friendly  time  package for golang |
+| 5111 | 1458 | 108 | 2 days ago | [eksctl](https://github.com/eksctl-io/eksctl)/808 | The official CLI for Amazon EKS |
+| 5108 | 550 | 718 | 5 days ago | [devtron](https://github.com/devtron-labs/devtron)/809 | The only Kubernetes dashboard you need |
+| 5105 | 421 | 56 | a month ago | [dockerize](https://github.com/jwilder/dockerize)/810 | Utility to simplify running applications in docker containers |
+| 5102 | 238 | 31 | 14 days ago | [goatcounter](https://github.com/arp242/goatcounter)/811 | Easy web analytics. No tracking of personal data. |
+| 5101 | 683 | 2 | 11 days ago | [go-restful](https://github.com/emicklei/go-restful)/812 | package for building REST-style Web Services using Go |
+| 5100 | 344 | 63 | 4 years ago | [gotests](https://github.com/cweill/gotests)/813 | Automatically generate Go test boilerplate from your source code. |
+| 5097 | 365 | 58 | 5 hours ago | [keto](https://github.com/ory/keto)/814 | The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven "Zanzibar" approach. Supports ACL, RBAC, and more. Written in Go, cloud native, headless, API-first. Available as a service on Ory Network and for self-hosters. |
+| 5095 | 1216 | 243 | 6 years ago | [oauth2_proxy](https://github.com/bitly/oauth2_proxy)/815 | A reverse proxy that provides authentication with Google, Github or other provider |
+| 5087 | 1113 | 97 | 7 days ago | [wechat](https://github.com/silenceper/wechat)/816 | WeChat SDK for Go （微信SDK：简单、易用） |
+| 5082 | 147 | 12 | 6 days ago | [tinyauth](https://github.com/steveiliop56/tinyauth)/817 | The simplest way to protect your apps with a login screen. |
+| 5076 | 910 | 14 | 2 months ago | [Modlishka](https://github.com/drk1wi/Modlishka)/818 | Modlishka. Reverse Proxy.   |
+| 5073 | 369 | 86 | 5 years ago | [find](https://github.com/schollz/find)/819 | High-precision indoor positioning framework for most wifi-enabled devices. |
+| 5065 | 208 | 50 | 1 year, 3 months ago | [octosql](https://github.com/cube2222/octosql)/820 | OctoSQL is a query tool that allows you to join, analyse and transform data from multiple databases and file formats using SQL. |
+| 5045 | 345 | 44 | 5 years ago | [prototool](https://github.com/uber/prototool)/821 | Your Swiss Army Knife for Protocol Buffers |
+| 5039 | 342 | 56 | 7 months ago | [RxGo](https://github.com/ReactiveX/RxGo)/822 | Reactive Extensions for the Go language. |
+| 5035 | 739 | 57 | 6 days ago | [descheduler](https://github.com/kubernetes-sigs/descheduler)/823 | Descheduler for Kubernetes |
+| 5029 | 335 | 13 | 3 hours ago | [mercure](https://github.com/dunglas/mercure)/824 | 🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications |
+| 5027 | 565 | 387 | 13 days ago | [scorecard](https://github.com/ossf/scorecard)/825 | OpenSSF Scorecard - Security health metrics for Open Source |
+| 5026 | 25246 | 65 | 5 hours ago | [assets](https://github.com/trustwallet/assets)/826 | A comprehensive, up-to-date collection of information about several thousands (!) of crypto tokens. |
+| 5003 | 821 | 92 | 7 days ago | [kruise](https://github.com/openkruise/kruise)/827 | Automated management of large-scale applications on Kubernetes (incubating project under CNCF) |
+| 5003 | 658 | 66 | 2 years ago | [gocode](https://github.com/nsf/gocode)/828 | An autocompletion daemon for the Go programming language |
+| 4996 | 990 | 671 | 4 hours ago | [karmada](https://github.com/karmada-io/karmada)/829 | Open, Multi-Cloud, Multi-Cluster Kubernetes Orchestration |
+| 4994 | 365 | 60 | 4 years ago | [jocko](https://github.com/travisjeffery/jocko)/830 | Kafka implemented in Golang with built-in coordination (No ZK dep, single binary install, Cloud Native) |
+| 4985 | 617 | 36 | 2 years ago | [video-srt-windows](https://github.com/wxbool/video-srt-windows)/831 | 这是一个可以识别视频语音自动生成字幕SRT文件的开源 Windows-GUI 软件工具。 |
+| 4985 | 894 | 47 | 1 year, 1 month ago | [KubeOperator](https://github.com/KubeOperator/KubeOperator)/832 | KubeOperator 是一个开源的轻量级 Kubernetes 发行版，专注于帮助企业规划、部署和运营生产级别的 K8s 集群。 |
+| 4979 | 260 | 119 | 6 years ago | [awless](https://github.com/wallix/awless)/833 | A Mighty CLI for AWS |
+| 4963 | 172 | 109 | 4 months ago | [vugu](https://github.com/vugu/vugu)/834 | Vugu: A modern UI library for Go+WebAssembly (experimental) |
+| 4954 | 769 | 4 | 11 days ago | [geoip](https://github.com/Loyalsoldier/geoip)/835 | 🌚 🌍 🌝 GeoIP 规则文件加强版，支持自行定制 V2Ray dat 格式文件 geoip.dat、MaxMind mmdb 格式文件、sing-box SRS 格式文件、mihomo MRS 格式文件、Clash ruleset、Surge ruleset 等。Enhanced edition of GeoIP files for V2Ray, Xray-core, sing-box, Clash, mihomo, Shadowrocket, Quantumult X, Surge, hysteria, Trojan-Go, Leaf, Nginx, etc. |
+| 4949 | 309 | 39 | 17 days ago | [garble](https://github.com/burrowers/garble)/836 | Obfuscate Go builds |
+| 4941 | 606 | 197 | 15 days ago | [bililive-go](https://github.com/bililive-go/bililive-go)/837 | 一个直播录制工具 |
+| 4934 | 159 | 16 | 9 months ago | [goleak](https://github.com/uber-go/goleak)/838 | Goroutine leak detector |
+| 4934 | 618 | 94 | 2 years ago | [amqp](https://github.com/streadway/amqp)/839 | Go client for AMQP 0.9.1 |
+| 4933 | 788 | 5 | 7 years ago | [freegeoip](https://github.com/fiorix/freegeoip)/840 | IP geolocation web server |
+| 4927 | 171 | 78 | a month ago | [vale](https://github.com/errata-ai/vale)/841 | :pencil: A markup-aware linter for prose built with speed and extensibility in mind. |
+| 4924 | 374 | 46 | 6 months ago | [WindowsSpyBlocker](https://github.com/crazy-max/WindowsSpyBlocker)/842 | Block spying and tracking on Windows |
+| 4922 | 275 | 8 | 2 years ago | [go-funk](https://github.com/thoas/go-funk)/843 | A modern Go utility library which provides helpers (map, find, contains, filter, ...) |
+| 4919 | 390 | 122 | 5 years ago | [govendor](https://github.com/kardianos/govendor)/844 | Use Go Modules. |
+| 4916 | 537 | 6 | a month ago | [seek-tune](https://github.com/cgzirim/seek-tune)/845 | An implementation of Shazam's song recognition algorithm. |
+| 4909 | 329 | 28 | 2 days ago | [tcell](https://github.com/gdamore/tcell)/846 | Tcell is an alternate terminal package, similar in some ways to termbox, but better in others. |
+| 4907 | 422 | 9 | 7 years ago | [grace](https://github.com/facebookarchive/grace)/847 | Graceful restart & zero downtime deploy for Go servers. |
+| 4901 | 599 | 43 | 6 years ago | [go.uuid](https://github.com/satori/go.uuid)/848 | UUID package for Go |
+| 4895 | 1181 | 393 | 4 days ago | [volcano](https://github.com/volcano-sh/volcano)/849 | A Cloud Native Batch System (Project under CNCF) |
+| 4893 | 534 | 226 | 5 years ago | [go-git](https://github.com/src-d/go-git)/850 | Project has been moved to: https://github.com/go-git/go-git |
+| 4891 | 341 | 54 | 1 year, 6 months ago | [go-astilectron](https://github.com/asticode/go-astilectron)/851 | Build cross platform GUI apps with GO and HTML/JS/CSS (powered by Electron) |
+| 4891 | 239 | 25 | 3 months ago | [pet](https://github.com/knqyf263/pet)/852 | Simple command-line snippet manager |
+| 4870 | 891 | 8 | 7 months ago | [go-zero-looklook](https://github.com/Mikaelemmmm/go-zero-looklook)/853 | 🔥基于go-zero(go zero) 微服务全技术栈开发最佳实践项目。Develop best practice projects based on the full technology stack of go zero (go zero) microservices. |
+| 4858 | 867 | 501 | 6 years ago | [firefly-proxy](https://github.com/yinghuocho/firefly-proxy)/854 | A proxy software to help circumventing the Great Firewall. |
+| 4851 | 649 | 4 | 13 days ago | [rosedb](https://github.com/rosedblabs/rosedb)/855 | Lightweight, fast and reliable key/value storage engine based on Bitcask. |
+| 4851 | 358 | 121 | 10 days ago | [writefreely](https://github.com/writefreely/writefreely)/856 | A clean, Markdown-based publishing platform made for writers. Write together and build a community. |
+| 4849 | 133 | 18 | 1 year, 11 months ago | [horcrux](https://github.com/jesseduffield/horcrux)/857 | Split your file into encrypted fragments so that you don't need to remember a passcode |
+| 4842 | 464 | 234 | a day ago | [m3](https://github.com/m3db/m3)/858 | M3 monorepo - Distributed TSDB, Aggregator and Query Engine, Prometheus Sidecar, Graphite Compatible, Metrics Platform |
+| 4839 | 266 | 10 | 9 months ago | [weaver](https://github.com/ServiceWeaver/weaver)/859 | Programming framework for writing and deploying cloud applications. |
+| 4839 | 529 | 8 | 8 months ago | [hakrawler](https://github.com/hakluke/hakrawler)/860 | Simple, fast web crawler designed for easy, quick discovery of endpoints and assets within a web application |
+| 4836 | 277 | 58 | 10 months ago | [go-fuzz](https://github.com/dvyukov/go-fuzz)/861 | Randomized testing for Go |
+| 4836 | 388 | 430 | 5 hours ago | [lakeFS](https://github.com/treeverse/lakeFS)/862 | lakeFS - Data version control for your data lake | Git for data |
+| 4834 | 175 | 5 | 1 year, 4 months ago | [ulid](https://github.com/oklog/ulid)/863 | Universally Unique Lexicographically Sortable Identifier (ULID) in Go |
+| 4833 | 1036 | 681 | 6 days ago | [postgres-operator](https://github.com/zalando/postgres-operator)/864 | Postgres operator creates and manages PostgreSQL clusters running in Kubernetes |
+| 4830 | 963 | 73 | 4 days ago | [dubbo-go](https://github.com/apache/dubbo-go)/865 | Go Implementation For Apache Dubbo . |
+| 4826 | 1174 | 107 | 5 days ago | [slack](https://github.com/slack-go/slack)/866 | Slack API in Go |
+| 4821 | 1032 | 143 | 8 days ago | [go-mysql](https://github.com/go-mysql-org/go-mysql)/867 | a powerful mysql toolset with Go |
+| 4815 | 1985 | 159 | 5 hours ago | [kubernetes-ingress](https://github.com/nginx/kubernetes-ingress)/868 | NGINX and  NGINX Plus Ingress Controllers for Kubernetes |
+| 4813 | 787 | 210 | a month ago | [consul-template](https://github.com/hashicorp/consul-template)/869 | Template rendering, notifier, and supervisor for @HashiCorp Consul and Vault data. |
+| 4813 | 1041 | 2 | 28 days ago | [gopl-zh.github.com](https://github.com/gopl-zh/gopl-zh.github.com)/870 | :books: Go语言圣经中文版 🇨🇳 |
+| 4811 | 4843 | 3475 | 2 days ago | [terraform-provider-azurer](https://github.com/hashicorp/terraform-provider-azurerm)/871 | Terraform provider for Azure Resource Manager |
+| 4809 | 734 | 448 | 11 days ago | [litmus](https://github.com/litmuschaos/litmus)/872 | Litmus helps  SREs and developers practice chaos engineering in a Cloud-native way. Chaos experiments are published at the ChaosHub  (https://hub.litmuschaos.io). Community notes is at https://hackmd.io/a4Zu_sH4TZGeih-xCimi3Q |
+| 4801 | 581 | 203 | 1 year, 7 months ago | [wireguard-ui](https://github.com/ngoduykhanh/wireguard-ui)/873 | Wireguard web interface |
+| 4790 | 535 | 21 | 2 months ago | [toml](https://github.com/BurntSushi/toml)/874 | TOML parser for Golang with reflection. |
+| 4780 | 450 | 86 | 7 months ago | [easyjson](https://github.com/mailru/easyjson)/875 | Fast JSON serializer for golang. |
+| 4770 | 446 | 151 | 1 year, 11 months ago | [stolon](https://github.com/sorintlab/stolon)/876 | PostgreSQL cloud native High Availability and more. |
+| 4768 | 607 | 27 | 8 hours ago | [coze-loop](https://github.com/coze-dev/coze-loop)/877 | Next-generation AI Agent Optimization Platform: Cozeloop addresses challenges in AI agent development by providing full-lifecycle management capabilities from development, debugging, and evaluation to monitoring.   |
+| 4765 | 297 | 33 | 11 months ago | [buntdb](https://github.com/tidwall/buntdb)/878 | BuntDB is an embeddable, in-memory key/value database for Go with custom indexing and geospatial support |
+| 4764 | 523 | 53 | 10 hours ago | [golang-lru](https://github.com/hashicorp/golang-lru)/879 | Golang LRU cache |
+| 4753 | 445 | 158 | 9 hours ago | [cds](https://github.com/ovh/cds)/880 | Enterprise-Grade Continuous Delivery & DevOps Automation Open Source Platform |
+| 4752 | 235 | 12 | 4 months ago | [gameboy.live](https://github.com/HFO4/gameboy.live)/881 | 🕹️ A basic gameboy emulator with terminal "Cloud Gaming" support |
+| 4748 | 171 | 18 | 10 months ago | [automaxprocs](https://github.com/uber-go/automaxprocs)/882 | Automatically set GOMAXPROCS to match Linux container CPU quota. |
+| 4746 | 376 | 27 | 14 days ago | [aliyunpan](https://github.com/tickstep/aliyunpan)/883 | 阿里云盘命令行客户端，支持JavaScript插件，支持同步备份功能。 |
+| 4745 | 567 | 576 | 2 days ago | [kgateway](https://github.com/kgateway-dev/kgateway)/884 | The Cloud-Native API Gateway and AI Gateway |
+| 4744 | 530 | 1 | 2 years ago | [golang-for-nodejs-develop](https://github.com/miguelmota/golang-for-nodejs-developers)/885 | Examples of Golang compared to Node.js for learning 🤓 By @miguelmota |
+| 4739 | 332 | 362 | 1 year, 8 months ago | [waypoint](https://github.com/hashicorp/waypoint)/886 | A tool to build, deploy, and release any application on any platform. |
+| 4739 | 374 | 50 | 3 years ago | [termbox-go](https://github.com/nsf/termbox-go)/887 | Pure Go termbox implementation |
+| 4736 | 1312 | 87 | 2 months ago | [quorum](https://github.com/Consensys/quorum)/888 | A permissioned implementation of Ethereum supporting data privacy |
+| 4734 | 695 | 70 | a month ago | [whatsapp-mcp](https://github.com/lharries/whatsapp-mcp)/889 | WhatsApp MCP server |
+| 4722 | 361 | 80 | 5 years ago | [find3](https://github.com/schollz/find3)/890 | High-precision indoor positioning framework, version 3. |
+| 4720 | 320 | 32 | 8 years ago | [boom](https://github.com/rakyll/boom)/891 | HTTP(S) load generator, ApacheBench (ab) replacement, written in Go |
+| 4713 | 167 | 55 | a month ago | [gdu](https://github.com/dundee/gdu)/892 | Fast disk usage analyzer with console interface written in Go |
+| 4712 | 773 | 26 | 4 days ago | [s-ui](https://github.com/alireza0/s-ui)/893 | An advanced Web Panel • Built for SagerNet/Sing-Box |
+| 4712 | 948 | 45 | 3 years ago | [TopList](https://github.com/tophubs/TopList)/894 | 今日热榜，一个获取各大热门网站热门头条的聚合网站，使用Go语言编写，多协程异步快速抓取信息，预览:https://mo.fish |
+| 4712 | 493 | 19 | a day ago | [graphql-go](https://github.com/graph-gophers/graphql-go)/895 | GraphQL server with a focus on ease of use |
+| 4711 | 605 | 178 | 4 hours ago | [tempo](https://github.com/grafana/tempo)/896 | Grafana Tempo is a high volume, minimal dependency distributed tracing backend. |
+| 4708 | 386 | 12 | 4 days ago | [devspace](https://github.com/devspace-sh/devspace)/897 | DevSpace - The Fastest Developer Tool for Kubernetes ⚡ Automate your deployment workflow with DevSpace and develop software directly inside Kubernetes. |
+| 4705 | 1241 | 12 | 3 years ago | [Go](https://github.com/xinliangnote/Go)/898 | 【Go 从入门到实战】学习笔记，从零开始学 Go、Gin 框架，基本语法包括 26 个Demo，Gin 框架包括：Gin 自定义路由配置、Gin 使用 Logrus 进行日志记录、Gin 数据绑定和验证、Gin 自定义错误处理、Go gRPC Hello World... 持续更新中...  |
+| 4694 | 647 | 9 | 14 hours ago | [nexa-sdk](https://github.com/NexaAI/nexa-sdk)/899 | On device AI inference in minutes—now for MLX & GGUF and Qualcomm NPU, with Android and iOS coming soon. |
+| 4692 | 139 | 35 | 2 months ago | [noti](https://github.com/variadico/noti)/900 | Monitor a process and trigger a notification. |
+| 4689 | 675 | 110 | 3 years ago | [logspout](https://github.com/gliderlabs/logspout)/901 | Log routing for Docker container logs |
+| 4681 | 870 | 1 | 6 months ago | [KingOfBugBountyTips](https://github.com/KingOfBugbounty/KingOfBugBountyTips)/902 | Our main goal is to share tips from some well-known bughunters. Using recon methodology, we are able to find subdomains, apis, and tokens that are already exploitable, so we can report them. We wish to influence Onelinetips and explain the commands, for the better understanding of new hunters.. |
+| 4678 | 437 | 112 | 8 hours ago | [chroma](https://github.com/alecthomas/chroma)/903 | A general purpose syntax highlighter in pure Go  |
+| 4673 | 912 | 259 | 3 months ago | [registrator](https://github.com/gliderlabs/registrator)/904 | Service registry bridge for Docker with pluggable adapters |
+| 4672 | 709 | 161 | a month ago | [service](https://github.com/kardianos/service)/905 | Run go programs as a service on major platforms. |
+| 4671 | 306 | 76 | 3 days ago | [helmfile](https://github.com/helmfile/helmfile)/906 | Declaratively deploy your Kubernetes manifests, Kustomize configs, and Charts as Helm releases. Generate all-in-one manifests for use with ArgoCD. |
+| 4666 | 482 | 0 | 2 years ago | [go-interview](https://github.com/shomali11/go-interview)/907 | Collection of Technical Interview Questions solved with Go |
+| 4660 | 801 | 140 | 3 days ago | [jx](https://github.com/jenkins-x/jx)/908 | Jenkins X provides automated CI+CD for Kubernetes with Preview Environments on Pull Requests using Cloud Native pipelines from Tekton |
+| 4659 | 497 | 16 | 18 hours ago | [webdav](https://github.com/hacdias/webdav)/909 | A simple and standalone WebDAV server. |
+| 4659 | 568 | 28 | a month ago | [cameradar](https://github.com/Ullaakut/cameradar)/910 | Cameradar hacks its way into RTSP videosurveillance cameras |
+| 4652 | 486 | 25 | 6 days ago | [unioffice](https://github.com/unidoc/unioffice)/911 | Pure go library for creating and processing Office Word (.docx), Excel (.xlsx) and Powerpoint (.pptx) documents |
+| 4651 | 943 | 10 | 1 year, 3 months ago | [pouch](https://github.com/AliyunContainerService/pouch)/912 | An Efficient Enterprise-class Container Engine |
+| 4651 | 374 | 94 | 3 years ago | [gg](https://github.com/fogleman/gg)/913 | Go Graphics - 2D rendering in Go with a simple API. |
+| 4645 | 560 | 328 | 2 days ago | [digger](https://github.com/diggerhq/digger)/914 | Digger is an open source IaC orchestration tool. Digger allows you to run IaC in your existing CI pipeline ⚡️   |
+| 4634 | 417 | 224 | 6 days ago | [arduino-cli](https://github.com/arduino/arduino-cli)/915 | Arduino command line tool |
+| 4634 | 632 | 729 | 9 hours ago | [mimir](https://github.com/grafana/mimir)/916 | Grafana Mimir provides horizontally scalable, highly available, multi-tenant, long-term storage for Prometheus. |
+| 4624 | 242 | 45 | 13 days ago | [go-humanize](https://github.com/dustin/go-humanize)/917 | Go Humans! (formatters for units to human friendly sizes) |
+| 4624 | 276 | 115 | 5 days ago | [jira-cli](https://github.com/ankitpokhrel/jira-cli)/918 | 🔥 Feature-rich interactive Jira command line. |
+| 4619 | 529 | 157 | 12 days ago | [athens](https://github.com/gomods/athens)/919 | A Go module datastore and proxy |
+| 4618 | 377 | 777 | 4 days ago | [harvester](https://github.com/harvester/harvester)/920 | Open source hyperconverged infrastructure (HCI) software |
+| 4616 | 589 | 108 | 9 years ago | [gomail](https://github.com/go-gomail/gomail)/921 | The best way to send emails in Go. |
+| 4609 | 846 | 264 | 3 days ago | [seldon-core](https://github.com/SeldonIO/seldon-core)/922 | An MLOps framework to package, deploy, monitor and manage thousands of production machine learning models |
+| 4597 | 356 | 68 | 3 years ago | [gox](https://github.com/mitchellh/gox)/923 | A dead simple, no frills Go cross compile tool |
+| 4597 | 373 | 79 | 2 days ago | [req](https://github.com/imroc/req)/924 | Simple Go HTTP client with Black Magic |
+| 4585 | 281 | 13 | 10 days ago | [golang-set](https://github.com/deckarep/golang-set)/925 | A simple, battle-tested and generic set type for the Go language. Trusted by GoogleCloudPlatform, Docker, 1Password, Ethereum and Hashicorp. |
+| 4573 | 385 | 5 | 8 days ago | [tablewriter](https://github.com/olekukonko/tablewriter)/926 | ASCII table in golang |
+| 4570 | 319 | 11 | 1 year, 3 months ago | [ratelimit](https://github.com/uber-go/ratelimit)/927 | A Go blocking leaky-bucket rate limit implementation |
+| 4570 | 613 | 52 | 9 days ago | [docker-gen](https://github.com/nginx-proxy/docker-gen)/928 | Generate files from docker container meta-data |
+| 4568 | 957 | 351 | a day ago | [lxd](https://github.com/canonical/lxd)/929 | Powerful system container and virtual machine manager |
+| 4564 | 322 | 58 | a month ago | [websocket](https://github.com/coder/websocket)/930 | Minimal and idiomatic WebSocket library for Go |
+| 4561 | 239 | 14 | 2 months ago | [now](https://github.com/jinzhu/now)/931 | Now is a time toolkit for golang |
+| 4560 | 467 | 160 | a month ago | [sprig](https://github.com/Masterminds/sprig)/932 | Useful template functions for Go templates. |
+| 4550 | 399 | 95 | 27 days ago | [dkron](https://github.com/distribworks/dkron)/933 | Dkron - Distributed, fault tolerant job scheduling system https://dkron.io |
+| 4548 | 569 | 175 | 4 months ago | [terraform-docs](https://github.com/terraform-docs/terraform-docs)/934 | Generate documentation from Terraform modules in various output formats |
+| 4534 | 1148 | 35 | 7 years ago | [ReverseProxy](https://github.com/ilanyu/ReverseProxy)/935 | ReverseProxy in golang |
+| 4531 | 708 | 3 | a month ago | [jupiter](https://github.com/douyu/jupiter)/936 | Jupiter: Governance-oriented Microservice Framework. |
+| 4530 | 257 | 47 | 23 hours ago | [flipt](https://github.com/flipt-io/flipt)/937 | Enterprise-ready, Git native feature management solution |
+| 4527 | 490 | 32 | 7 months ago | [gau](https://github.com/lc/gau)/938 | Fetch known URLs from AlienVault's Open Threat Exchange, the Wayback Machine, and Common Crawl. |
+| 4515 | 314 | 4 | 3 months ago | [pigo](https://github.com/esimov/pigo)/939 | Fast face detection, pupil/eyes localization and facial landmark points detection library in pure Go. |
+| 4513 | 795 | 292 | 8 months ago | [mosn](https://github.com/mosn/mosn)/940 | The Cloud-Native Network Proxy Platform |
+| 4506 | 866 | 38 | 4 years ago | [wukong](https://github.com/huichen/wukong)/941 | 高度可定制的全文搜索引擎 |
+| 4505 | 245 | 45 | 1 year, 10 months ago | [pixel](https://github.com/faiface/pixel)/942 | A hand-crafted 2D game library in Go |
+| 4504 | 280 | 105 | a day ago | [dae](https://github.com/daeuniverse/dae)/943 | eBPF-based Linux high-performance transparent proxy solution. |
+| 4501 | 210 | 146 | 4 days ago | [werf](https://github.com/werf/werf)/944 | A solution for implementing efficient and consistent software delivery to Kubernetes facilitating best practices. |
+| 4498 | 110 | 58 | 4 months ago | [litefs](https://github.com/superfly/litefs)/945 | FUSE-based file system for replicating SQLite databases across a cluster of machines |
+| 4498 | 1809 | 60 | 12 days ago | [golang-samples](https://github.com/GoogleCloudPlatform/golang-samples)/946 | Sample apps and code written for Google Cloud in the Go programming language. |
+| 4491 | 216 | 49 | 7 months ago | [go-cmp](https://github.com/google/go-cmp)/947 | Package for comparing Go values in tests |
+| 4486 | 489 | 45 | 2 days ago | [dalfox](https://github.com/hahwul/dalfox)/948 | 🌙🦊 Dalfox is a powerful open-source XSS scanner and utility focused on automation. |
+| 4477 | 555 | 38 | 2 years ago | [concurrent-map](https://github.com/orcaman/concurrent-map)/949 | a thread-safe concurrent map for go |
+| 4468 | 236 | 16 | 6 months ago | [progressbar](https://github.com/schollz/progressbar)/950 | A really basic thread-safe progress bar for Golang applications |
+| 4464 | 1230 | 248 | 1 year, 6 months ago | [tools](https://github.com/googlecodelabs/tools)/951 | Codelabs management & hosting tools |
+| 4461 | 230 | 72 | 5 years ago | [realize](https://github.com/oxequa/realize)/952 | Realize is the #1 Golang Task Runner which enhance your workflow by automating the most common tasks and using the best performing Golang live reloading. |
+| 4447 | 298 | 82 | a month ago | [arkade](https://github.com/alexellis/arkade)/953 | Open Source Marketplace For Developer Tools |
+| 4444 | 525 | 8 | 3 years ago | [Psyduck](https://github.com/SmartKeyerror/Psyduck)/954 | Record CS knowlegement with XMind, version 2.0. 使用 XMind 记录 Linux 操作系统，网络，C++，Golang 以及数据库的一些设计 |
+| 4440 | 269 | 130 | 2 months ago | [mage](https://github.com/magefile/mage)/955 | a Make/rake-like dev tool using Go |
+| 4438 | 132 | 25 | 5 years ago | [node-prune](https://github.com/tj/node-prune)/956 | Remove unnecessary files from node_modules (.md, .ts, ...) |
+| 4436 | 491 | 19 | 1 year, 4 months ago | [natpass](https://github.com/lwch/natpass)/957 | 🔥居家办公，远程开发神器 |
+| 4429 | 151 | 35 | 3 days ago | [tau](https://github.com/taubyte/tau)/958 | Open source distributed Platform as a Service (PaaS). A self-hosted Vercel / Netlify / Cloudflare alternative. |
+| 4426 | 294 | 46 | 9 years ago | [gxui](https://github.com/google/gxui)/959 | An experimental Go cross platform UI library. |
+| 4425 | 500 | 57 | 2 months ago | [telebot](https://github.com/tucnak/telebot)/960 | Telebot is a Telegram bot framework in Go. |
+| 4421 | 310 | 137 | 4 days ago | [pomerium](https://github.com/pomerium/pomerium)/961 | Pomerium is an identity and context-aware access proxy. |
+| 4414 | 808 | 56 | 3 years ago | [gofpdf](https://github.com/jung-kurt/gofpdf)/962 | A PDF document generator with high level support for text, drawing and images |
+| 4414 | 192 | 36 | 1 year, 8 months ago | [evans](https://github.com/ktr0731/evans)/963 | Evans: more expressive universal gRPC client |
+| 4412 | 643 | 14 | 15 days ago | [paopao-ce](https://github.com/rocboss/paopao-ce)/964 | 🔥An artistic "twitter like" community built on gin+zinc+vue+ts 清新文艺微社区 |
+| 4406 | 389 | 10 | 9 months ago | [archiver](https://github.com/mholt/archiver)/965 | DEPRECATED. Please use mholt/archives instead. |
+| 4404 | 500 | 27 | 2 months ago | [netpoll](https://github.com/cloudwego/netpoll)/966 | A high-performance non-blocking I/O networking framework focusing on RPC scenarios. |
+| 4396 | 642 | 81 | 2 months ago | [virtual-kubelet](https://github.com/virtual-kubelet/virtual-kubelet)/967 | Virtual Kubelet is an open source Kubernetes kubelet implementation. |
+| 4391 | 254 | 25 | 2 months ago | [dockertest](https://github.com/ory/dockertest)/968 | Write better integration tests! Dockertest helps you boot up ephermal docker images for your Go tests with minimal work. |
+| 4390 | 165 | 36 | 3 months ago | [go-recipes](https://github.com/nikolaydubina/go-recipes)/969 | 🦩 Tools for Go projects |
+| 4388 | 293 | 141 | 3 months ago | [prest](https://github.com/prest/prest)/970 | PostgreSQL ➕ REST, low-code, simplify and accelerate development, ⚡ instant, realtime, high-performance on any Postgres application, existing or new |
+| 4374 | 121 | 31 | 5 hours ago | [river](https://github.com/riverqueue/river)/971 | Fast and reliable background jobs in Go |
+| 4372 | 245 | 194 | a day ago | [openbao](https://github.com/openbao/openbao)/972 | OpenBao exists to provide a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys. |
+| 4353 | 500 | 12 | 3 years ago | [under-the-hood](https://github.com/golang-design/under-the-hood)/973 | 📚 Go: Under The Hood | Go 语言原本 | https://golang.design/under-the-hood |
+| 4351 | 582 | 15 | 5 months ago | [CDK](https://github.com/cdk-team/CDK)/974 | 📦  Make security testing of K8s, Docker, and Containerd easier. |
+| 4348 | 194 | 74 | 12 days ago | [monitoror](https://github.com/monitoror/monitoror)/975 | Unified monitoring wallboard — Light, ergonomic and reliable monitoring for anything. |
+| 4341 | 477 | 56 | 7 years ago | [hystrix-go](https://github.com/afex/hystrix-go)/976 | Netflix's Hystrix latency and fault tolerance library, for Go  |
+| 4339 | 87 | 15 | 7 days ago | [wish](https://github.com/charmbracelet/wish)/977 | Make SSH apps, just like that! 💫 |
+| 4337 | 358 | 18 | 8 hours ago | [gpt-load](https://github.com/tbphp/gpt-load)/978 | 智能密钥轮询的多渠道 AI 代理。 Multi-channel AI proxy with intelligent key rotation. |
+| 4332 | 1191 | 52 | 4 years ago | [blockchain_go](https://github.com/Jeiwan/blockchain_go)/979 | A simplified blockchain implementation in Golang |
+| 4331 | 254 | 24 | a day ago | [bun](https://github.com/uptrace/bun)/980 | SQL-first Golang ORM |
+| 4323 | 325 | 22 | 29 days ago | [sish](https://github.com/antoniomika/sish)/981 | HTTP(S)/WS(S)/TCP Tunnels to localhost using only SSH. |
+| 4316 | 676 | 0 | a month ago | [cursor-vip](https://github.com/kingparks/cursor-vip)/982 | cursor IDE enjoy VIP |
+| 4315 | 1454 | 367 | 3 hours ago | [google-cloud-go](https://github.com/googleapis/google-cloud-go)/983 | Google Cloud Client Libraries for Go. |
+| 4315 | 1175 | 18 | 9 hours ago | [google-api-go-client](https://github.com/googleapis/google-api-go-client)/984 | Auto-generated Google APIs for Go. |
+| 4310 | 143 | 22 | 4 months ago | [plow](https://github.com/six-ddc/plow)/985 | A high-performance HTTP benchmarking tool that includes a real-time web UI and terminal display |
+| 4306 | 655 | 85 | 5 years ago | [goflyway](https://github.com/coyove/goflyway)/986 | An encrypted HTTP server |
+| 4304 | 758 | 65 | 25 days ago | [kcp-go](https://github.com/xtaci/kcp-go)/987 |  A Crypto-Secure Reliable-UDP Library for golang with FEC  |
+| 4291 | 547 | 54 | 12 days ago | [WuKongIM](https://github.com/WuKongIM/WuKongIM)/988 | More than just IM 不只是即时通讯( IM ) |
+| 4288 | 568 | 156 | 6 hours ago | [testcontainers-go](https://github.com/testcontainers/testcontainers-go)/989 | Testcontainers for Go is a Go package that makes it simple to create and clean up container-based dependencies for automated integration/smoke tests. The clean, easy-to-use API enables developers to programmatically define containers that should be run as part of a test and clean up those resources when the test is done. |
+| 4283 | 285 | 60 | 16 days ago | [claude-squad](https://github.com/smtg-ai/claude-squad)/990 | Manage multiple AI terminal agents like Claude Code, Aider, Codex, OpenCode, and Amp. |
+| 4279 | 217 | 29 | 3 months ago | [dig](https://github.com/uber-go/dig)/991 | A reflection based dependency injection toolkit for Go. |
+| 4279 | 270 | 12 | a month ago | [goldmark](https://github.com/yuin/goldmark)/992 | :trophy: A markdown parser written in Go. Easy to extend, standard(CommonMark) compliant, well structured. |
+| 4278 | 442 | 14 | 2 years ago | [go-coffeeshop](https://github.com/thangchung/go-coffeeshop)/993 | ☕ A practical event-driven microservices demo built with Golang. Nomad, Consul Connect, Vault, and Terraform for deployment |
+| 4272 | 345 | 24 | 5 hours ago | [rudder-server](https://github.com/rudderlabs/rudder-server)/994 | Privacy and Security focused Segment-alternative, in Golang and React   |
+| 4267 | 822 | 7 | 4 months ago | [go-stress-testing](https://github.com/link1st/go-stress-testing)/995 | go 实现的压测工具，ab、locust、Jmeter压测工具介绍【单台机器100w连接压测实战】 |
+| 4250 | 331 | 52 | 1 year, 4 months ago | [cointop](https://github.com/cointop-sh/cointop)/996 | A fast and lightweight interactive terminal based UI application for tracking cryptocurrencies 🚀 by @miguelmota |
+| 4248 | 313 | 80 | 2 years ago | [gin](https://github.com/codegangsta/gin)/997 | Live reload utility for Go web servers |
+| 4243 | 2419 | 158 | 7 years ago | [code](https://github.com/goinaction/code)/998 | Source Code for Go In Action examples |
+| 4237 | 625 | 143 | 2 days ago | [postgres-operator](https://github.com/CrunchyData/postgres-operator)/999 | Production PostgreSQL for Kubernetes, from high availability Postgres clusters to full-scale database-as-a-service. |
+| 4236 | 168 | 48 | a month ago | [finicky](https://github.com/johnste/finicky)/1000 | A macOS app for customizing which browser to start |
